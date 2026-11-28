@@ -24,7 +24,7 @@
 | 2026-12-07 | w49-p6 | ready | video | tiktok instagram | 3 messages real employers won't send | yes |  |
 | 2026-12-07 | w49-p6-carousel | moved-out | carousel | instagram tiktok facebook | A real employer won't ask you to pay to get a job. | yes |  |
 | 2026-12-08 | w50-p1 | draft | video | tiktok instagram | Ever skipped a remote job because it said EMEA? | yes |  |
-| 2026-12-09 | w50-p2 | draft | carousel | instagram tiktok facebook | Most remote jobs on our board are open to one country. These | yes |  |
+| 2026-12-09 | w50-p2 | draft | carousel | instagram tiktok facebook | Three remote roles you can apply for from far beyond one cou | yes |  |
 | 2026-12-10 | w50-p3 | draft | carousel | instagram facebook | Not sure if it's your CV or the jobs? | yes |  |
 | 2026-12-11 | w50-p4 | draft | image | instagram tiktok facebook | This week's pick: a remote role open to applicants anywhere. | yes |  |
 | 2026-12-12 | w50-p5 | draft | carousel | instagram tiktok facebook | Three roles you can apply for beyond one country. | yes |  |
