@@ -1,17 +1,17 @@
-# Quality report, 2026-11-28T07:39+00:00
+# Quality report, 2026-11-28T19:56+00:00
 
-- Published: **1985**
-- Held back by a quality rule (not published): **15**
-- Warnings (published, but look): **31**
+- Published: **1984**
+- Held back by a quality rule (not published): **16**
+- Warnings (published, but look): **32**
 
 ## Held back
 
-### eligibility-contradicts-exclusion (7)
+### eligibility-contradicts-exclusion (8)
 - Staff Product Manager, Core UX at MetaMask: label lists ['France', 'Germany', 'Italy'] but note says cannot hire there: The posting says it cannot hire in: France, Italy, Germany.
 - Partner Account Manager at Branch: label lists ['United States'] but note says cannot hire there: The posting says it cannot hire in: United States.
 - Senior Director, Compensation & Benefits at MetaMask: label lists ['France', 'Germany', 'Italy'] but note says cannot hire there: The posting says it cannot hire in: France, Italy, Germany.
-- Compliance Analyst at Branch: label lists ['United States'] but note says cannot hire there: The posting says it cannot hire in: United States.
-- Senior Software Engineer: Assets at MetaMask: label lists ['France', 'Germany', 'Italy'] but note says cannot hire there: The posting says it cannot hire in: France, Italy, Germany.
+- Risk Controls Manager at Branch: label lists ['United States'] but note says cannot hire there: The posting says it cannot hire in: United States.
+- Risk and Recovery Contact Operations Manager at Branch: label lists ['United States'] but note says cannot hire there: The posting says it cannot hire in: United States.
 
 ### not-a-job-posting (5)
 - Data Operations Associate, Expert Talent Pool at Clera: Data Operations Associate, Expert Talent Pool
@@ -34,12 +34,12 @@
 - Data Scientist - Product Analytics at ElevenLabs: label='Europe, United Kingdom, Spain, Hungary +5 more' but the job's locations are ['United Kingdom', 'Spain', 'Hungary', 'Bulgaria'] (only ['Bulgaria', 'France', 'Germany', 'Hungary', 'Italy', 'Poland', 'Spain', 'United Kingdom'])
 - Senior Software Engineer - Go SDK - Language Clients at ClickHouse: label='North America, EMEA, New York, Chicago, Atlanta, Boston' but the job's locations are ['New York', 'Detroit', 'Chicago', 'Atlanta'] (only ['United States'])
 
-### pay-in-posting-but-card-says-not-stated (11)
+### pay-in-posting-but-card-says-not-stated (12)
 - Demand Generation & Campaign Operations Manager at Spotify: $102,981.00-$147,116.00
 - Senior Software Engineer, Back-end (Fraud) at Affirm: $32,000-$48,000
 - Manager, Business Technology at Webflow: 170,800 USD - 205,000
 - Software Engineer II, Backend at Affirm: $24,000 - $36,000
-- Senior Site Reliability Engineer  at Censys: 174,000 USD - $206,000
+- Senior Power Procurement Manager  at Antora Energy: 158,000 USD - $225,000
 
 ### region-label-wider-than-location (3)
 - Cloud Engineer at Valtech: label='Europe, Canada, Ontario, Quebec' but location='Canada - Remote'
@@ -49,11 +49,11 @@
 ## Shape of the feed
 
 ```
-count: 1985
-bySource: {'Ashby': 687, 'Greenhouse': 881, 'Lever': 315, 'Recruitee': 102}
-pctEligibilityUnclear: 16.5
+count: 1984
+bySource: {'Ashby': 684, 'Greenhouse': 890, 'Lever': 309, 'Recruitee': 101}
+pctEligibilityUnclear: 16.0
 pctRemoteUnclear: 0.0
 pctWorldwide: 1.6
-pctEarlyCareer: 11.1
+pctEarlyCareer: 11.0
 pctSeniorPlus: 38.4
 ```
