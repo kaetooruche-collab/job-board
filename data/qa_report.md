@@ -1,7 +1,7 @@
-# Quality report, 2026-11-29T07:16+00:00
+# Quality report, 2026-11-29T20:26+00:00
 
-- Published: **1983**
-- Held back by a quality rule (not published): **17**
+- Published: **1984**
+- Held back by a quality rule (not published): **16**
 - Warnings (published, but look): **32**
 
 ## Held back
@@ -13,11 +13,10 @@
 - Risk Controls Manager at Branch: label lists ['United States'] but note says cannot hire there: The posting says it cannot hire in: United States.
 - Risk and Recovery Contact Operations Manager at Branch: label lists ['United States'] but note says cannot hire there: The posting says it cannot hire in: United States.
 
-### not-a-job-posting (5)
+### not-a-job-posting (4)
 - Data Operations Associate, Expert Talent Pool at Clera: Data Operations Associate, Expert Talent Pool
 - Expert Talent Pool Associate, AI Feedback and Alignment at Clera: Expert Talent Pool Associate, AI Feedback and Alignment
 - Expert Talent Pool, Annotation Associate at Clera: Expert Talent Pool, Annotation Associate
-- Expert Talent Pool, Generation and Writing Associate at Clera: Expert Talent Pool, Generation and Writing Associate
 - Let's stay in touch.  Join our Talent Community! at Box: Let's stay in touch.  Join our Talent Community!
 
 ### says-not-remote-but-published-as-remote (3)
@@ -49,11 +48,11 @@
 ## Shape of the feed
 
 ```
-count: 1983
-bySource: {'Ashby': 684, 'Greenhouse': 890, 'Lever': 308, 'Recruitee': 101}
-pctEligibilityUnclear: 15.9
+count: 1984
+bySource: {'Ashby': 694, 'Greenhouse': 881, 'Lever': 309, 'Recruitee': 100}
+pctEligibilityUnclear: 15.4
 pctRemoteUnclear: 0.0
 pctWorldwide: 1.6
-pctEarlyCareer: 10.7
-pctSeniorPlus: 38.4
+pctEarlyCareer: 10.3
+pctSeniorPlus: 38.7
 ```
