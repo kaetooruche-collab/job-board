@@ -1,12 +1,12 @@
-# Quality report, 2026-11-28T19:56+00:00
+# Quality report, 2026-11-29T07:16+00:00
 
-- Published: **1984**
-- Held back by a quality rule (not published): **16**
+- Published: **1983**
+- Held back by a quality rule (not published): **17**
 - Warnings (published, but look): **32**
 
 ## Held back
 
-### eligibility-contradicts-exclusion (8)
+### eligibility-contradicts-exclusion (9)
 - Staff Product Manager, Core UX at MetaMask: label lists ['France', 'Germany', 'Italy'] but note says cannot hire there: The posting says it cannot hire in: France, Italy, Germany.
 - Partner Account Manager at Branch: label lists ['United States'] but note says cannot hire there: The posting says it cannot hire in: United States.
 - Senior Director, Compensation & Benefits at MetaMask: label lists ['France', 'Germany', 'Italy'] but note says cannot hire there: The posting says it cannot hire in: France, Italy, Germany.
@@ -49,11 +49,11 @@
 ## Shape of the feed
 
 ```
-count: 1984
-bySource: {'Ashby': 684, 'Greenhouse': 890, 'Lever': 309, 'Recruitee': 101}
-pctEligibilityUnclear: 16.0
+count: 1983
+bySource: {'Ashby': 684, 'Greenhouse': 890, 'Lever': 308, 'Recruitee': 101}
+pctEligibilityUnclear: 15.9
 pctRemoteUnclear: 0.0
 pctWorldwide: 1.6
-pctEarlyCareer: 11.0
+pctEarlyCareer: 10.7
 pctSeniorPlus: 38.4
 ```
