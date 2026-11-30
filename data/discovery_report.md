@@ -1,76 +1,10 @@
-# Board discovery report, 2026-11-25 11:53 UTC
+# Board discovery report, 2026-11-29 10:54 UTC
 
-## Health of the 450 current boards
-- 333 boards have at least one publishable listing today; 7 could not be read.
-- Retired this run: 6
-  - KAYAK (greenhouse/kayak): feed gone (404) for 3 weekly checks
-  - Parloa (greenhouse/parloa): feed gone (404) for 3 weekly checks
-  - Aircall (lever/aircall): feed gone (404) for 3 weekly checks
-  - Anyscale (lever/anyscale): feed gone (404) for 3 weekly checks
-  - Relay (lever/relay): feed gone (404) for 3 weekly checks
-  - Cedar (ashby/cedar): feed gone (404) for 3 weekly checks
+## Health of the 554 current boards
+- 394 boards have at least one publishable listing today; 2 could not be read.
+- Retired this run: 0
 
 ## Discovery
-- Candidates not yet on the board: 2495; probed this run: 300; board found: 285; added: 60.
-  - Constructive Dialogue Institute (recruitee/constructivedialogue): 1 publishable now, found by early-career list link
-  - Defense Unicorns (greenhouse/defenseunicorns): 4 publishable now, found by early-career list link
-  - Deliveroo  (greenhouse/deliveroo): 2 publishable now, found by early-career list link
-  - Dev Technology (greenhouse/devtechnology): 2 publishable now, found by early-career list link
-  - DH Pace (greenhouse/dhpace): 1 publishable now, found by early-career list link
-  - Didero (ashby/didero): 1 publishable now, found by early-career list link
-  - Ditto (ashby/ditto): 3 publishable now, found by early-career list link
-  - d-Matrix (ashby/d-matrix): 1 publishable now, found by early-career list link
-  - DoorDash USA (greenhouse/doordashusa): 12 publishable now, found by early-career list link
-  - DoorDash Canada (greenhouse/doordashcanada): 2 publishable now, found by early-career list link
-  - DRW  (greenhouse/drweng): 1 publishable now, found by early-career list link
-  - Duetto Research (greenhouse/duettoresearch): 1 publishable now, found by early-career list link
-  - Dutch (lever/dutch): 4 publishable now, found by early-career list link
-  - DV Trading (greenhouse/dvtrading): 2 publishable now, found by early-career list link
-  - Eastern Research Group (lever/erg): 1 publishable now, found by early-career list link
-  - Echodyne Corp (greenhouse/echodynecorp): 6 publishable now, found by early-career list link
-  - Edmentum (greenhouse/edmentum): 24 publishable now, found by early-career list link
-  - Eight Sleep (ashby/eightsleep): 2 publishable now, found by early-career list link
-  - ElevenLabs (ashby/elevenlabs): 48 publishable now, found by early-career list link
-  - Eliza (ashby/eliza): 2 publishable now, found by early-career list link
-  - Ema (ashby/ema): 1 publishable now, found by early-career list link
-  - Emergent Labs  (greenhouse/emergentlabsinc): 1 publishable now, found by early-career list link
-  - EnergyHub (greenhouse/energyhub): 6 publishable now, found by early-career list link
-  - Engine (greenhouse/engine): 14 publishable now, found by early-career list link
-  - Envision Horizons LLC (ashby/envision-horizons): 3 publishable now, found by early-career list link
-  - EōS Fitness (greenhouse/eosfitness): 2 publishable now, found by early-career list link
-  - EPIC Brokers (greenhouse/edgewoodpartnersinsurancecenter): 1 publishable now, found by early-career list link
-  - Epic Kids Inc. (greenhouse/epickids): 5 publishable now, found by early-career list link
-  - EQT Corporation (greenhouse/eqtcorporation): 6 publishable now, found by early-career list link
-  - Equip Health (ashby/equip): 28 publishable now, found by early-career list link
-  - Equitable Bank (lever/eqbank): 1 publishable now, found by early-career list link
-  - E Source Companies (ashby/e-source): 2 publishable now, found by early-career list link
-  - ether.fi (ashby/ether.fi): 1 publishable now, found by early-career list link
-  - Eudia (greenhouse/eudia): 1 publishable now, found by early-career list link
-  - Eulerity (greenhouse/eulerity): 1 publishable now, found by early-career list link
-  - EvolutionIQ (greenhouse/evolutioniq): 9 publishable now, found by early-career list link
-  - Exa (ashby/exa): 3 publishable now, found by early-career list link
-  - Fable (ashby/fable): 1 publishable now, found by early-career list link
-  - Fanatics Collectibles (greenhouse/fanaticscollectibles): 1 publishable now, found by early-career list link
-  - Fanatics Betting & Gaming (greenhouse/fanaticsfbg): 17 publishable now, found by early-career list link
-  - Farmers Mutual Hail Insurance Company (greenhouse/farmersmutualhailinsurancecompany): 3 publishable now, found by early-career list link
-  - Farther (greenhouse/fartherfinance): 1 publishable now, found by early-career list link
-  - Feathery (ashby/feathery): 3 publishable now, found by early-career list link
-  - Federato (greenhouse/federato): 3 publishable now, found by early-career list link
-  - Fellow (ashby/fellowai): 3 publishable now, found by early-career list link
-  - Figure Lending (greenhouse/figure): 10 publishable now, found by early-career list link
-  - Filevine (lever/filevine): 1 publishable now, found by early-career list link
-  - Firemon (lever/firemon): 8 publishable now, found by early-career list link
-  - Firework (lever/fireworkhq): 2 publishable now, found by early-career list link
-  - Fireworks AI (ashby/fireworks): 6 publishable now, found by early-career list link
-  - First Due (greenhouse/localitymediallcdbafirstdue): 8 publishable now, found by early-career list link
-  - First Resonance (ashby/first-resonance): 1 publishable now, found by early-career list link
-  - Flagright (ashby/flagright.com): 1 publishable now, found by early-career list link
-  - Flashpoint (ashby/flashpoint.io): 4 publishable now, found by early-career list link
-  - Flexport (greenhouse/flexport): 3 publishable now, found by early-career list link
-  - Flock Safety (ashby/flock%20safety): 6 publishable now, found by early-career list link
-  - FluidStack (ashby/fluidstack): 5 publishable now, found by early-career list link
-  - Focal Systems (greenhouse/focalsystems): 1 publishable now, found by early-career list link
-  - Fortell (ashby/fortell): 1 publishable now, found by early-career list link
-  - FOTH (lever/foth): 1 publishable now, found by early-career list link
+- Candidates not yet on the board: 2814; probed this run: 300; board found: 21; added: 0.
 
 Every listing from an added board still passes the classifier and the QA rules before it is shown. To remove a company for good, add it to data/board_blocklist.json.
