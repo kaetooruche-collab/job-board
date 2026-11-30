@@ -764,9 +764,11 @@ def assess_eligibility(title, location, description, remote_evidence=False, remo
     # and own requirements both name a place: Supabase "Remote, EMEA" with "Must haves ... Located in EU region" was
     # shown as "Eligibility unclear" (Monday audit 30 Nov 2026). Two specific statements that agree outrank the blurb,
     # and the narrower one (the description's, inside the field's) is what the reader sees.
-    desc_only = [p for _, ps in desc_places for p in ps if p["kind"] in ("country", "region")]
+    # countries and regions, plus a city-state (Singapore is a city in the lexicon: Linear APAC "Australia or Singapore")
+    desc_only = [p for _, ps in desc_places for p in ps
+                 if p["kind"] in ("country", "region") or p["raw"].strip().lower() == p["name"].lower()]
     if worldwide_from and desc_only and loc_has_remote and not clearance and not loc_ww and any(src == "location field" for src, _ in restricted_from):
-        field_c = set(g.expand([p for p in loc_places if p["kind"] in ("country", "region")])[0])
+        field_c = set(g.expand(loc_places)[0])
         desc_c = set(g.expand(desc_only)[0])
         if desc_c and desc_c <= field_c:
             restricted_places = desc_only
