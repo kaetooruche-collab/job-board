@@ -771,7 +771,10 @@ def assess_eligibility(title, location, description, remote_evidence=False, remo
         field_c = set(g.expand(loc_places)[0])
         desc_c = set(g.expand(desc_only)[0])
         if desc_c and desc_c <= field_c:
-            restricted_places = desc_only
+            # replace only when the description is narrower: a state-licensed role ("Texas" field, "located in the
+            # United States" body, Lyra Health) keeps the field's state rather than widening to the whole country
+            if desc_c < field_c:
+                restricted_places = desc_only
             worldwide_from = []
     countries, regions = g.expand(restricted_places)
     explicit = []
