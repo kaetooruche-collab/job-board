@@ -528,6 +528,7 @@ BENEFIT_FOR_PLACE_RE = re.compile(r"\bfor\s+(?:our\s+|all\s+)?(?:[A-Z][\w.]*\s?)
 PRESENCE_RE = re.compile(r"\b(?:our|its|the)\s+(?:employees|team members|people|colleagues|staff|teams?|offices?)\b[^.]{0,60}\b(?:based|located|spread|across)\b|\b(?:offices?|employees|team members)\s+(?:are\s+)?(?:based\s+)?(?:in|across)\b|\bheadquartered\b|\bour global presence\b|\bwith (?:offices|employees|teams) in\b", re.I)
 # a work-authorisation sentence is a visa requirement, not a list of places the employer will not hire in
 AUTH_SENTENCE_RE = re.compile(r"\b(?:work authori[sz]ation|authori[sz]ed to work|right to work|employment authori[sz]ation|(?:visa )?sponsorship)\b", re.I)
+SKILL_CLAUSE_RE = re.compile(r"\b(?:(?:working|deep|strong|good|solid|proven)\s+)?(?:knowledge|familiarity|understanding)\s+(?:of|with)\b[^.;]*", re.I)
 RESTRICTION_CUES = [
     re.compile(r"^\W{0,3}(?:work |job )?location\s*:", re.I),
     re.compile(r"\b(?:candidates|applicants|residents|those)\s+who\s+(?:reside|live|are (?:located|based|resident))\s+in\b", re.I),
@@ -540,7 +541,9 @@ RESTRICTION_CUES = [
     re.compile(r"\b(?:based|located|living|resident|residing)\s+in\s+(?:the\s+)?[A-Z]", re.I),
     re.compile(r"[A-Za-z.]+[- ]based\s+(?:candidates|applicants|employees|only|position|role)", re.I),
     re.compile(r"\bwe (?:currently )?(?:hire|employ|have (?:entities|employees))\b[^.]{0,40}\b(?:in|from)\s+the following\b", re.I),
-    re.compile(r"\b(?:hiring|recruiting) (?:in|from)\b", re.I),
+    # "Experience hiring in Korea, India or ASEAN" is a skill the candidate brings, not where they may live (ClickHouse
+    # recruiter in Singapore showed "Eligibility unclear", Monday audit 30 Nov 2026)
+    re.compile(r"(?<!experience )(?<!record of )(?<!background )(?<!history of )\b(?:hiring|recruiting) (?:in|from)\b", re.I),
     # "Flexible remote work from anywhere in the US" is a restriction to the US, not worldwide (Clera, 25 Nov 2026)
     re.compile(r"\banywhere\s+(?:in|within|across)\s+(?:the\s+)?(?:(?:contiguous|continental|mainland|entire|whole)\s+)?(?-i:[A-Z])", re.I),
     # "Fully remote in the United States." / "remote within Canada" (Clera card showed "not specified", 25 Nov 2026)
@@ -664,6 +667,9 @@ def assess_eligibility(title, location, description, remote_evidence=False, remo
             s = s[:m_ex.start()]  # what comes before the cue (for example "must be based in X") is still read as a restriction
             if not s.strip():
                 continue
+        # "Based in Singapore, with working knowledge of APJ talent markets beyond Japan": the markets the candidate
+        # knows are not where they may live (ClickHouse, Monday audit 30 Nov 2026); only the rest of the sentence is read.
+        s = SKILL_CLAUSE_RE.sub(" ", s)
         if any(rx.search(s) for rx in RESTRICTION_CUES) and not NON_RESTRICTION_RE.search(s) and not WW_COMPANY_LEVEL_RE.search(s):
             places = [p for p in g.find_places(s) if p["kind"] in ("country", "region", "state", "city")]
             if places:
@@ -754,6 +760,22 @@ def assess_eligibility(title, location, description, remote_evidence=False, remo
                              if not (p["kind"] == "region" and p["name"] not in keep_regions
                                      and named_countries & set(g.regions[p["name"]]["members"]))]
 
+    # A company line ("We hire globally", "you can do your best work from anywhere") beside a job whose location field
+    # and own requirements both name a place: Supabase "Remote, EMEA" with "Must haves ... Located in EU region" was
+    # shown as "Eligibility unclear" (Monday audit 30 Nov 2026). Two specific statements that agree outrank the blurb,
+    # and the narrower one (the description's, inside the field's) is what the reader sees.
+    # countries and regions, plus a city-state (Singapore is a city in the lexicon: Linear APAC "Australia or Singapore")
+    desc_only = [p for _, ps in desc_places for p in ps
+                 if p["kind"] in ("country", "region") or p["raw"].strip().lower() == p["name"].lower()]
+    if worldwide_from and desc_only and loc_has_remote and not clearance and not loc_ww and any(src == "location field" for src, _ in restricted_from):
+        field_c = set(g.expand(loc_places)[0])
+        desc_c = set(g.expand(desc_only)[0])
+        if desc_c and desc_c <= field_c:
+            # replace only when the description is narrower: a state-licensed role ("Texas" field, "located in the
+            # United States" body, Lyra Health) keeps the field's state rather than widening to the whole country
+            if desc_c < field_c:
+                restricted_places = desc_only
+            worldwide_from = []
     countries, regions = g.expand(restricted_places)
     explicit = []
     for p in restricted_places:
@@ -862,6 +884,7 @@ ENTRY_TITLE = re.compile(r"\b(entry[- ]level|trainee|apprentice|graduate|new gra
 INTERN_TITLE = re.compile(r"\b(intern(?:ship)?|working student|werkstudent|co-?op|student (?:assistant|worker|position)|placement year|summer (?:analyst|associate))\b", re.I)
 NO_EXP_RE = re.compile(r"\bno (?:prior |previous |formal )?(?:work )?experience (?:is )?(?:required|needed|necessary)\b|\bwill (?:train|provide training)\b|\bentry[- ]level\b|\bfull training (?:is )?provided\b|\bno experience\b", re.I)
 YEARS_RE = re.compile(r"(\d{1,2})\s*(?:\+|plus)?\s*(?:-|to|–)?\s*(\d{1,2})?\s*\+?\s*(?:years?|yrs?)\b", re.I)
+YEARS_IN_ROLE_RE = re.compile(r"\d{1,2}\s*\+?\s*(?:(?:-|to|–)\s*\d{1,2}\s*\+?\s*)?(?:years?|yrs?)\s+(?:in|of)\s+(?:an?\s+)?[^.]{0,80}?\b(?:roles?|positions?)\b", re.I)
 EQUIV_RE = re.compile(r"\b(?:or )?equivalent (?:practical |relevant |work |professional )?experience\b|\bor equivalent\b|\bin lieu of\b|\bequivalent combination\b", re.I)
 DEGREE_RE = re.compile(r"\b(bachelor'?s?|master'?s?|phd|doctorate|associate'?s? degree|degree|diploma|certification|licen[sc]e[ds]?|registered nurse|\bRN\b|CPA|CFA|ACCA|\bCA\b|bar (?:admission|exam))\b", re.I)
 
@@ -889,7 +912,10 @@ def assess_experience(title, description):
             m = YEARS_RE.search(s)
             if m:
                 y = int(m.group(1))
-                if y <= 25 and re.search(r"experience|exp\b|background|working|work", s, re.I):
+                # "4+ years in a high-ownership, customer-facing ... role" asks for experience without saying the word;
+                # skipping it let a later "1-2 years of marketing" set the level to junior (RevenueCat, audit 30 Nov 2026)
+                if y <= 25 and (re.search(r"experience|exp\b|background|working|work", s, re.I)
+                                or YEARS_IN_ROLE_RE.match(s, m.start())):
                     years = y if years is None else years
     no_exp = bool(NO_EXP_RE.search(text)) or bool(NO_EXP_RE.search(t))
     people_mgmt = bool(PEOPLE_MGMT.search(text))
@@ -958,7 +984,8 @@ def assess_employment_type(title, declared, description):
         out.append("Internship")
     if re.search(r"\bfreelance|\bfreelancer\b", blob):
         out.append("Freelance")
-    if re.search(r"\bcontract(or)?\b|\bfixed[- ]term\b", blob):
+    # "Permanent, full-time employee (this is not a contractor position)" is not a contract (Webflow, audit 30 Nov 2026)
+    if re.search(r"\bcontract(or)?\b|\bfixed[- ]term\b", re.sub(r"\b(?:not|never|no)\s+(?:an?\s+)?(?:independent\s+)?contract(?:or)?\b", " ", blob)):
         out.append("Contract")
     if re.search(r"\bpart[- ]time\b", blob):
         out.append("Part-time")

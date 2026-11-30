@@ -288,6 +288,25 @@ def recruitee_structured(j):
             for l in j.get("locations") or []]
 
 
+def recruitee_salary(j):
+    """The offer's own pay field, shown only when it names an amount, a currency and a period.
+
+    Kodland's Türkiye support role states "24.500 TL sabit ücret ... Toplam: 34.500 TL'ye kadar" a month and its field
+    says 24500-34500 TRY per month, but every Recruitee card said "Not stated" (Monday audit 30 Nov 2026). A field
+    without a period (TransPerfect: "45 USD") is not shown: the reader cannot tell per hour from per task.
+    """
+    sal = j.get("salary") or {}
+    lo, hi = sal.get("min"), sal.get("max")
+    try:
+        lo = float(lo) if lo not in (None, "") else None
+        hi = float(hi) if hi not in (None, "") else None
+    except (TypeError, ValueError):
+        return None
+    if not (sal.get("currency") and sal.get("period") and (lo or hi)):
+        return None
+    return _salary_text(sal["currency"], sal["period"], lo, hi)
+
+
 def fetch_recruitee_board(board):
     """{slug}.recruitee.com/api/offers/ — Recruitee's public Careers Site API (no key)."""
     data = get_json(f"https://{board['slug']}.recruitee.com/api/offers/", timeout=40)
@@ -300,7 +319,7 @@ def fetch_recruitee_board(board):
             "location": loc, "description": "\n".join(x for x in (j.get("description"), j.get("requirements")) if x),
             "hint": _recruitee_hint(j), "posted": parse_dt(j.get("published_at")),
             "source": "Recruitee", "employment": j.get("employment_type_code"),
-            "salary": None, "remote_feed": False,
+            "salary": recruitee_salary(j), "remote_feed": False,
         })
     return out
 
