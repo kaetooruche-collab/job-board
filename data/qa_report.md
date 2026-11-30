@@ -1,12 +1,12 @@
-# Quality report, 2026-11-29T20:26+00:00
+# Quality report, 2026-11-30T07:42+00:00
 
-- Published: **1984**
-- Held back by a quality rule (not published): **16**
-- Warnings (published, but look): **32**
+- Published: **1983**
+- Held back by a quality rule (not published): **17**
+- Warnings (published, but look): **30**
 
 ## Held back
 
-### eligibility-contradicts-exclusion (9)
+### eligibility-contradicts-exclusion (10)
 - Staff Product Manager, Core UX at MetaMask: label lists ['France', 'Germany', 'Italy'] but note says cannot hire there: The posting says it cannot hire in: France, Italy, Germany.
 - Partner Account Manager at Branch: label lists ['United States'] but note says cannot hire there: The posting says it cannot hire in: United States.
 - Senior Director, Compensation & Benefits at MetaMask: label lists ['France', 'Germany', 'Italy'] but note says cannot hire there: The posting says it cannot hire in: France, Italy, Germany.
@@ -26,7 +26,7 @@
 
 ## Warnings
 
-### eligibility-label-wider-than-job-locations (17)
+### eligibility-label-wider-than-job-locations (16)
 - Sales Representative at Clera: label='Latin America, Miami, Florida' but the job's locations are ['Miami'] (only ['United States'])
 - Technical Recruiter (FDE), LATAM at ElevenLabs: label='Latin America, Argentina, Brazil, Mexico +2 more' but the job's locations are ['Argentina', 'Brazil', 'Mexico', 'Chile'] (only ['Argentina', 'Brazil', 'Chile', 'Colombia', 'Mexico'])
 - Langfuse - DevRel Engineer, Events & Community (EMEA) at ClickHouse: label='Europe, Germany, Portugal, France +3 more' but the job's locations are ['Germany', 'Portugal', 'France', 'Spain'] (only ['France', 'Germany', 'Italy', 'Netherlands', 'Portugal', 'Spain'])
@@ -40,19 +40,18 @@
 - Software Engineer II, Backend at Affirm: $24,000 - $36,000
 - Senior Power Procurement Manager  at Antora Energy: 158,000 USD - $225,000
 
-### region-label-wider-than-location (3)
+### region-label-wider-than-location (2)
 - Cloud Engineer at Valtech: label='Europe, Canada, Ontario, Quebec' but location='Canada - Remote'
 - Senior Software Engineer, Data Platform at Doximity: label='South America, United States, Canada' but location='San Francisco, CA or Remote (U.S.)'
-- Senior Director, Product Management at Azul Systems: label='Europe, European Union, Prague, United Kingdom, Czech Republic, Cyprus' but location='Prague; Limassol; United Kingdom - Remote'
 
 ## Shape of the feed
 
 ```
-count: 1984
-bySource: {'Ashby': 694, 'Greenhouse': 881, 'Lever': 309, 'Recruitee': 100}
-pctEligibilityUnclear: 15.4
+count: 1983
+bySource: {'Greenhouse': 879, 'Ashby': 697, 'Lever': 307, 'Recruitee': 100}
+pctEligibilityUnclear: 15.1
 pctRemoteUnclear: 0.0
 pctWorldwide: 1.6
 pctEarlyCareer: 10.3
-pctSeniorPlus: 38.7
+pctSeniorPlus: 38.6
 ```
