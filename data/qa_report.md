@@ -1,39 +1,36 @@
-# Quality report, 2026-11-30T08:06+00:00
+# Quality report, 2026-12-01T01:53+00:00
 
-- Published: **1983**
-- Held back by a quality rule (not published): **17**
+- Published: **1985**
+- Held back by a quality rule (not published): **15**
 - Warnings (published, but look): **30**
 
 ## Held back
 
-### eligibility-contradicts-exclusion (10)
+### eligibility-contradicts-exclusion (11)
+- Product Designer, Money at MetaMask: label lists ['France', 'Germany', 'Italy'] but note says cannot hire there: The posting says it cannot hire in: France, Italy, Germany.
+- Manager, FCC Monitoring & Testing, Americas at Airwallex: label lists ['United States'] but note says cannot hire there: The posting says it cannot hire in: United States.
 - Staff Product Manager, Core UX at MetaMask: label lists ['France', 'Germany', 'Italy'] but note says cannot hire there: The posting says it cannot hire in: France, Italy, Germany.
 - Partner Account Manager at Branch: label lists ['United States'] but note says cannot hire there: The posting says it cannot hire in: United States.
 - Senior Director, Compensation & Benefits at MetaMask: label lists ['France', 'Germany', 'Italy'] but note says cannot hire there: The posting says it cannot hire in: France, Italy, Germany.
-- Risk Controls Manager at Branch: label lists ['United States'] but note says cannot hire there: The posting says it cannot hire in: United States.
-- Risk and Recovery Contact Operations Manager at Branch: label lists ['United States'] but note says cannot hire there: The posting says it cannot hire in: United States.
-
-### not-a-job-posting (4)
-- Data Operations Associate, Expert Talent Pool at Clera: Data Operations Associate, Expert Talent Pool
-- Expert Talent Pool Associate, AI Feedback and Alignment at Clera: Expert Talent Pool Associate, AI Feedback and Alignment
-- Expert Talent Pool, Annotation Associate at Clera: Expert Talent Pool, Annotation Associate
-- Let's stay in touch.  Join our Talent Community! at Box: Let's stay in touch.  Join our Talent Community!
 
 ### says-not-remote-but-published-as-remote (3)
 - Software Quality Assurance Engineer at Natera: LOCATION : Remote / Hybrid / or On-Site in Boulder, CO (Foresight Dx business unit, a 
 - Product Operations Manager at Monzo: 00 - £68,000 ➕ Incentive Awards tied to your performance.  📍This role is based in our London office  ⏰ We offer flexible working hours and trust you to work en
 - Global Director of Sales at Monzo: 00 ➕ equity & Incentive Awards tied to your performance.  📍 This role is based in our London office  ⏰ We offer flexible working hours and trust you to work en
 
+### not-a-job-posting (1)
+- Let's stay in touch.  Join our Talent Community! at Box: Let's stay in touch.  Join our Talent Community!
+
 ## Warnings
 
-### eligibility-label-wider-than-job-locations (16)
+### eligibility-label-wider-than-job-locations (17)
+- Billing Operations Manager at ElevenLabs: label='APAC, Europe, London, Ireland, Australia +5 more' but the job's locations are ['London', 'Ireland', 'Australia', 'New York'] (only ['Australia', 'Ireland', 'Poland', 'Singapore', 'United Kingdom', 'United States'])
 - Sales Representative at Clera: label='Latin America, Miami, Florida' but the job's locations are ['Miami'] (only ['United States'])
 - Technical Recruiter (FDE), LATAM at ElevenLabs: label='Latin America, Argentina, Brazil, Mexico +2 more' but the job's locations are ['Argentina', 'Brazil', 'Mexico', 'Chile'] (only ['Argentina', 'Brazil', 'Chile', 'Colombia', 'Mexico'])
 - Langfuse - DevRel Engineer, Events & Community (EMEA) at ClickHouse: label='Europe, Germany, Portugal, France +3 more' but the job's locations are ['Germany', 'Portugal', 'France', 'Spain'] (only ['France', 'Germany', 'Italy', 'Netherlands', 'Portugal', 'Spain'])
 - Data Scientist - Product Analytics at ElevenLabs: label='Europe, United Kingdom, Spain, Hungary +5 more' but the job's locations are ['United Kingdom', 'Spain', 'Hungary', 'Bulgaria'] (only ['Bulgaria', 'France', 'Germany', 'Hungary', 'Italy', 'Poland', 'Spain', 'United Kingdom'])
-- Senior Software Engineer - Go SDK - Language Clients at ClickHouse: label='North America, EMEA, New York, Chicago, Atlanta, Boston' but the job's locations are ['New York', 'Detroit', 'Chicago', 'Atlanta'] (only ['United States'])
 
-### pay-in-posting-but-card-says-not-stated (12)
+### pay-in-posting-but-card-says-not-stated (11)
 - Demand Generation & Campaign Operations Manager at Spotify: $102,981.00-$147,116.00
 - Senior Software Engineer, Back-end (Fraud) at Affirm: $32,000-$48,000
 - Manager, Business Technology at Webflow: 170,800 USD - 205,000
@@ -47,11 +44,11 @@
 ## Shape of the feed
 
 ```
-count: 1983
-bySource: {'Greenhouse': 880, 'Ashby': 696, 'Lever': 307, 'Recruitee': 100}
-pctEligibilityUnclear: 15.1
+count: 1985
+bySource: {'Ashby': 665, 'Greenhouse': 900, 'Lever': 316, 'Recruitee': 104}
+pctEligibilityUnclear: 15.0
 pctRemoteUnclear: 0.0
-pctWorldwide: 1.6
-pctEarlyCareer: 10.3
-pctSeniorPlus: 38.6
+pctWorldwide: 1.4
+pctEarlyCareer: 10.5
+pctSeniorPlus: 38.0
 ```
