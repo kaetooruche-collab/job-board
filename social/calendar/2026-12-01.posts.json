@@ -168,11 +168,12 @@
       "caption": "Do this before you apply.\n\nTell the board where you live. You'll see only the jobs open to you, each with where it hires from, the posted date, and the pay when it's stated. Apply goes to the original posting.\n\nLink in bio.\n\n#remotejobs #jobsearch #remotework #workfromhome",
       "day": "Fri",
       "time_utc": "15:00",
-      "note": "Daniel voiceover (KT, 27 Nov: 'I would like Daniel to voice V2'): narrate on 1 Dec (December budget, ~24 credits), re-time the slides to the voice, voice_qc. Until then the silent cut is in place and still publishable if narration fails.",
+      "note": "Daniel voiceover recorded 1 Dec (144 wpm, script matched). On the post day the daily run re-films the board and rebuilds the video (free), so the cards shown are open, verified and the posted ages are true. If the rebuild refuses, the post is skipped.",
       "copy_edits": "27 Nov (QA): rebuilt with footage that hides counts, the CV link and the second 'free'; closing slide 'Try it: type where you live'",
       "ai_voice": true,
       "ai_label": true,
-      "voiceover": "social/video-briefs/assets/v2/voiceover.txt"
+      "voiceover": "social/video-briefs/assets/v2/voiceover.txt",
+      "rebuild": "bash social/tools/rebuild_v2_voiced.sh social/output/2026-12-04/w49-p4"
     },
     {
       "id": "w49-p5",
