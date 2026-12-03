@@ -8,7 +8,7 @@ description: Daily runbook for the Yireh Careers social agency - on a posting da
 The gate decides; this session does not override it. Read `social/state.json` first.
 
 1. **Today's posts.** Find today's date in `social/calendar/*.posts.json`. None? Stop quietly.
-2. **Mode.** `drafts-only` or `hold`: stop and say so in one line. KT's "no" for the week: stop. KT's yes: continue. No answer and the deadline (23:00 Istanbul on the Monday before the week) has passed: **backup** — run `python3 social/tools/backup.py <posts.json> --date <today>` first; it swaps unapproved posts for KT-approved ones of the same series or holds them. Say in the report which posts ran as backups and which were held. Before the deadline with no answer: stop and remind KT once.
+2. **Mode.** `drafts-only` or `hold`: stop and say so in one line. KT's "no" for the week: stop. KT's yes: continue. No answer and the deadline (23:00 Istanbul on the Wednesday before the week starts; weeks run Thursday to Wednesday since 3 Dec 2026) has passed: **backup** — run `python3 social/tools/backup.py <posts.json> --date <today>` first; it swaps unapproved posts for KT-approved ones of the same series or holds them. Say in the report which posts ran as backups and which were held. Before the deadline with no answer: stop and remind KT once.
 3. **Fresh numbers and roles** (CLAUDE.md: numbers measured on the post day; roles re-opened that day):
    - `curl -s https://yirehcareers.vercel.app/jobs.json -o <scratchpad>/jobs.json`
    - Set each post's `measured_on` to today. Re-render: `python3 social/tools/render_posts.py <posts.json> --feed <scratchpad>/jobs.json --only <post id>` then `node social/tools/shoot.js <dir>`.

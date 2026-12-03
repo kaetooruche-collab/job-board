@@ -1,13 +1,13 @@
 {
-  "week": "2026-12-15",
-  "title": "Week of Tuesday 15 December 2026",
-  "status": "DRAFT by plan_week.py (2026-11-27). Mode: drafts-only. Posts marked needs_writing are finished in the Monday session.",
+  "week": "2026-12-17",
+  "title": "Week of Thursday 17 December 2026",
+  "status": "DRAFT by plan_week.py (2026-11-27). Mode: drafts-only. Posts marked needs_writing are finished in the Monday session. | 27 Nov-3 Dec: production slipped two posting days (KT out of tokens on 1 Dec); every post moved two slots later, Sundays stay off. Week keys are now Thursdays.",
   "measured_on": "2026-11-27",
   "test": "Hook wording per series (rotated); see each post.",
   "posts": [
     {
       "id": "w51-p1",
-      "date": "2026-12-15",
+      "date": "2026-12-17",
       "pillar": "proof",
       "format": "video",
       "series": "weekly-video",
@@ -38,13 +38,13 @@
         "facebook"
       ],
       "time_utc": "15:00",
-      "day": "Tue",
+      "day": "Thu",
       "funnel": "awareness",
       "goal_metric": "2-second hold rate and profile visits (TikTok Studio, Instagram Insights)"
     },
     {
       "id": "w51-p2",
-      "date": "2026-12-16",
+      "date": "2026-12-18",
       "pillar": "jobs",
       "format": "carousel",
       "series": "roles-carousel",
@@ -81,14 +81,14 @@
         "facebook"
       ],
       "time_utc": "15:00",
-      "day": "Wed",
+      "day": "Fri",
       "funnel": "consideration",
       "goal_metric": "board visits from the bio link (GoatCounter by utm_source) and saves"
     },
     {
       "id": "w51-p3",
-      "date": "2026-12-17",
-      "day": "Thu",
+      "date": "2026-12-19",
+      "day": "Sat",
       "time_utc": "15:00",
       "platforms": [
         "tiktok",
@@ -114,12 +114,12 @@
       "captions": {
         "tiktok": "The box at the top of the board that changes every job you see. #remotejobs #jobsearch #remotework #workfromhome"
       },
-      "rebuild": "bash social/tools/rebuild_zee_demo.sh social/output/2026-12-17/w51-p3",
+      "rebuild": "bash social/tools/rebuild_zee_demo.sh social/output/2026-12-19/w51-p3",
       "note": "On the post day the daily run re-films the board and rebuilds the video (free; Zee's voice and render reused), so the cards shown are open, verified and say the right posted age. If the rebuild refuses, skip the post. Facebook skipped: Buffer can't set the AI label. Pin to TikTok and Instagram profiles after it posts (KT does pinning in the apps)."
     },
     {
       "id": "w51-p4",
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "pillar": "jobs",
       "format": "image",
       "series": "role-single",
@@ -146,13 +146,13 @@
         "facebook"
       ],
       "time_utc": "15:00",
-      "day": "Fri",
+      "day": "Mon",
       "funnel": "consideration",
       "goal_metric": "board visits from the bio link (GoatCounter by utm_source)"
     },
     {
       "id": "w51-p5",
-      "date": "2026-12-19",
+      "date": "2026-12-22",
       "pillar": "jobs",
       "format": "carousel",
       "series": "roles-carousel",
@@ -189,13 +189,13 @@
         "facebook"
       ],
       "time_utc": "15:00",
-      "day": "Sat",
+      "day": "Tue",
       "funnel": "consideration",
       "goal_metric": "board visits from the bio link (GoatCounter by utm_source) and saves"
     },
     {
       "id": "w51-p6",
-      "date": "2026-12-21",
+      "date": "2026-12-23",
       "pillar": "tips",
       "format": "carousel",
       "series": "safety",
@@ -246,7 +246,7 @@
         "facebook"
       ],
       "time_utc": "15:00",
-      "day": "Mon",
+      "day": "Wed",
       "funnel": "awareness",
       "goal_metric": "saves and shares (Buffer, platform insights)"
     }
@@ -255,7 +255,7 @@
   "moved_out": [
     {
       "id": "w51-p3-tip",
-      "date": "2026-12-17",
+      "date": "2026-12-19",
       "pillar": "tips",
       "format": "carousel",
       "series": "tips",
@@ -306,7 +306,7 @@
         "facebook"
       ],
       "time_utc": "15:00",
-      "day": "Thu",
+      "day": "Sat",
       "funnel": "awareness",
       "goal_metric": "saves and shares (Buffer, platform insights)",
       "moved_out": "Replaced by Zee's board-demo video (KT, 27 Nov: 'Sure, let's do that'); QA had flagged this tip as overlapping V1."

@@ -55,7 +55,7 @@ def build(path: Path) -> Path:
              f"- **Hook:** {p['hook']}",
              f"- **Funnel:** {p.get('funnel', '?')} · **Judged by:** {p.get('goal_metric', '?')} · **Series:** {p.get('series', '-')}",
              f"- **Variable tested:** {p['variable']}",
-             f"- **Visuals:** {p['visuals']}"]
+             f"- **Visuals:** {p.get('visuals', p.get('note', ''))}"]
         if p.get("production"):
             d.append(f"- **Production:** {p['production']}")
         if p.get("ai_label"):

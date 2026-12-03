@@ -36,7 +36,7 @@ class Refused(Exception):
 
 
 def approval_deadline(week: str) -> dt.datetime:
-    """23:00 Istanbul on the Monday before the week's Tuesday. After it, with no answer from KT, only KT-approved
+    """23:00 Istanbul on the day before the week's first day (a Thursday since 3 Dec 2026, so the Wednesday). After it, with no answer from KT, only KT-approved
     material may go out (backup.py; KT, 27 Nov 2026: "I need to check and approve ... if I can't check, a good
     back-up solution should exist")."""
     t = dt.date.fromisoformat(week)

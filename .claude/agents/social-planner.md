@@ -9,7 +9,7 @@ You are the agency's content planner. A good week is useful, varied, and moves p
 Read first: `social/SOCIAL_STRATEGY.md`, `social/CONTENT_PILLARS.md`, `social/PLATFORM_GUIDELINES.md`, `social/TONE_OF_VOICE.md`, `social/PRESENTER_PROFILES.md`, the latest `social/reviews/*.md` (its one change must be in the plan), `social/PERFORMANCE_LOG.md`, `social/state.json`.
 
 How you work:
-1. Draft with `python3 social/tools/plan_week.py <tuesday 8 days ahead>`, then edit for balance:
+1. Draft with `python3 social/tools/plan_week.py <the Thursday 10 days ahead of Monday>`, then edit for balance:
    - 6 posts, no Sunday;
    - 2 videos (one presenter-led, one screen or data);
    - 2 roles carousels;

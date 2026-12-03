@@ -1,14 +1,14 @@
 {
-  "week": "2026-12-01",
-  "title": "Week of Tuesday 1 December 2026",
-  "status": "DRAFT for KT's approval (Phase 1: approve the week). Nothing is scheduled. Audience: people outside the US, wherever they live (KT, 26 Nov 2026). | Swaps applied 27 Nov (KT 'yes swaps'): V1 Tue, C1 Thu, V2 screen-led Fri, S1 Sat (Facebook); V3 Mon pending credits.",
+  "week": "2026-12-03",
+  "title": "Week of Thursday 3 December 2026",
+  "status": "DRAFT for KT's approval (Phase 1: approve the week). Nothing is scheduled. Audience: people outside the US, wherever they live (KT, 26 Nov 2026). | Swaps applied 27 Nov (KT 'yes swaps'): V1 Tue, C1 Thu, V2 screen-led Fri, S1 Sat (Facebook); V3 Mon pending credits. | 27 Nov-3 Dec: production slipped two posting days (KT out of tokens on 1 Dec); every post moved two slots later, Sundays stay off. Week keys are now Thursdays.",
   "measured_on": "2026-11-26",
   "test": "Week 1 test: does an on-screen hook in frame 0 and slower narration lift average watch time? V1 vs Video 1 (1.3 s on TikTok).",
   "posts": [
     {
       "id": "w49-p1",
-      "date": "2026-12-01",
-      "day": "Tue",
+      "date": "2026-12-03",
+      "day": "Thu",
       "time_utc": "15:00",
       "pillar": "eligibility",
       "series": "weekly-video",
@@ -38,8 +38,8 @@
     },
     {
       "id": "w49-p2",
-      "date": "2026-12-02",
-      "day": "Wed",
+      "date": "2026-12-04",
+      "day": "Fri",
       "time_utc": "15:00",
       "platforms": [
         "instagram",
@@ -82,7 +82,7 @@
     },
     {
       "id": "w49-p3",
-      "date": "2026-12-03",
+      "date": "2026-12-05",
       "pillar": "eligibility",
       "series": "numbers",
       "format": "carousel",
@@ -145,13 +145,13 @@
           }
         ]
       },
-      "day": "Thu",
+      "day": "Sat",
       "time_utc": "15:00",
       "copy_edits": "27 Nov (QA): numbers now add up (other slide), 'Location not stated', no board numbers in the caption, gain-framed caption"
     },
     {
       "id": "w49-p4",
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "pillar": "demo",
       "series": "demo",
       "format": "video",
@@ -166,19 +166,19 @@
       "hook": "Do this before you apply.",
       "variable": "Screen-led video with an AI voiceover (Daniel's voice), no presenter on screen; against presenter-led V1",
       "caption": "Do this before you apply.\n\nTell the board where you live. You'll see only the jobs open to you, each with where it hires from, the posted date, and the pay when it's stated. Apply goes to the original posting.\n\nLink in bio.\n\n#remotejobs #jobsearch #remotework #workfromhome",
-      "day": "Fri",
+      "day": "Mon",
       "time_utc": "15:00",
       "note": "Daniel voiceover recorded 1 Dec (144 wpm, script matched). On the post day the daily run re-films the board and rebuilds the video (free), so the cards shown are open, verified and the posted ages are true. If the rebuild refuses, the post is skipped.",
       "copy_edits": "27 Nov (QA): rebuilt with footage that hides counts, the CV link and the second 'free'; closing slide 'Try it: type where you live'",
       "ai_voice": true,
       "ai_label": true,
       "voiceover": "social/video-briefs/assets/v2/voiceover.txt",
-      "rebuild": "bash social/tools/rebuild_v2_voiced.sh social/output/2026-12-04/w49-p4"
+      "rebuild": "bash social/tools/rebuild_v2_voiced.sh social/output/2026-12-07/w49-p4"
     },
     {
       "id": "w49-p5",
-      "date": "2026-12-05",
-      "day": "Sat",
+      "date": "2026-12-08",
+      "day": "Tue",
       "time_utc": "15:00",
       "platforms": [
         "instagram",
@@ -220,7 +220,7 @@
     },
     {
       "id": "w49-p7",
-      "date": "2026-12-05",
+      "date": "2026-12-08",
       "pillar": "brand",
       "series": "trust",
       "format": "image",
@@ -245,14 +245,14 @@
           }
         ]
       },
-      "day": "Sat",
+      "day": "Tue",
       "time_utc": "15:00",
       "copy_edits": "27 Nov (QA): gain-led headline, no stacked disclaimers, caption links /verify directly, 4 tags"
     },
     {
       "id": "w49-p6",
-      "date": "2026-12-07",
-      "day": "Mon",
+      "date": "2026-12-09",
+      "day": "Wed",
       "time_utc": "15:00",
       "platforms": [
         "tiktok",
@@ -285,8 +285,8 @@
   "moved_out": [
     {
       "id": "w49-p1",
-      "date": "2026-12-01",
-      "day": "Tue",
+      "date": "2026-12-03",
+      "day": "Thu",
       "time_utc": "15:00",
       "platforms": [
         "tiktok",
@@ -331,8 +331,8 @@
     },
     {
       "id": "w49-p3",
-      "date": "2026-12-03",
-      "day": "Thu",
+      "date": "2026-12-05",
+      "day": "Sat",
       "time_utc": "15:00",
       "platforms": [
         "instagram",
@@ -388,8 +388,8 @@
     },
     {
       "id": "w49-p4",
-      "date": "2026-12-04",
-      "day": "Fri",
+      "date": "2026-12-07",
+      "day": "Mon",
       "time_utc": "15:00",
       "platforms": [
         "instagram",
@@ -420,8 +420,8 @@
     },
     {
       "id": "w49-p6-carousel",
-      "date": "2026-12-07",
-      "day": "Mon",
+      "date": "2026-12-09",
+      "day": "Wed",
       "time_utc": "15:00",
       "platforms": [
         "instagram",

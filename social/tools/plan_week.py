@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Draft a week's posts (Tue to Mon) as social/calendar/<tuesday>.posts.json, from the live feed, the hook bank and
+"""Draft a week's posts (Thu to Wed since 3 Dec 2026) as social/calendar/<thursday>.posts.json, from the live feed, the hook bank and
 the tip library. The Monday session finishes anything marked needs_writing, then the checker and the calendar page run.
 
-    python3 social/tools/plan_week.py 2026-12-15            # the Tuesday that starts the week
+    python3 social/tools/plan_week.py 2026-12-24            # the Thursday that starts the week
     python3 social/tools/plan_week.py 2026-12-15 --feed jobs.json --force
 
 Slots follow the format plan (social/research/2026-11-27-formats-and-colour.md). Until state.json says
@@ -34,8 +34,9 @@ GOALS = {
     "tips": ("awareness", "saves and shares (Buffer, platform insights)"),
     "safety": ("awareness", "saves and shares (Buffer, platform insights)"),
 }
-# Day offset from Tuesday, series. Sunday is left empty (research/2026-11-26-posting-times.md).
-SLOTS = [(0, "weekly-video"), (1, "roles-carousel"), (2, "tips"), (3, "role-single"), (4, "roles-carousel"), (6, "safety")]
+# Day offset from Thursday (week start since 3 Dec 2026, when production slipped two posting days), series.
+# Sunday is left empty (research/2026-11-26-posting-times.md): Thu, Fri, Sat, Mon, Tue, Wed.
+SLOTS = [(0, "weekly-video"), (1, "roles-carousel"), (2, "tips"), (4, "role-single"), (5, "roles-carousel"), (6, "safety")]
 
 
 def history(exclude: str | None = None) -> list[dict]:
@@ -117,12 +118,12 @@ def roles_post(pid, date, series, hook, count, stats):
             "number_dated_on_screen": True}
 
 
-def build(tuesday: str, jobs: list[dict], state: dict) -> dict:
-    t = dt.date.fromisoformat(tuesday)
-    if t.weekday() != 1:
-        raise SystemExit(f"{tuesday} is not a Tuesday")
+def build(thursday: str, jobs: list[dict], state: dict) -> dict:
+    t = dt.date.fromisoformat(thursday)
+    if t.weekday() != 3:
+        raise SystemExit(f"{thursday} is not a Thursday")
     stats = feed.stats(jobs)
-    used = history(exclude=f"{tuesday}.posts.json")
+    used = history(exclude=f"{thursday}.posts.json")
     wk = f"w{t.isocalendar()[1]}"
     posts = []
     for n, (offset, series) in enumerate(SLOTS, 1):
@@ -163,22 +164,22 @@ def build(tuesday: str, jobs: list[dict], state: dict) -> dict:
         p.setdefault("funnel", GOALS[series][0])
         p.setdefault("goal_metric", GOALS[series][1])
         posts.append(p)
-    return {"week": tuesday, "title": f"Week of Tuesday {t.day} {t:%B %Y}",
+    return {"week": thursday, "title": f"Week of Thursday {t.day} {t:%B %Y}",
             "status": f"DRAFT by plan_week.py ({dt.date.today().isoformat()}). Mode: {state.get('mode')}. Posts marked needs_writing are finished in the Monday session.",
             "measured_on": stats["measured_on"], "test": "Hook wording per series (rotated); see each post.", "posts": posts}
 
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("tuesday")
+    ap.add_argument("thursday")
     ap.add_argument("--feed")
     ap.add_argument("--force", action="store_true")
     a = ap.parse_args(argv)
-    out = CAL / f"{a.tuesday}.posts.json"
+    out = CAL / f"{a.thursday}.posts.json"
     if out.exists() and not a.force:
         raise SystemExit(f"{out.name} exists (use --force to replace a draft)")
     state = json.loads((ROOT / "social" / "state.json").read_text(encoding="utf-8"))
-    week = build(a.tuesday, feed.load(a.feed), state)
+    week = build(a.thursday, feed.load(a.feed), state)
     out.write_text(json.dumps(week, indent=2, ensure_ascii=False), encoding="utf-8")
     todo = [p["id"] for p in week["posts"] if p.get("needs_writing")]
     print(out, f"{len(week['posts'])} posts;", "needs writing: " + (", ".join(todo) if todo else "none"))
