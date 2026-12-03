@@ -109,7 +109,7 @@ def roles_post(pid, date, series, hook, count, stats):
         {"t": "jobs", "count": count},
         {"t": "cta", "title": "Find yours on the board", "sub": "Type where you live and see only the jobs open to you."}])
     body = ("Where you can apply from, the posted date and the pay (if the posting states it) are on the card. The original posting is one tap away on the board."
-            if plain else "Each is open worldwide or across a whole region, and we opened every posting today to check it's still live. Swipe for where you can apply from, the posted date and the pay, if stated.")
+            if plain else "Each is open worldwide or across a whole region, and we opened every posting to check it's still live. Swipe for where you can apply from, the posted date and the pay, if stated.")
     caption = f"{hook}\n\n{body}\n\nLink in bio. Check each employer's rules for your country before you apply.\n\n{TAGS['roles']}"
     return {"id": pid, "date": date, "pillar": "jobs", "format": "image" if plain else "carousel", "series": series,
             "title": f"Real roles ({'single image' if plain else 'carousel'})", "hook": hook, "caption": caption,
