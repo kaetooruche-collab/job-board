@@ -23,6 +23,12 @@ The gate decides; this session does not override it. Read `social/state.json` fi
 8. **Record.** `python3 social/tools/buffer_payloads.py <posts.json> --record <post id>:<platform>:<buffer id>` for each, then commit `social/post-log.csv`.
 9. **Report** one line per post: scheduled for when, on which platforms, Buffer id. Any refusal or skipped post: also send one PushNotification to KT saying which post and why (they may not open the session).
 
+## Look-ahead (KT, 3 Dec 2026: "I don't want to be limited by you going offline"; a session or tokens can end at any time)
+- After today's posts are scheduled, also prepare and schedule **the next posting day's** posts (skip Sundays): run steps 3-8 for that date. The gate allows posts that show live board facts (featured roles or dated numbers) at most **one day** before their post day, with numbers measured and roles re-opened **today**; their captions must not say "today". Check the dates on the slides stay true (they say when the board was counted).
+- Posts with **no live facts** (scam tips, region explainers, tips, the CV-check post, presenter videos without job cards) may be scheduled further ahead whenever Buffer's cap allows. Buffer's plan shows `scheduledPosts: 10`; count what is scheduled first (`list_posts` status scheduled) and never fill more than 8, so the next day's run always has room. A refusal from Buffer for the cap: stop scheduling further ahead and say so.
+- A post whose day has passed without being scheduled (the session was down): report it to KT; never backfill it by publishing now, and never move a later post earlier. Ask KT how to re-slot.
+- A post that already exists in Buffer (check `post-log.csv` and `list_posts`) is never created twice.
+
 Never: reply to comments or DMs (KT's), spend BHuman credits beyond `bhuman_monthly_credit_budget`, publish "now" instead of scheduling, or post to a channel not listed in the agency skill.
 
 After publishing or logging results, run `python3 social/tools/catalog.py` and commit `social/CATALOG.*`.

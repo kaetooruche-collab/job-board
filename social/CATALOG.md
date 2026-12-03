@@ -12,7 +12,7 @@
 | 2026-12-03 | w49-p1 | scheduled | video | tiktok instagram | You find a remote job that actually fits. | yes | tiktok: -; instagram: - |
 | 2026-12-03 | w49-p1 | moved-out | video | tiktok instagram facebook | Stop paying to look at remote jobs. | yes | tiktok: -; instagram: - |
 | 2026-12-04 | v2-screen | proposal-draft | video | tiktok instagram facebook | Do this before you apply. |  |  |
-| 2026-12-04 | w49-p2 | ready | carousel | instagram tiktok facebook | Remote roles that aren't limited to one country. | yes |  |
+| 2026-12-04 | w49-p2 | scheduled | carousel | instagram tiktok facebook | Remote roles that aren't limited to one country. | yes | instagram: -; tiktok: -; facebook: -; instagram_story: - |
 | 2026-12-05 | s1-we-check-the-job | proposal-draft | image | facebook | We check the job. Not the employer. |  |  |
 | 2026-12-05 | w49-p3 | ready | carousel | instagram tiktok facebook | We sorted our whole board by who can apply. | yes |  |
 | 2026-12-05 | w49-p3 | moved-out | carousel | instagram tiktok facebook | "Remote" doesn't always mean anywhere. | yes |  |
