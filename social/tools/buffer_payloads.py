@@ -132,6 +132,16 @@ def payloads_for(post: dict, today: str, check_urls: bool = True, formats: bool 
         raise Refused(f"{post['id']}: format plan: the single-role post goes out as a short video (run slides_to_video.py)")
     if post.get("format") == "video" and not videos:
         raise Refused(f"{post['id']}: no video file in {d.relative_to(ROOT)}")
+    # Look-ahead (KT, 3 Dec 2026): a post that shows live board facts (featured roles or dated numbers) may be scheduled
+    # at most one day before its post day, with the checks done today. Posts with no live facts may go further ahead.
+    live = bool(manifest.get("jobs")) or bool(post.get("measured_on"))
+    if live:
+        ahead = (dt.date.fromisoformat(post["date"]) - dt.date.fromisoformat(today)).days
+        if ahead > 1:
+            raise Refused(f"{post['id']}: shows live board facts; schedule it at most one day ahead (post day {post['date']}, today {today})")
+        mo = post.get("measured_on")
+        if mo and mo not in (today, post["date"]):
+            raise Refused(f"{post['id']}: numbers measured {mo}; re-measure today ({today}) before scheduling")
     for j in manifest.get("jobs", []):
         c = j.get("check") or {}
         if not c.get("ok") or c.get("checked_open_on") != today:

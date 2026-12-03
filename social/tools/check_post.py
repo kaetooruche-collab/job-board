@@ -19,6 +19,7 @@ Nothing here edits a post: it only reports.
 from __future__ import annotations
 
 import argparse
+import datetime as dt
 import json
 import re
 import sys
@@ -221,6 +222,15 @@ def _all_text(post: dict) -> dict[str, str]:
     return parts
 
 
+def _measured_day_before(measured_on: str, post_date: str | None) -> bool:
+    """KT (3 Dec 2026, to keep posts going when no session is running): numbers and roles may be measured and checked
+    the day before the post day, not earlier."""
+    try:
+        return (dt.date.fromisoformat(post_date) - dt.date.fromisoformat(measured_on)).days == 1
+    except (TypeError, ValueError):
+        return False
+
+
 def check_post(post: dict, mode: str = "draft") -> list[Finding]:
     f: list[Finding] = []
     if post.get("needs_writing"):
@@ -264,8 +274,8 @@ def check_post(post: dict, mode: str = "draft") -> list[Finding]:
         mo = post.get("measured_on")
         if not mo:
             f.append(Finding(BLOCK, "numbers", f"numbers {numbers[:5]} have no measured_on date"))
-        elif mode == "schedule" and mo != post.get("date"):
-            f.append(Finding(BLOCK, "numbers", f"numbers measured {mo}, post goes out {post.get('date')}: re-measure on the day"))
+        elif mode == "schedule" and mo != post.get("date") and not _measured_day_before(mo, post.get("date")):
+            f.append(Finding(BLOCK, "numbers", f"numbers measured {mo}, post goes out {post.get('date')}: re-measure the day before or on the day (KT, 3 Dec 2026: look-ahead of one day)"))
         elif mode == "draft" and mo != post.get("date"):
             f.append(Finding(WARN, "numbers", f"numbers measured {mo}; re-measure on {post.get('date')} before scheduling"))
         # Numbers that are our own service terms (read from a page) need no "live board" date line.

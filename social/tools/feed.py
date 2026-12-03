@@ -83,8 +83,26 @@ def is_audience_open(job: dict) -> bool:
 NARROW_REGIONS = {"North America"}
 
 
+_PLACE_EXTRA = re.compile(r"\b(qu[eé]bec|ontario|alberta|british columbia|new york|nyc|california|texas|florida|london|bay area|"
+                         r"mumbai|bangalore|bengaluru|singapore|dubai|sydney|melbourne|berlin|paris|amsterdam|toronto|vancouver)\b", re.I)
+# Licensed or regulated professions: a posting can be open "remotely" yet only to people licensed in one place.
+_LICENSED = re.compile(r"\b(psychotherapist|therapist|psychologist|counsel+or|nurse|physician|doctor|pharmacist|dentist|"
+                      r"attorney|lawyer|paralegal|solicitor|cpa|accountant|auditor|teacher|social worker|clinician|"
+                      r"radiolog\w+|surgeon|veterinar\w+)\b", re.I)
+
+
 def _title_names_country(title: str) -> bool:
+    """True when the title names a country, province, state or city, or a licensed profession (QA 27 Nov and 3 Dec:
+    'Head of US', 'Psychotherapist - Québec'): such roles are tied to one place whatever the card says."""
     import check_post
+    if _PLACE_EXTRA.search(title or "") or _LICENSED.search(title or ""):
+        return True
+    try:
+        import verify_source
+        if verify_source.countries_in(title or ""):
+            return True
+    except Exception:
+        pass
     return bool(check_post._country_hits(title, set())[0])
 
 

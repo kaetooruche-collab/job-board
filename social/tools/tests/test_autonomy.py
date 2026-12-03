@@ -230,3 +230,43 @@ def test_recruitee_custom_domain_reads_the_slug_feed(monkeypatch):
     monkeypatch.setattr(verify_source, "_get", lambda url: seen.append(url) or {"offers": [{"slug": "x", "locations": [], "description": "", "requirements": ""}]})
     verify_source.fetch("https://transperfect.com/o/x", "TransPerfect")
     assert seen == ["https://transperfect.recruitee.com/api/offers/"]
+
+
+def test_look_ahead_one_day_for_live_facts_not_more():
+    import check_post as cp
+    base = {"id": "t", "date": "2026-12-04", "platforms": ["instagram"], "pillar": "tips", "format": "carousel",
+            "funnel": "awareness", "goal_metric": "saves", "caption": "27 roles open to anyone.", "measured_on": "2026-12-03",
+            "number_dated_on_screen": True}
+    blocked = [x for x in cp.check_post(base, "schedule") if x.level == cp.BLOCK and x.rule == "numbers"]
+    assert not blocked, "measured the day before the post day is allowed"
+    older = dict(base, measured_on="2026-12-02")
+    assert [x for x in cp.check_post(older, "schedule") if x.level == cp.BLOCK and x.rule == "numbers"]
+
+
+def test_gate_refuses_live_posts_more_than_a_day_ahead(tmp_path, monkeypatch):
+    import buffer_payloads as bp
+    post = {"id": "t", "date": "2026-12-08", "platforms": ["instagram"], "pillar": "tips", "format": "carousel",
+            "funnel": "awareness", "goal_metric": "saves", "caption": "x", "measured_on": "2026-12-03", "render": {"slides": []}}
+    monkeypatch.setattr(bp.check_post, "check_post", lambda p, m: [])
+    d = bp.ROOT / "social" / "output" / "2026-12-08" / "t-lookahead-test"
+    post["id"] = "t-lookahead-test"
+    d.mkdir(parents=True, exist_ok=True)
+    (d / "01.jpg").write_bytes(b"x")
+    try:
+        with pytest.raises(bp.Refused, match="at most one day ahead"):
+            bp.payloads_for(post, "2026-12-03", check_urls=False)
+    finally:
+        (d / "01.jpg").unlink(); d.rmdir()
+
+
+@pytest.mark.parametrize("title,expected", [
+    ("Psychotherapist - Québec", True),          # 3 Dec: licensed role in one place, labelled Worldwide
+    ("Account Executive, NYC", True),
+    ("Senior Nurse Practitioner", True),
+    ("Engineer - Toronto", True),
+    ("Software Engineer - Pipelines", False),
+    ("Customer Support Specialist", False),
+])
+def test_featuring_skips_place_and_licensed_titles(title, expected):
+    import feed
+    assert feed._title_names_country(title) is expected
