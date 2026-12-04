@@ -9,8 +9,8 @@
 | 2026-11-26 | video1 | published |  | instagram | You're halfway through a remote job application... and then  |  | reach 8; 12 views, avg watch 6.28s |
 | 2026-11-27 | video1 | published |  | facebook |  |  | reach 0 |
 | 2026-12-03 | c1-what-remote-meant | proposal-draft | carousel | instagram tiktok facebook | We sorted 1,987 remote jobs by who can apply. |  |  |
-| 2026-12-03 | w49-p1 | scheduled | video | tiktok instagram | You find a remote job that actually fits. | yes | tiktok: -; instagram: - |
-| 2026-12-03 | w49-p1 | moved-out | video | tiktok instagram facebook | Stop paying to look at remote jobs. | yes | tiktok: -; instagram: - |
+| 2026-12-03 | w49-p1 | published | video | tiktok instagram | You find a remote job that actually fits. | yes | tiktok: 391 views, avg watch 1.68s; instagram: reach 3; 4 vi |
+| 2026-12-03 | w49-p1 | moved-out | video | tiktok instagram facebook | Stop paying to look at remote jobs. | yes | tiktok: 391 views, avg watch 1.68s; instagram: reach 3; 4 vi |
 | 2026-12-04 | v2-screen | proposal-draft | video | tiktok instagram facebook | Do this before you apply. |  |  |
 | 2026-12-04 | w49-p2 | scheduled | carousel | instagram tiktok facebook | Remote roles that aren't limited to one country. | yes | instagram: -; tiktok: -; facebook: -; instagram_story: - |
 | 2026-12-05 | s1-we-check-the-job | proposal-draft | image | facebook | We check the job. Not the employer. |  |  |
