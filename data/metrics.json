@@ -1,50 +1,50 @@
 {
- "generatedAt": "2026-12-04T07:11:36.174493+00:00",
+ "generatedAt": "2026-12-04T07:51:04.508012+00:00",
  "activeListings": 1989,
- "rawCandidates": 42205,
+ "rawCandidates": 42209,
  "sentToReview": 638,
  "brokenLinksDropped": 10,
  "percentConfirmedRemote": 100.0,
  "percentWithStatedEligibility": 84.1,
  "byArrangement": {
-  "fully_remote": 350,
-  "remote_geo_restricted": 1639
+  "remote_geo_restricted": 1639,
+  "fully_remote": 350
  },
  "byEligibilityType": {
+  "countries": 1575,
+  "timezone": 7,
   "unclear": 316,
-  "countries": 1576,
   "region": 57,
-  "timezone": 6,
   "worldwide": 34
  },
  "byLevel": {
   "senior": 561,
-  "unspecified": 306,
   "mid": 709,
+  "unspecified": 306,
   "junior": 198,
   "leadership": 198,
   "internship": 9,
   "entry": 8
  },
  "byCategory": {
+  "Business & Analysis": 61,
+  "Healthcare & Life Sciences": 151,
   "Software & Engineering": 507,
-  "Sales": 294,
+  "Sales": 293,
   "Finance & Accounting": 119,
   "IT & Security": 85,
   "Education & Language": 20,
-  "Healthcare & Life Sciences": 150,
   "Data & Analytics": 69,
   "Marketing & Communications": 163,
   "Research": 33,
   "Customer Service & Support": 107,
   "Administration & Operations": 59,
-  "Business & Analysis": 60,
   "Legal & Compliance": 51,
   "Product & Project": 64,
   "Design & Creative": 59,
   "Supply Chain & Procurement": 17,
   "Translation & Interpretation": 18,
-  "Human Resources & Recruiting": 64,
+  "Human Resources & Recruiting": 63,
   "Writing & Editing": 14,
   "Other": 35,
   "Trust, Safety & Moderation": 1
@@ -59,13 +59,13 @@
  "note": "Search-to-apply click-through and user engagement come from GoatCounter, not this file.",
  "linkCheck": {
   "verifiedBy": "employer feed",
-  "inFeed": 2582,
+  "inFeed": 2586,
   "checked": 60,
-  "alive": 58,
-  "dead": 2,
-  "unknown": 0,
-  "deadShare": 0.0333,
-  "failRate": 0.0333,
+  "alive": 59,
+  "dead": 0,
+  "unknown": 1,
+  "deadShare": 0.0,
+  "failRate": 0.0167,
   "baselineRate": null,
   "degraded": false,
   "degradedStreak": 0,
@@ -75,8 +75,10 @@
   "newHeldUntilChecked": 0,
   "droppedDead": 10,
   "droppedUnverifiable": 0,
-  "firstPassUnknown": 0,
+  "firstPassUnknown": 1,
   "recoveredOnRetry": 0,
-  "unknownReasons": {}
+  "unknownReasons": {
+   "http-403": 2
+  }
  }
 }
