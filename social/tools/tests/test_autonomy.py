@@ -270,3 +270,11 @@ def test_gate_refuses_live_posts_more_than_a_day_ahead(tmp_path, monkeypatch):
 def test_featuring_skips_place_and_licensed_titles(title, expected):
     import feed
     assert feed._title_names_country(title) is expected
+
+
+def test_facebook_text_keeps_a_paragraph_break_when_the_bio_line_is_mid_paragraph():
+    import buffer_payloads as bp
+    post = {"id": "t1", "caption": "Swipe for the split, then type where you live on the board. Link in bio.\n\n#a #b"}
+    out = bp.facebook_text(post)
+    assert "board.\n\nOn the board: https://yirehcareers.vercel.app/?utm_source=facebook&utm_campaign=t1" in out
+    assert "board.On the board" not in out and out.rstrip().endswith("#a #b")

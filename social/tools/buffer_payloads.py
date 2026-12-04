@@ -97,8 +97,15 @@ def facebook_text(post: dict) -> str:
         return text
     line = f"See them on the board: {url}" if post.get("pillar") == "jobs" else f"On the board: {url}"
     pat = re.compile(r"[^.\n]*\blink(?:'s)? in (?:the )?bio\b[^.\n]*\.?", re.I)
-    if pat.search(text):
-        new = pat.sub(line, text, count=1)
+    m = pat.search(text)
+    if m:
+        # the matched sentence may start mid-paragraph (" Link in bio."): keep a paragraph break before the link line
+        before = text[:m.start()]
+        lead = "" if (before == "" or before.endswith("\n")) else "\n\n"
+        new = before + lead + line + text[m.end():]
+        new = re.sub(r"(?<=\S)[ \t]+(?=" + re.escape(url) + ")", "", new, count=1) if not lead else new
+        new = new.replace(lead + line, lead + line, 1)
+        new = re.sub(r"\n\n[ \t]+", "\n\n", new)
         return re.sub(re.escape(url) + r"[ \t]+", url + "\n\n", new, count=1)   # anything after the link starts a new paragraph
     parts = re.split(r"\n(?=#)", text, maxsplit=1)            # put the link before the hashtags
     return parts[0].rstrip() + "\n\n" + line + ("\n\n" + parts[1] if len(parts) > 1 else "")

@@ -14,8 +14,8 @@
 | 2026-12-04 | v2-screen | proposal-draft | video | tiktok instagram facebook | Do this before you apply. |  |  |
 | 2026-12-04 | w49-p2 | scheduled | carousel | instagram tiktok facebook | Remote roles that aren't limited to one country. | yes | instagram: -; tiktok: -; facebook: -; instagram_story: - |
 | 2026-12-05 | s1-we-check-the-job | proposal-draft | image | facebook | We check the job. Not the employer. |  |  |
-| 2026-12-05 | w49-p3 | ready | carousel | instagram tiktok facebook | We sorted our whole board by who can apply. | yes |  |
-| 2026-12-05 | w49-p3 | moved-out | carousel | instagram tiktok facebook | "Remote" doesn't always mean anywhere. | yes |  |
+| 2026-12-05 | w49-p3 | scheduled | carousel | instagram tiktok facebook | We sorted our whole board by who can apply. | yes | instagram: -; tiktok: -; facebook: - |
+| 2026-12-05 | w49-p3 | moved-out | carousel | instagram tiktok facebook | "Remote" doesn't always mean anywhere. | yes | instagram: -; tiktok: -; facebook: - |
 | 2026-12-07 | v3-cards | proposal-draft | carousel | instagram | Three messages a real employer won't send you. |  |  |
 | 2026-12-07 | w49-p4 | ready | video | tiktok instagram facebook | Do this before you apply. | yes |  |
 | 2026-12-07 | w49-p4 | moved-out | image | instagram tiktok facebook | A remote role that's open worldwide. | yes |  |
