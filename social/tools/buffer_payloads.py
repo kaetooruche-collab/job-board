@@ -143,9 +143,9 @@ def payloads_for(post: dict, today: str, check_urls: bool = True, formats: bool 
     # at most one day before its post day, with the checks done today. Posts with no live facts may go further ahead.
     live = bool(manifest.get("jobs")) or bool(post.get("measured_on"))
     if live:
-        ahead = (dt.date.fromisoformat(post["date"]) - dt.date.fromisoformat(today)).days
+        ahead = check_post.posting_days_between(today, post["date"])
         if ahead > 1:
-            raise Refused(f"{post['id']}: shows live board facts; schedule it at most one day ahead (post day {post['date']}, today {today})")
+            raise Refused(f"{post['id']}: shows live board facts; schedule it at most one posting day ahead (post day {post['date']}, today {today})")
         mo = post.get("measured_on")
         if mo and mo not in (today, post["date"]):
             raise Refused(f"{post['id']}: numbers measured {mo}; re-measure today ({today}) before scheduling")

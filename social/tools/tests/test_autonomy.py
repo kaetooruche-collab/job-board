@@ -253,7 +253,7 @@ def test_gate_refuses_live_posts_more_than_a_day_ahead(tmp_path, monkeypatch):
     d.mkdir(parents=True, exist_ok=True)
     (d / "01.jpg").write_bytes(b"x")
     try:
-        with pytest.raises(bp.Refused, match="at most one day ahead"):
+        with pytest.raises(bp.Refused, match="at most one posting day ahead"):
             bp.payloads_for(post, "2026-12-03", check_urls=False)
     finally:
         (d / "01.jpg").unlink(); d.rmdir()
@@ -278,3 +278,10 @@ def test_facebook_text_keeps_a_paragraph_break_when_the_bio_line_is_mid_paragrap
     out = bp.facebook_text(post)
     assert "board.\n\nOn the board: https://yirehcareers.vercel.app/?utm_source=facebook&utm_campaign=t1" in out
     assert "board.On the board" not in out and out.rstrip().endswith("#a #b")
+
+
+def test_saturday_to_monday_is_one_posting_day():
+    import check_post as cp
+    assert cp.posting_days_between("2026-12-05", "2026-12-07") == 1     # Sunday is a day off
+    assert cp.posting_days_between("2026-12-04", "2026-12-07") == 2
+    assert cp._measured_day_before("2026-12-05", "2026-12-07") is True

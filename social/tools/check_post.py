@@ -222,11 +222,23 @@ def _all_text(post: dict) -> dict[str, str]:
     return parts
 
 
+def posting_days_between(earlier: str, later: str) -> int:
+    """Posting days (Monday to Saturday; Sunday is a day off) after `earlier` up to and including `later`.
+    Saturday to Monday is 1, so the Monday post can be checked on the Saturday (KT, 3 Dec 2026: one posting day ahead)."""
+    a, b = dt.date.fromisoformat(earlier), dt.date.fromisoformat(later)
+    n, d = 0, a
+    while d < b:
+        d += dt.timedelta(days=1)
+        if d.weekday() != 6:
+            n += 1
+    return n
+
+
 def _measured_day_before(measured_on: str, post_date: str | None) -> bool:
     """KT (3 Dec 2026, to keep posts going when no session is running): numbers and roles may be measured and checked
     the day before the post day, not earlier."""
     try:
-        return (dt.date.fromisoformat(post_date) - dt.date.fromisoformat(measured_on)).days == 1
+        return posting_days_between(measured_on, post_date) == 1
     except (TypeError, ValueError):
         return False
 
