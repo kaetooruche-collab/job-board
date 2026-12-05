@@ -1,8 +1,8 @@
-# Quality report, 2026-12-05T07:36+00:00
+# Quality report, 2026-12-05T20:23+00:00
 
 - Published: **1987**
 - Held back by a quality rule (not published): **13**
-- Warnings (published, but look): **38**
+- Warnings (published, but look): **39**
 
 ## Held back
 
@@ -36,12 +36,12 @@
 - Senior Accountant at Affirm: $16,000 - $24,000
 - Demand Generation & Campaign Operations Manager at Spotify: $102,981.00-$147,116.00
 
-### region-label-wider-than-location (5)
+### region-label-wider-than-location (6)
 - Senior Software Engineer at Doximity: label='South America, United States, Canada' but location='San Francisco, CA or Remote (U.S.)'
+- Technical Support Engineer 2 at Twilio: label='EMEA, India, Bengaluru, Delhi' but location='Remote - India'
 - Software Development Engineer 3 at Twilio: label='Latin America, EMEA, United States' but location='Remote - US'
 - Machine Learning Engineer 4 at Twilio: label='EMEA, United States' but location='Remote - US'
 - Cloud Engineer at Valtech: label='Europe, Canada, Ontario, Quebec' but location='Canada - Remote'
-- Senior Software Engineer, Data Platform at Doximity: label='South America, United States, Canada' but location='San Francisco, CA or Remote (U.S.)'
 
 ### eligibility-label-partly-unsupported (2)
 - Behavioral Threat Assessment Manager, Australia (Remote) at Concentric: not found in evidence: ['Singapore']
@@ -51,10 +51,10 @@
 
 ```
 count: 1987
-bySource: {'Greenhouse': 931, 'Ashby': 619, 'Lever': 321, 'Recruitee': 116}
-pctEligibilityUnclear: 15.8
+bySource: {'Ashby': 622, 'Greenhouse': 939, 'Lever': 312, 'Recruitee': 114}
+pctEligibilityUnclear: 15.1
 pctRemoteUnclear: 0.0
 pctWorldwide: 1.7
-pctEarlyCareer: 10.3
-pctSeniorPlus: 38.2
+pctEarlyCareer: 10.1
+pctSeniorPlus: 38.5
 ```
