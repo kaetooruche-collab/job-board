@@ -1,8 +1,8 @@
-# Quality report, 2026-12-05T20:23+00:00
+# Quality report, 2026-12-06T07:23+00:00
 
-- Published: **1987**
-- Held back by a quality rule (not published): **13**
-- Warnings (published, but look): **39**
+- Published: **1988**
+- Held back by a quality rule (not published): **12**
+- Warnings (published, but look): **40**
 
 ## Held back
 
@@ -17,17 +17,14 @@
 - Product Operations Manager at Monzo: 00 - £68,000 ➕ Incentive Awards tied to your performance.  📍This role is based in our London office  ⏰ We offer flexible working hours and trust you to work en
 - Global Director of Sales at Monzo: 00 ➕ equity & Incentive Awards tied to your performance.  📍 This role is based in our London office  ⏰ We offer flexible working hours and trust you to work en
 
-### not-a-job-posting (1)
-- Let's stay in touch.  Join our Talent Community! at Box: Let's stay in touch.  Join our Talent Community!
-
 ## Warnings
 
-### eligibility-label-wider-than-job-locations (21)
+### eligibility-label-wider-than-job-locations (22)
+- Sales Representative at Clera: label='Latin America, Miami, Florida, United States' but the job's locations are ['Miami'] (only ['United States'])
 - Staff Product Designer, Graphics & Motion at GoHighLevel: label='United Kingdom, United States, Spain' but the job's locations are ['United Kingdom'] (only ['United Kingdom'])
 - Staff Product Designer, Graphics & Motion at GoHighLevel: label='United States, United Kingdom, Spain' but the job's locations are ['United States'] (only ['United States'])
 - Senior Revenue Operations Manager, Pipeline & Ecosystem at Webflow: label='United States, Canada' but the job's locations are ['United States'] (only ['United States'])
 - Account Partner - MedTech Commercial Cloud at Veeva: label='Switzerland, Germany' but the job's locations are ['Switzerland - Basel'] (only ['Switzerland'])
-- Remote Sensing & Geospatial Data Scientist (Levels II-IV) at E Source Companies: label='United States, Canada' but the job's locations are ['United States'] (only ['United States'])
 
 ### pay-in-posting-but-card-says-not-stated (10)
 - Manager, Philanthropy at GiveDirectly: $50K-$100K
@@ -50,11 +47,11 @@
 ## Shape of the feed
 
 ```
-count: 1987
-bySource: {'Ashby': 622, 'Greenhouse': 939, 'Lever': 312, 'Recruitee': 114}
-pctEligibilityUnclear: 15.1
+count: 1988
+bySource: {'Ashby': 629, 'Greenhouse': 935, 'Lever': 311, 'Recruitee': 113}
+pctEligibilityUnclear: 15.0
 pctRemoteUnclear: 0.0
 pctWorldwide: 1.7
 pctEarlyCareer: 10.1
-pctSeniorPlus: 38.5
+pctSeniorPlus: 38.4
 ```
