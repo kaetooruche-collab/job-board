@@ -29,10 +29,10 @@
 | 2026-12-14 | w50-p4 | draft | image | instagram tiktok facebook | This week's pick: a remote role open to applicants anywhere. | yes |  |
 | 2026-12-15 | w50-p5 | draft | carousel | instagram tiktok facebook | Three roles you can apply for beyond one country. | yes |  |
 | 2026-12-16 | w50-p6 | draft | carousel | instagram tiktok facebook | Read a remote posting in a minute, before you spend an hour  | yes |  |
-| 2026-12-17 | w51-p1 | needs-writing | video | instagram tiktok facebook | Before you apply for another remote job, check one thing. |  |  |
-| 2026-12-18 | w51-p2 | draft | carousel | instagram tiktok facebook | Open worldwide or across a whole region: this week's picks. |  |  |
-| 2026-12-19 | w51-p3 | ready | video | tiktok instagram | Do this before you apply |  |  |
+| 2026-12-17 | w51-p1 | draft | video | tiktok instagram | Hundreds of applications. Nothing back. |  |  |
+| 2026-12-18 | w51-p2 | ready | carousel | instagram tiktok facebook | Open worldwide or across a whole region: this week's picks. |  |  |
+| 2026-12-19 | w51-p3 | ready | video | tiktok instagram | One box changes your whole board |  |  |
 | 2026-12-19 | w51-p3-tip | moved-out | carousel | instagram tiktok facebook | Three words to search for in a remote job posting. |  |  |
-| 2026-12-21 | w51-p4 | draft | image | instagram tiktok facebook | Open to applicants anywhere, posted in the last two weeks. |  |  |
-| 2026-12-22 | w51-p5 | draft | carousel | instagram tiktok facebook | Remote jobs you don't have to live in one country for. |  |  |
-| 2026-12-23 | w51-p6 | draft | carousel | instagram tiktok facebook | An interview only by text is a warning sign. |  |  |
+| 2026-12-21 | w51-p4 | ready | carousel | instagram tiktok facebook | Open to applicants anywhere, posted in the last two weeks. |  |  |
+| 2026-12-22 | w51-p5 | ready | carousel | instagram tiktok facebook | Remote jobs beyond one country. |  |  |
+| 2026-12-23 | w51-p6 | ready | carousel | instagram tiktok facebook | A job that pays you to click and then asks for a deposit is  |  |  |

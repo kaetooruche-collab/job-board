@@ -39,7 +39,7 @@ ffmpeg -loglevel error -y -ss "$D" -t 3.7 -i "$T/board.mp4" -an -vf "setpts=2.35
 ffmpeg -loglevel error -y -i "$T/hold.mp4" -i "$T/scroll.mp4" -filter_complex "[0][1]concat=n=2:v=1[v]" -map "[v]" -c:v libx264 -pix_fmt yuv420p "$T/board2.mp4"
 python3 social/tools/compose_video.py --presenter $A/presenter.mp4 --script $A/script.txt --out "$OUT/video.mp4" \
   --broll "5.2:16.6:$T/board1.mp4" --broll "17.2:28.3:$T/board2.mp4" \
-  --emph "actually,live,open,original" --hook "Do this before you apply" --endcard
+  --emph "actually,live,open,original" --hook "One box changes every job you see" --endcard
 rm -f "$OUT/video.captions.ass"
 python3 social/tools/voice_qc.py "$OUT/video.mp4" --script $A/script.txt
 echo "Rebuilt $OUT/video.mp4 with today's board. Inspect frames before scheduling."
