@@ -285,3 +285,11 @@ def test_saturday_to_monday_is_one_posting_day():
     assert cp.posting_days_between("2026-12-05", "2026-12-07") == 1     # Sunday is a day off
     assert cp.posting_days_between("2026-12-04", "2026-12-07") == 2
     assert cp._measured_day_before("2026-12-05", "2026-12-07") is True
+
+
+def test_facebook_link_keeps_its_space_after_the_colon():
+    import buffer_payloads as bp
+    t = bp.facebook_text({"id": "x1", "pillar": "jobs",
+        "caption": "Hook.\n\nBody sentence.\n\nThe rest are on the board: link in bio. Check each employer's rules.\n\n#a #b"})
+    assert "See them on the board: https://" in t
+    assert "board:https" not in t
