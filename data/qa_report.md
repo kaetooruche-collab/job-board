@@ -1,8 +1,8 @@
-# Quality report, 2026-12-06T20:24+00:00
+# Quality report, 2026-12-07T07:57+00:00
 
 - Published: **1987**
 - Held back by a quality rule (not published): **13**
-- Warnings (published, but look): **43**
+- Warnings (published, but look): **41**
 
 ## Held back
 
@@ -20,7 +20,7 @@
 
 ## Warnings
 
-### eligibility-label-wider-than-job-locations (25)
+### eligibility-label-wider-than-job-locations (23)
 - Sales Representative at Clera: label='Latin America, Miami, Florida, United States' but the job's locations are ['Miami'] (only ['United States'])
 - Staff Product Designer, Graphics & Motion at GoHighLevel: label='United Kingdom, United States, Spain' but the job's locations are ['United Kingdom'] (only ['United Kingdom'])
 - Staff Product Designer, Graphics & Motion at GoHighLevel: label='United States, United Kingdom, Spain' but the job's locations are ['United States'] (only ['United States'])
@@ -50,10 +50,10 @@
 
 ```
 count: 1987
-bySource: {'Ashby': 671, 'Greenhouse': 909, 'Lever': 288, 'Recruitee': 119}
-pctEligibilityUnclear: 15.9
+bySource: {'Ashby': 666, 'Greenhouse': 913, 'Lever': 289, 'Recruitee': 119}
+pctEligibilityUnclear: 15.8
 pctRemoteUnclear: 0.0
 pctWorldwide: 1.8
 pctEarlyCareer: 10.6
-pctSeniorPlus: 38.0
+pctSeniorPlus: 38.1
 ```
