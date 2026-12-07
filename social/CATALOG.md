@@ -19,8 +19,8 @@
 | 2026-12-07 | v3-cards | proposal-draft | carousel | instagram | Three messages a real employer won't send you. |  |  |
 | 2026-12-07 | w49-p4 | scheduled | video | tiktok instagram | Do this before you apply. | yes | tiktok: -; instagram: - |
 | 2026-12-07 | w49-p4 | moved-out | image | instagram tiktok facebook | A remote role that's open worldwide. | yes | tiktok: -; instagram: - |
-| 2026-12-08 | w49-p5 | ready | carousel | instagram tiktok facebook | Three more remote roles, open across whole regions. | yes |  |
-| 2026-12-08 | w49-p7 | ready | image | facebook | Every job, checked at the source. | yes |  |
+| 2026-12-08 | w49-p5 | scheduled | carousel | instagram tiktok facebook | Three more remote roles, open across whole regions. | yes | instagram: -; tiktok: -; facebook: -; instagram_story: - |
+| 2026-12-08 | w49-p7 | scheduled | image | facebook | Every job, checked at the source. | yes | facebook: - |
 | 2026-12-09 | w49-p6 | ready | video | tiktok instagram | 3 messages real employers won't send | yes |  |
 | 2026-12-09 | w49-p6-carousel | moved-out | carousel | instagram tiktok facebook | A real employer won't ask you to pay to get a job. | yes |  |
 | 2026-12-10 | w50-p1 | ready | video | tiktok instagram | Ever skipped a remote job because it said EMEA? | yes |  |

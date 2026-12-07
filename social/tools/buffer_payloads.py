@@ -103,8 +103,6 @@ def facebook_text(post: dict) -> str:
         before = text[:m.start()]
         lead = "" if (before == "" or before.endswith("\n")) else "\n\n"
         new = before + lead + line + text[m.end():]
-        new = re.sub(r"(?<=\S)[ \t]+(?=" + re.escape(url) + ")", "", new, count=1) if not lead else new
-        new = new.replace(lead + line, lead + line, 1)
         new = re.sub(r"\n\n[ \t]+", "\n\n", new)
         return re.sub(re.escape(url) + r"[ \t]+", url + "\n\n", new, count=1)   # anything after the link starts a new paragraph
     parts = re.split(r"\n(?=#)", text, maxsplit=1)            # put the link before the hashtags
