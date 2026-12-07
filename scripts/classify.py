@@ -190,6 +190,7 @@ def geo():
 # ── Work arrangement ──────────────────────────────────────────────────
 
 LOC_REMOTE = re.compile(r"\b(remote|anywhere|worldwide|work from home|wfh|home[- ]based|distributed|telecommut\w*|virtual|global)\b", re.I)
+OR_REMOTE_RE = re.compile(r"\b(?:or|/)\s*remote\b|\bremote\s*(?:or|/)\s", re.I)
 LOC_HYBRID = re.compile(r"\bhybrid\b", re.I)
 LOC_ONSITE = re.compile(r"\b(on[- ]?site|in[- ]office|in[- ]person|office[- ]based)\b", re.I)
 
@@ -229,6 +230,10 @@ HYBRID_PATTERNS = [
     (re.compile(r"\(\s*hybrid\s*\)", re.I), 4.0, "(Hybrid) given as the location"),
     (re.compile(r"\bhybrid\b", re.I), 3.0, "hybrid wording"),
     (re.compile(r"\b(?:partially|partly) remote\b", re.I), 3.0, "partially remote"),
+    # "Partial telecommuting permitted up to 3 days per week" beside a named job-site address is office work with some
+    # home days, not a remote job (Langan Geotechnical Engineer, Tampa, Monday audit 7 Dec 2026). "Full-time telecommuting
+    # is an option" (Reddit) stays remote evidence.
+    (re.compile(r"\b(?:partial|part[- ]time)\s+telecommut\w+|\btelecommut\w+\s+(?:is\s+|are\s+)?(?:permitted|allowed|available|possible)\s+(?:for\s+)?up to\s+(?:\d|one|two|three|four)\s*days?\s*(?:a|per|each|/)\s*week", re.I), 3.5, "partial telecommuting"),
     (re.compile(r"(?<!\d)\d{1,2}\s?%\s*(?:of (?:the|your) time\s*)?(?:telecommut\w*|remote(?:ly)?|work(?:ing)? from home|wfh)\b", re.I), 3.5, "part-time telecommuting"),
     (re.compile(r"\b(?:\d|one|two|three|four|1-2|2-3|3-4)\s*(?:days?)\s*(?:a|per|each|/)\s*week\s*(?:in|at|on)[- ]?(?:the\s*)?(?:office|site)", re.I), 3.0, "set office days"),
     # one optional word between the number and "days": "three coordinated days in the office" (Brex, 25 Nov 2026)
@@ -624,6 +629,13 @@ def assess_eligibility(title, location, description, remote_evidence=False, remo
     if not loc_has_remote and remote_hint and loc_places:
         loc_has_remote = True
 
+    # "Boston or Remote" / "Remote or Austin, TX": a city or state beside a bare "Remote" option is an office choice, and
+    # the remote option is open in that place's country. Without this the card said "Boston only" for a remote-first
+    # company that hires across the US (AcuityMD, Monday audit 7 Dec 2026).
+    if OR_REMOTE_RE.search(loc) and any(p["kind"] in ("city", "state") for p in loc_places):
+        office_countries = {p["name"] for p in loc_places if p["kind"] in ("city", "state")}
+        loc_places = [p for p in loc_places if p["kind"] not in ("city", "state")] + \
+                     [{"kind": "country", "name": n, "raw": n} for n in sorted(office_countries)]
     # title suffixes like "- Canada" or "(UK)"
     title_places = []
     m = re.search(r"[-,(]\s*([A-Za-z .&/]+?)\s*\)?\s*$", title or "")
