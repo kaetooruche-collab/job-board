@@ -182,8 +182,8 @@ def payloads_for(post: dict, today: str, check_urls: bool = True, formats: bool 
             if ai and videos:
                 meta["instagram"]["isAiGenerated"] = True
         elif plat == "facebook":
-            if ai and videos:
-                raise Refused(f"{post['id']}: Buffer cannot set Facebook's AI label; post the screen-only version to Facebook or let KT tick 'AI info'")
+            # KT, 8 Dec 2026: never hold or skip a post because Buffer cannot set Facebook's AI label (the platforms
+            # run their own AI detection); Instagram and TikTok still get Buffer's isAiGenerated flag below.
             meta["facebook"] = {"type": "reel" if videos else "post"}
         elif plat == "tiktok":
             meta["tiktok"] = {"isAiGenerated": True} if (ai and videos) else {}

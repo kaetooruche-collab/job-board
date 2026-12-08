@@ -38,7 +38,8 @@
       },
       "platforms": [
         "tiktok",
-        "instagram"
+        "instagram",
+        "facebook"
       ],
       "time_utc": "15:00",
       "day": "Thu",
@@ -52,7 +53,7 @@
         "Yi"
       ],
       "production": "Narrate and render about 28 s: about 27 voice credits + about 15 render credits (HD), roughly 42 in total, the same as w50-p1. Needs KT's yes on the plan_render estimate; December budget is 200 of the 500 monthly credits. Delivery (Daniel, tone: empathetic first, then reassuring; cast.json settings preset deliberate, speed 0.97, stability 0.6, style 0.15): quiet and level, like a friend who has been there, no jokes. Hook line: slightly slower, falling ending on 'Nothing back.' then a short pause. 'You rewrite the CV...' flat and tired, then 'It wears you down.': softer, almost under his breath, no drama. 'A reply isn't ours to promise.': plain and honest, steady, stress on 'ours'. 'But before you give a form your evening, you can check the role is current.': turn warmer, a small lift on 'But', stress on 'current'. 'Yi-ray Careers' said YAI-ray (check by ear before render); pause at '...' after 'posted' then 'last checked'. 'Two small lines. No guessing.': lighter, a half-smile, falling ending. 'Link in bio.': warm, short. Run voice_qc.py on the audio (aim about 150-160 wpm).",
-      "note": "Presenter videos go to TikTok and Instagram only: Buffer cannot set Facebook's AI label, and Meta announced on 2 Dec 2026 that unlabelled realistic AI content loses recommendations (TechCrunch, 2 Dec; Meta's own post not opened). Confirm the AI label is on in each app before posting. Honesty rule: the board cannot promise replies; say only what the card shows. No BBC quote or the 86% figure.",
+      "note": "Presenter videos go to TikTok, Instagram and Facebook (KT, 8 Dec 2026: never skip or delay for the AI label). Meta announced on 2 Dec 2026 that unlabelled realistic AI content loses recommendations (TechCrunch, 2 Dec; Meta's own post not opened). Confirm the AI label is on in each app before posting. Honesty rule: the board cannot promise replies; say only what the card shows. No BBC quote or the 86% figure.",
       "source": "social/research/2026-12-07-week3-pain-scam-reach-board.md section 1",
       "copy_edits": [
         {
@@ -115,7 +116,8 @@
       "time_utc": "15:00",
       "platforms": [
         "tiktok",
-        "instagram"
+        "instagram",
+        "facebook"
       ],
       "pillar": "demo",
       "series": "demo",
@@ -138,7 +140,7 @@
         "tiktok": "The box at the top of the board that changes your whole board. #remotejobs #jobsearch #remotework #workfromhome"
       },
       "rebuild": "bash social/tools/rebuild_zee_demo.sh social/output/2026-12-19/w51-p3",
-      "note": "On the post day the daily run re-films the board and rebuilds the video (free; Zee's voice and render reused), so the cards shown are open, verified and say the right posted age. If the rebuild refuses, skip the post. Facebook skipped: Buffer can't set the AI label. Pin to TikTok and Instagram profiles after it posts (KT does pinning in the apps). Note: the spoken opener is the same as the 7 Dec screen cut (Zee's narration is already paid for and fixed); hook on screen is new.",
+      "note": "On the post day the daily run re-films the board and rebuilds the video (free; Zee's voice and render reused), so the cards shown are open, verified and say the right posted age. If the rebuild refuses, skip the post. Pin to TikTok and Instagram profiles after it posts (KT does pinning in the apps). Note: the spoken opener is the same as the 7 Dec screen cut (Zee's narration is already paid for and fixed); hook on screen is new.",
       "copy_edits": [
         {
           "on": "2026-12-07",
@@ -309,7 +311,7 @@
       ]
     }
   ],
-  "planner_notes": "7 Dec: Presenter video cast = Daniel, small study (Amara used kitchen wk1, home office wk2); presenter videos TikTok+Instagram only (Buffer cannot set Facebook's AI label; Meta 2 Dec: unlabelled realistic AI content loses recommendations; keep rule). p1 uses the 'I apply and hear nothing' pain point honestly: we cannot promise replies, only show the posted date and last-checked line on each card; no BBC quote, no 86%. p3 hook/caption reworded (was w49-p4's 'Do this before you apply'); rebuild_zee_demo.sh still burns the old hook in at line 42, needs a change before the 19 Dec rebuild. p6 scam carousel = FTC task job. p2 'Open worldwide or across a whole region: this week's picks', p4 'Open to applicants anywhere, posted in the last two weeks', p5 'Remote jobs you don't have to live in one country for' are all unused in weeks 1-2 (p4 is close to w50-p4 'open to applicants anywhere'; keep, the card differs). p2 and p5 captions share the same body sentence; copywriter to vary p5's. BHuman: one render, about 42 credits, needs KT's yes.",
+  "planner_notes": "7 Dec: Presenter video cast = Daniel, small study (Amara used kitchen wk1, home office wk2); presenter videos go to TikTok, Instagram and Facebook (KT, 8 Dec 2026 overrode the Facebook skip; Meta 2 Dec: unlabelled realistic AI content loses recommendations is a news report only). p1 uses the 'I apply and hear nothing' pain point honestly: we cannot promise replies, only show the posted date and last-checked line on each card; no BBC quote, no 86%. p3 hook/caption reworded (was w49-p4's 'Do this before you apply'); rebuild_zee_demo.sh still burns the old hook in at line 42, needs a change before the 19 Dec rebuild. p6 scam carousel = FTC task job. p2 'Open worldwide or across a whole region: this week's picks', p4 'Open to applicants anywhere, posted in the last two weeks', p5 'Remote jobs you don't have to live in one country for' are all unused in weeks 1-2 (p4 is close to w50-p4 'open to applicants anywhere'; keep, the card differs). p2 and p5 captions share the same body sentence; copywriter to vary p5's. BHuman: one render, about 42 credits, needs KT's yes.",
   "moved_out": [
     {
       "id": "w51-p3-tip",

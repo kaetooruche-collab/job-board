@@ -55,7 +55,7 @@ Each role is a separate agent in `.claude/agents/`, so it works in a fresh conte
 `.claude/agents/social-qa.md`: the QA agent, a fresh-eyes critic that reads the posts and images and returns BLOCK/WARN. It cannot edit, schedule or publish.
 
 ## What stays with KT
-Comments and DMs, the AI label on Facebook (Buffer can't set it), any spend, changing `state.json`, new countries or languages, the CV-service posts' wording, and anything in CLAUDE.md that says "KT's approval".
+Comments and DMs, any spend, changing `state.json`, new countries or languages, the CV-service posts' wording, and anything in CLAUDE.md that says "KT's approval".
 
 ## Tests
 `python3 -m pytest -q social/tools/tests`: the checker, every hook-bank line, and the gate's refusals.

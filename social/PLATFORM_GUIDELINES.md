@@ -8,7 +8,7 @@ Labels: [Established] official or API; [Reported] vendor or press quoting the pl
 - **Images:** carousels 1080x1350 (4:5); Stories 1080x1920.
 - **Adapt each post to its platform; don't paste the same thing everywhere.** The hook line, caption, CTA, hashtags and cover change per platform. The media can stay the same.
 - **AI disclosure:**
-  - Each platform's own label is switched on for presenter or AI-voice videos: TikTok and Instagram via Buffer `isAiGenerated`; Facebook "AI info" ticked by KT, or the screen-only cut goes there instead.
+  - Presenter and AI-voice videos go to every platform, Facebook included (KT, 8 Dec 2026: never skip or delay a post because Buffer cannot set Facebook's AI label; the platforms run their own AI detection). TikTok and Instagram still get Buffer's `isAiGenerated` flag.
   - There is no visible AI badge in the video, caption or design (KT, 27 Nov).
   - TikTok and Meta both require labelling realistic AI content [Established, platform rules]. Never switch the label off.
 - **Music:** only from the platform's commercial library, added in the app (business accounts can't use the general music catalogue [Reported]). Never baked into our MP4 unless royalty-free with terms checked. Music must never fight the voice.
@@ -32,7 +32,7 @@ Labels: [Established] official or API; [Reported] vendor or press quoting the pl
 - **What it rewards** [Reported]: organic Page reach is low; Reels reach non-followers; carousels lead on saves.
 - **The one place a post can carry a clickable link:** the gate puts a tagged board link in the caption (`utm_source=facebook&utm_campaign=<post id>`). So far, most social visits to the board came from Facebook (9 of 11, 20-27 Nov).
 - **Caption:** can be a little longer and more explanatory. 0-3 tags.
-- **AI label:** Buffer can't set it; KT ticks "AI info", or the screen-only version goes to Facebook.
+- **AI label:** Buffer sets it on TikTok and Instagram; Facebook relies on its own detection. Never hold a post for it (KT, 8 Dec 2026).
 
 ## YouTube Shorts (not connected; ready when it is)
 - **Same vertical files.**
