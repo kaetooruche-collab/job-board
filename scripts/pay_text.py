@@ -16,6 +16,9 @@ NOT_PAY_RE = re.compile(r"\b(?:revenue|funding|raised|valuation|budget|ARR|stipe
 # back — "Annual base salary range (excluding equity and bonus): $135,320" — is about something
 # else and must not cost the listing its pay line.
 LABEL_NOT_PAY_RE = re.compile(r"\b(?:equity|stocks?|options?|RSUs?|signing|retention|grants?|refresh|commissions?|stipends?|allowances?|severance|deferred|bonus|awards?)\s*[:\-–—=]?\s*$", re.I)
+# An hourly range ("Basic Compensation: $25.00 - $38.00 per hour", DLH, Monday audit 7 Dec 2026: the card said "Not stated").
+# Used only when the posting has no yearly range; the "per hour" must follow the range directly.
+HOURLY_RE = re.compile(r"((?:[$€£])\s?\d{1,3}(?:\.\d{1,2})?)\s*(?:-|–|—|to)\s*((?:[$€£])?\s?\d{1,3}(?:\.\d{1,2})?)\s*(?:/\s*(?:hour|hr)\b|(?:per|an)\s+hour\b|hourly\b)", re.I)
 CODE_RE = re.compile(r"\b(USD|EUR|GBP|CAD|AUD|CHF)\b", re.I)
 
 
@@ -75,7 +78,7 @@ def pay_from_text(description, lookback=None):
         if _num(lo) <= _num(hi) <= 5 * _num(lo):  # reject nonsense spans
             found.append((_num(lo), _num(hi), lo, hi, _currency_code(text, m.start(), m.end(), lookback)))
     if not found:
-        return None
+        return _hourly_pay(text, lookback)
 
     # Never mix currencies into one span: a posting that lists USD zones and a Canadian range would
     # otherwise produce a figure that is true of neither. Keep the largest single-currency group.
@@ -92,3 +95,24 @@ def pay_from_text(description, lookback=None):
         hi = max(rows, key=lambda r: r[1])
         body, varies = f"{lo[2]} - {hi[3]}", " (varies by location)"
     return body + (f" {code}" if code else "") + varies   # the employer named it; show it
+
+
+def _hourly_pay(text, lookback):
+    rows = []
+    for m in HOURLY_RE.finditer(text):
+        ctx = text[max(0, m.start() - lookback): m.end() + PAY_LOOKAHEAD]
+        near = text[max(0, m.start() - 50): m.end() + 30]
+        label = text[max(0, m.start() - 60):m.start()]
+        if not PAY_WORDS_RE.search(ctx) or NOT_PAY_RE.search(near) or LABEL_NOT_PAY_RE.search(label):
+            continue
+        lo, hi = m.group(1).strip(), m.group(2).strip()
+        if not re.search(r"[$€£]", hi):
+            hi = lo[0] + hi
+        if _num(lo) <= _num(hi) <= 3 * _num(lo):
+            rows.append((_num(lo), _num(hi), lo, hi, _currency_code(text, m.start(), m.end(), lookback)))
+    if not rows:
+        return None
+    if len({(r[0], r[1]) for r in rows}) != 1:
+        return None                             # several different hourly ranges: do not guess which is this role's
+    r = rows[0]
+    return f"{r[2]} - {r[3]}" + (f" {r[4]}" if r[4] else "") + " per hour"
