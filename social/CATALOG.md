@@ -24,15 +24,15 @@
 | 2026-12-09 | w49-p6 | scheduled | video | tiktok instagram facebook | 3 messages real employers won't send | yes | tiktok: -; instagram: -; facebook: - |
 | 2026-12-09 | w49-p6-carousel | moved-out | carousel | instagram tiktok facebook | A real employer won't ask you to pay to get a job. | yes |  |
 | 2026-12-10 | w50-p1 | scheduled | video | tiktok instagram facebook | Ever skipped a remote job because it said EMEA? | yes | tiktok: -; instagram: -; facebook: - |
-| 2026-12-11 | w50-p2 | draft | carousel | instagram tiktok facebook | Three remote roles you can apply for from far beyond one cou | yes |  |
+| 2026-12-11 | w50-p2 | ready | carousel | instagram tiktok facebook | Remote jobs open to applicants in India. | yes |  |
 | 2026-12-12 | w50-p3 | draft | carousel | instagram facebook | Not sure if it's your CV or the jobs? | yes |  |
-| 2026-12-14 | w50-p4 | draft | image | instagram tiktok facebook | This week's pick: a remote role open to applicants anywhere. | yes |  |
-| 2026-12-15 | w50-p5 | draft | carousel | instagram tiktok facebook | Three roles you can apply for beyond one country. | yes |  |
+| 2026-12-14 | w50-p4 | draft | carousel | instagram tiktok facebook | A remote job you can apply for from Brazil. | yes |  |
+| 2026-12-15 | w50-p5 | draft | carousel | instagram tiktok facebook | Three newer remote jobs open in Canada. | yes |  |
 | 2026-12-16 | w50-p6 | draft | carousel | instagram tiktok facebook | Read a remote posting in a minute, before you spend an hour  | yes |  |
 | 2026-12-17 | w51-p1 | draft | video | tiktok instagram facebook | Hundreds of applications. Nothing back. |  |  |
-| 2026-12-18 | w51-p2 | ready | carousel | instagram tiktok facebook | Open worldwide or across a whole region: this week's picks. |  |  |
+| 2026-12-18 | w51-p2 | ready | carousel | instagram tiktok facebook | Job hunting in the United Kingdom? Start with these. |  |  |
 | 2026-12-19 | w51-p3 | ready | video | tiktok instagram facebook | One box changes your whole board |  |  |
 | 2026-12-19 | w51-p3-tip | moved-out | carousel | instagram tiktok facebook | Three words to search for in a remote job posting. |  |  |
-| 2026-12-21 | w51-p4 | ready | carousel | instagram tiktok facebook | Open to applicants anywhere, posted in the last two weeks. |  |  |
-| 2026-12-22 | w51-p5 | ready | carousel | instagram tiktok facebook | Remote jobs beyond one country. |  |  |
+| 2026-12-21 | w51-p4 | ready | carousel | instagram tiktok facebook | A remote role open to applicants in the Philippines. |  |  |
+| 2026-12-22 | w51-p5 | ready | carousel | instagram tiktok facebook | In Nigeria and want a remote job? Try these three. |  |  |
 | 2026-12-23 | w51-p6 | ready | carousel | instagram tiktok facebook | A job that pays you to click and then asks for a deposit is  |  |  |
