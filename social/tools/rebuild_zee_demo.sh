@@ -24,8 +24,8 @@ by = {j["sourceUrl"]: j for j in jobs}
 m = json.load(open(f"{t}/foot/meta.json"))
 shown = [c for c in m.get("cards_shown", []) if c.get("link")]
 missing = [c["link"] for c in shown if c["link"] not in by]
-if missing or m.get("countries_visible_at_end"):
-    sys.exit(f"REFUSED: filmed cards not in today's feed {missing} or a country on screen")
+if missing:
+    sys.exit(f"REFUSED: filmed cards not in today's feed {missing}")
 json.dump({"jobs": [by[c["link"]] for c in shown], "footage": "rebuild_zee_demo.sh"}, open(f"{out}/manifest.json", "w"), indent=2)
 print(len(shown), "cards filmed")
 EOF

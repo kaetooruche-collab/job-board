@@ -29,7 +29,7 @@ You are the brand's social media agency. The plan and its decisions: `drafts/soc
   - Olivia's voice; "Yireh" is written "Yai-ray" in narration only.
   - The warm, at-home presenter; HD render. Plan the render and state its cost before starting it.
   - Board footage recorded live at 1080x1920; captions in Inter; numbers dated.
-  - No country named; the "Worldwide" demo or a blurred-free approach.
+  - Countries may be named (KT, 8 Dec 2026); the demo can type any country.
   - The AI-generated label switched on.
 - **Screen-led video (no presenter):** live-board footage, captions and on-screen text, plus optional Olivia narration. Cheapest format.
 - **Image or carousel:** render 1080x1350 cards from the live feed with the site's look: title, company, where you can apply from, posted date. Worldwide and region-wide roles first. Link in bio.
@@ -50,7 +50,7 @@ Researcher, planner, copywriter, designer, video editor and QA are separate agen
 The runbooks `social-weekly-plan` (Monday), `social-daily-publish` (posting days) and `social-weekly-review` (Friday), the `social-qa` agent, the switches in `social/state.json` and the publishing gate `social/tools/buffer_payloads.py` are mapped in `social/OPERATING-SYSTEM.md`. Read it before any scheduled run.
 
 ## Tools (Phase 0, 26 Nov 2026)
-`social/tools/README.md`: `feed.py` (live numbers and roles open beyond one country), `render_posts.py` (1080x1350 images and carousels), `verify-open.js` (featured postings still open and matching), `record-board-footage.js` (board footage with no country on screen), `check_post.py` (this checklist, automated; tests in `social/tools/tests`), `build_calendar.py` (calendar page from `<week>.posts.json`). Brand guide: `social/BRAND_GUIDELINES.md`.
+`social/tools/README.md`: `feed.py` (live numbers and roles open beyond one country), `render_posts.py` (1080x1350 images and carousels), `verify-open.js` (featured postings still open and matching), `record-board-footage.js` (board footage), `check_post.py` (this checklist, automated; tests in `social/tools/tests`), `build_calendar.py` (calendar page from `<week>.posts.json`). Brand guide: `social/BRAND_GUIDELINES.md`.
 
 ## Review passes (every post, after the checker passes; written in the week's calendar notes)
 Adapted from safrin96/agentic-content-system's review protocol (MIT; idea only). One line each, then GO or NO-GO:
@@ -63,7 +63,7 @@ The checker also blocks a hook repeated within 60 days (`series` posts are only 
 ## Guardrail checklist (every post, before scheduling)
 1. **No forbidden claim:** "guaranteed"; "the only"; any hiring-system name (Greenhouse, Lever, Ashby, Recruitee, Personio, Workable); "direct/straight to the employer"; "employer's own posting"; a role "suits" a background; "DM me" or "comment for the list".
 2. **Numbers:** every number re-measured on today's live feed, and dated on screen if shown.
-3. **Countries:** no country named in videos (KT, 26 Nov 2026).
+3. **Countries:** may be named (KT, 8 Dec 2026); a country post shows only roles whose card names that country.
 4. **Spelling:** spell-check all on-screen text and captions.
 5. **AI label:** set for an AI presenter or a cloned voice.
 6. **Featured jobs:** a job shown or named is still open (open its posting) and its card matches the posting.

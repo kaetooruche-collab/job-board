@@ -11,7 +11,7 @@ Fifteen topics, grouped into five families so the week stays balanced. Shares ar
 | **E. Us and the community** (≤1 post) | 12 Yireh Careers brand awareness · 13 Free resources and services · 14 Community questions and discussions | question post, free CV check post (service max 1 in 6) | comments, free-check requests |
 
 ## Rules per pillar
-- **1, 2, 11 (jobs):** roles re-opened and matched to the employer's own data on the post day (`verify-open.js`, `verify_source.py`); eligibility in the employer's words; no country named; numbers dated. "Newly discovered" means posted in the last 14 days by the employer's date, never "new to us" presented as new.
+- **1, 2, 11 (jobs):** roles re-opened and matched to the employer's own data on the post day (`verify-open.js`, `verify_source.py`); eligibility in the employer's words; countries may be named when the card names them (KT, 8 Dec 2026); numbers dated. "Newly discovered" means posted in the last 14 days by the employer's date, never "new to us" presented as new.
 - **3, 6, 9, 10 (search smarter):** show, don't tell; screen recordings of the real board; every myth correction cites what's on the board or a public source.
 - **4, 5, 7, 8 (job-ready):** practical and specific; no promise of interviews or offers; the CV service is not mentioned in these unless it's the week's one service post. Claims about ATS behaviour cite a source or are framed as "what we check".
 - **Scams and relatable (D):** serious tone for scams; humour only for harmless absurdities (never mocking people for being rejected).

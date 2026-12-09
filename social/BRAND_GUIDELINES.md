@@ -5,7 +5,7 @@ Status: **PROPOSED** (Phase 0). Binding rules come from `CLAUDE.md` and `drafts/
 ## 1. Who we are talking to
 **People outside the US, wherever they live** (KT, 26 Nov 2026; `drafts/decisions/2026-11-26-who-to-target.md`): Canada, the UK and Europe, Latin America, South Asia, South-East Asia and Africa. US viewers are welcome but not chased. Often on a phone, often reading in a second language, tired of applying to "remote" jobs that turn out to be closed to them, and wary of scams. Their words: legit, real, scam, fake, "remote but not for me", tired, 100+ applications. Ours ("verified", "eligibility", "classifier") are weaker; use theirs. (Evidence: `drafts/marketing/audience-research-and-icp.md`, `research/2026-11-26-niche.md`, `research/2026-11-26-niche-outside-us.md`.)
 
-**Supply differs a lot by country** (26 Nov, after the refresh with PRs 81-83: Canada 369, UK 294, Germany 171, India 159, Brazil 153, Mexico 133, Philippines 90, Nigeria 74, South Africa 73, Kenya 68, Ghana 67, Indonesia 47; worldwide 36). So never imply plenty for everyone: no board-wide totals as a promise; prefer numbers true for every viewer (open worldwide, open beyond one country). See `research/2026-11-26-scope-outside-us.md`.
+**Supply differs a lot by country** (9 Dec live feed, roles open to applicants in each country: Canada 285, UK 210, India 109, Germany 100, Spain 100, Poland 99, Ireland 85, Brazil 84, Mexico 70; worldwide 36). Use it: name the country in the hook ("Remote jobs open to applicants in Brazil") with that country's own live count, dated. Never imply plenty for everyone: no board-wide totals as a promise. See `research/2026-11-26-scope-outside-us.md`.
 
 ## 2. Voice
 - **A kind, capable person across a table.** Short sentences, plain words, contractions, "you" and "we". Calm, a little warm. At most one exclamation mark in a post.
@@ -29,7 +29,7 @@ Status: **PROPOSED** (Phase 0). Binding rules come from `CLAUDE.md` and `drafts/
 - "direct/straight to the employer", "apply directly", "the employer's own posting/page". Say "opens the original posting".
 - That a role suits a background ("perfect for graduates", "for students"). Say "entry-level and junior".
 - **"DM me", "comment JOBS", "send us your CV"**: the scam script our audience fears. The CTA is the link in bio. CVs go by email through the site, never by DM.
-- **No country named** in videos or posts (KT, 26 Nov 2026): no typed country in footage, no country on a featured card. Regions (Africa, Asia, EMEA, APAC, worldwide) are fine. Exceptions only with KT's recorded yes (`allow_countries` + `allow_reason`).
+- **Countries may be named** (KT, 8 Dec 2026 removed the 26 Nov "no country" rule: it cut our posts to the ~4% of the board that is worldwide or region-wide). One truth condition stays: a post about a country shows only roles whose card names that country (`feed.country_pool`, checked against the employer's data by `verify_source.py`), and a count is that country's live count, dated.
 - "Free / we never charge you to apply" said **once** per post (once spoken plus once on screen at most).
 - The CV service inside a jobs post.
 
@@ -66,7 +66,7 @@ Blue and white dominate every post; amber and teal are accents only, never full 
 4. **Closing**: "Your next step" → headline → `yirehcareers.vercel.app` in a white pill.
 Every slide: the mark and "Yireh Careers" top-left, "n / total" top-right on carousels, the date line bottom-left, "Link in bio" bottom-right.
 
-**Video** (1080x1920): presenter 0–4 s and the last 5–6 s; live-board footage in the middle (`social/tools/record-board-footage.js`, worldwide demo, no country shown); burned-in captions from the spoken words (`social/tools/compose_video.py`: Inter ExtraBold 74 px, white on a navy box, up to 4 words a line, key words in brand blue, lower-middle of the frame); numbers in a blue box with their date. **No visible "AI presenter" badge, watermark or tag** (KT, 27 Nov 2026): disclosure is each platform's own AI label. Text stays inside the safe zone: top 270 px, bottom 420 px and right 150 px clear (`research/2026-11-26-platform-specs.md`).
+**Video** (1080x1920): presenter 0–4 s and the last 5–6 s; live-board footage in the middle (`social/tools/record-board-footage.js`, worldwide demo, or a typed country for country posts); burned-in captions from the spoken words (`social/tools/compose_video.py`: Inter ExtraBold 74 px, white on a navy box, up to 4 words a line, key words in brand blue, lower-middle of the frame); numbers in a blue box with their date. **No visible "AI presenter" badge, watermark or tag** (KT, 27 Nov 2026): disclosure is each platform's own AI label. Text stays inside the safe zone: top 270 px, bottom 420 px and right 150 px clear (`research/2026-11-26-platform-specs.md`).
 
 ## 7. Captions
 1. **Line 1 is the hook** (under ~125 characters; feeds cut the rest). Their words, a specific pain or fact.
@@ -133,3 +133,14 @@ Cover, role card, tip with number tile, closing slide (section 6); Story frame (
 ## Saying the name (KT, 27 Nov 2026)
 "Yireh" is two syllables: **YAI-ray**. "Yi" is "hi" with a Y (no W sound); "reh" is "ray" as in ray of sunshine. "Why Ray", "Worry" and a merged one-syllable "Yare" are wrong. Every new voice's first take of the name is checked by KT's ear before a render (`voice_qc.py` flags misheard brand words, but speech recognition can't confirm the right sound by itself).
 For AI voices, spell it **"Yi-ray"** in the narration script (approved by KT's ear with Zee's voice, 27 Nov). "Yai-ray" works for Amara's voice. Captions and on-screen text always say "Yireh".
+
+
+## 17. Engagement rules (KT, 8 Dec 2026: "go through the entire system for rules that produce low engagement")
+Evidence: our own Buffer numbers on 9 Dec (13 days in): TikTok 400-450 views on three posts and 2 to 132 on the rest; average watch time 0.85 to 1.8 s on 29 to 39 s videos; Instagram and Facebook 0 to 13 views; no comments, clicks or attributable board visits. The rules below changed because of it.
+- **Name the country.** The biggest lever. Country posts ("Remote jobs open to applicants in Brazil", with that country's live count and cards) replace most of the one-size "open beyond one country" carousels. Rotate the countries by live supply; always the audience's, not only the biggest.
+- **Short videos.** 12 to 25 seconds by default, one idea, the point in the first second. Not the 30 to 39 s presenter cut every time.
+- **Vary the post.** No more than one "type where you live" carousel a week. Alternate: a country list, one striking role with the pay, a question, a quick tip, a scam sign.
+- **The call to action may be a question or a save/send, not only "link in bio".** Ask something answerable ("Which country should we do next?"). We can't reply (KT's), but comments still count as engagement. Never "DM me", "comment for the list" or "send us your CV".
+- **Emoji:** one or two in a caption are fine when they add meaning. Still none in graphics.
+- **One hook idea per post; no weekly "variable tested".** At about 400 views no test has a winner. Judge a post against fixed thresholds: average watch time over 3 s, saves, shares, clicks; keep what clears them.
+- **Still binding (truth, safety, trust):** claims only what the card shows; no "guaranteed"/"the only"; no hiring-system names; no DM or comment-for-the-list calls to action; numbers dated and re-measured; roles re-opened; platform AI labels on where we can set them; entry-level wording rule; no service promotion inside jobs posts.

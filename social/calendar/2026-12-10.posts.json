@@ -86,17 +86,17 @@
       ],
       "pillar": "jobs",
       "format": "carousel",
-      "title": "Real roles: number-led cover (carousel)",
-      "hook": "Three remote roles you can apply for from far beyond one country.",
-      "variable": "Cover: leads with our measured number, against week 1's plain cover. Same three-role format.",
+      "title": "Real roles open in India (carousel)",
+      "hook": "Remote jobs open to applicants in India.",
+      "variable": "Country named in the hook (new 8 Dec) against the generic 'beyond one country' hooks of weeks 1 and 2: judged on average watch time, saves, shares and clicks, not a winner test.",
       "visuals": "Cover with the day's numbers (filled at render time from the live feed), three role cards, closing slide.",
       "render": {
         "slides": [
           {
             "t": "cover",
-            "kicker": "We counted",
-            "title": "{open_to_audience_regions} of {jobs:,} remote jobs are open beyond one country",
-            "sub": "Open worldwide, or across a whole region. Here are three of them."
+            "kicker": "Remote jobs in India",
+            "title": "Remote jobs open in India",
+            "sub": "{country_count} open to applicants there. Swipe for three."
           },
           {
             "t": "jobs",
@@ -104,19 +104,26 @@
           },
           {
             "t": "cta",
-            "title": "See the rest on the board",
-            "sub": "Type where you live and see only the jobs open to you."
+            "kicker": "Not your country?",
+            "title": "Not your country?",
+            "sub": "Type where you live. The board shows what's open to you."
           }
         ]
       },
-      "caption": "Three remote roles you can apply for from far beyond one country.\n\nEach is open worldwide or across a whole region, and we opened every posting to check it's still live. Swipe for where you can apply from, the date and the pay, if stated.\n\nLink in bio. Check each employer's rules for your country before you apply.\n\n#remotejobs #remotework #jobsearch #hiring",
-      "featured_jobs": [],
-      "measured_on": "2026-11-26",
+      "caption": "Remote jobs open to applicants in India.\n\nThree of the newest, each with where it hires from, the posted date and the pay if the posting states it. We opened each posting to check it's still live.\n\nWhich country should we do next? Tell us below. Link in bio. Check each employer's rules before you apply.\n\n#remotejobs #remotework #jobsearch #hiring",
+      "measured_on": "2026-12-09",
       "number_dated_on_screen": true,
       "series": "roles-carousel",
       "funnel": "consideration",
       "goal_metric": "board visits from the bio link (GoatCounter by utm_source) and saves",
-      "copy_edits": "28 Nov: hook and caption opening re-framed to the gain (QA 27 Nov; KT's positive-framing rule). Was: 'Most remote jobs on our board are open to one country. These aren't.'"
+      "copy_edits": [
+        {
+          "on": "2026-12-09",
+          "what": "KT removed the no-country rule (8 Dec); post rewritten as a India post with that country's live count and cards."
+        }
+      ],
+      "country": "India",
+      "featured_jobs": []
     },
     {
       "id": "w50-p3",
@@ -169,25 +176,39 @@
         "facebook"
       ],
       "pillar": "jobs",
-      "format": "image",
-      "title": "Real role: one open worldwide (single image)",
-      "hook": "This week's pick: a remote role open to applicants anywhere.",
-      "variable": "Second single-image reading (format test continues).",
+      "format": "carousel",
+      "title": "Real roles open in Brazil (single role)",
+      "hook": "A remote job you can apply for from Brazil.",
+      "variable": "Country named in the hook (new 8 Dec) against the generic 'beyond one country' hooks of weeks 1 and 2: judged on average watch time, saves, shares and clicks, not a winner test.",
       "visuals": "One role card, open worldwide, picked on the day.",
       "render": {
         "slides": [
           {
+            "t": "cover",
+            "kicker": "Remote jobs in Brazil",
+            "title": "Remote jobs open in Brazil",
+            "sub": "One of the newest, with pay and posted date."
+          },
+          {
             "t": "jobs",
-            "count": 1,
-            "worldwide_only": true
+            "count": 1
           }
         ]
       },
-      "caption": "This week's pick: a remote role open to applicants anywhere.\n\nWhere you can apply from, the posted date and the pay (if the posting states it) are on the card. The original posting is one tap away on the board.\n\nLink in bio. Check the employer's rules for your country before you apply.\n\n#remotejobs #remotework #hiring",
-      "featured_jobs": [],
+      "caption": "A remote job you can apply for from Brazil.\n\nOne of the newest, with where it hires from, the posted date and the pay if the posting states it. We opened each posting to check it's still live.\n\nWhich country should we do next? Tell us below. Link in bio. Check each employer's rules before you apply.\n\n#remotejobs #remotework #jobsearch #hiring",
       "series": "role-single",
       "funnel": "consideration",
-      "goal_metric": "board visits from the bio link (GoatCounter by utm_source)"
+      "goal_metric": "board visits from the bio link (GoatCounter by utm_source)",
+      "country": "Brazil",
+      "measured_on": "2026-12-09",
+      "number_dated_on_screen": true,
+      "copy_edits": [
+        {
+          "on": "2026-12-09",
+          "what": "KT removed the no-country rule (8 Dec); post rewritten as a Brazil post with that country's live count and cards."
+        }
+      ],
+      "featured_jobs": []
     },
     {
       "id": "w50-p5",
@@ -201,17 +222,17 @@
       ],
       "pillar": "jobs",
       "format": "carousel",
-      "title": "Real roles: 3 more open beyond one country (carousel)",
-      "hook": "Three roles you can apply for beyond one country.",
-      "variable": "Plain cover again (so Wednesday's number-led cover has a same-week comparison).",
+      "title": "Real roles open in Canada (carousel)",
+      "hook": "Three newer remote jobs open in Canada.",
+      "variable": "Country named in the hook (new 8 Dec) against the generic 'beyond one country' hooks of weeks 1 and 2: judged on average watch time, saves, shares and clicks, not a winner test.",
       "visuals": "As week 1's carousel.",
       "render": {
         "slides": [
           {
             "t": "cover",
-            "kicker": "Open beyond one country",
-            "title": "More remote roles open across whole regions",
-            "sub": "Each is open worldwide, or across a whole region. Swipe for the details."
+            "kicker": "Remote jobs in Canada",
+            "title": "Remote jobs open in Canada",
+            "sub": "{country_count} open to applicants there. Swipe for three."
           },
           {
             "t": "jobs",
@@ -219,16 +240,26 @@
           },
           {
             "t": "cta",
-            "title": "Find yours on the board",
-            "sub": "Type where you live and see only the jobs open to you."
+            "kicker": "Not your country?",
+            "title": "Not your country?",
+            "sub": "Type where you live. The board shows what's open to you."
           }
         ]
       },
-      "caption": "Three roles you can apply for beyond one country.\n\nThree more, open worldwide or across a whole region. We opened each posting to check it's still live.\n\nThe rest are on the board: link in bio. Check each employer's rules for your country before you apply.\n\n#remotejobs #remotework #jobsearch #hiring",
-      "featured_jobs": [],
+      "caption": "Three newer remote jobs open in Canada.\n\nThree of the newest, each with where it hires from, the posted date and the pay if the posting states it. We opened each posting to check it's still live.\n\nWhich country should we do next? Tell us below. Link in bio. Check each employer's rules before you apply.\n\n#remotejobs #remotework #jobsearch #hiring",
       "series": "roles-carousel",
       "funnel": "consideration",
-      "goal_metric": "board visits from the bio link (GoatCounter by utm_source) and saves"
+      "goal_metric": "board visits from the bio link (GoatCounter by utm_source) and saves",
+      "country": "Canada",
+      "measured_on": "2026-12-09",
+      "number_dated_on_screen": true,
+      "copy_edits": [
+        {
+          "on": "2026-12-09",
+          "what": "KT removed the no-country rule (8 Dec); post rewritten as a Canada post with that country's live count and cards."
+        }
+      ],
+      "featured_jobs": []
     },
     {
       "id": "w50-p6",

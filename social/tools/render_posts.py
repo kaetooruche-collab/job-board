@@ -177,10 +177,18 @@ def build(posts: list[dict], jobs: list[dict], out_root: Path, only: set[str] | 
         slides, manifest_jobs = [], []
         date_line = r.get("date_line") or f"From our live board, {fmt_day(now)}"
         theme = r.get("theme") or SERIES_THEME.get(p.get("series", ""), "navy")
+        country = p.get("country") or r.get("country")      # KT, 8 Dec 2026: posts may name a country
+        st_post = dict(st)
+        cpool = []
+        if country:
+            counts = feed.country_counts(jobs, now)
+            st_post["country"] = country
+            st_post["country_count"] = counts.get(country, 0)
+            cpool = feed.country_pool(jobs, country, now, limit=40)
         for s in r["slides"]:
-            s = {k: (fill(v, st) if isinstance(v, str) else v) for k, v in s.items()}
+            s = {k: (fill(v, st_post) if isinstance(v, str) else v) for k, v in s.items()}
             if s["t"] == "jobs":
-                src = ww_pool if s.get("worldwide_only") else pool
+                src = cpool if (country and not s.get("worldwide_only")) else (ww_pool if s.get("worldwide_only") else pool)
                 picks = []
                 for j in src:   # only roles whose card matches the employer's own data (verify_source.py)
                     if len(picks) >= s.get("count", 3):

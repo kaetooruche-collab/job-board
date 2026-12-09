@@ -129,6 +129,11 @@ def check_job(job: dict) -> dict:
     if kind == "region" and locs and named and len(named) == 1 and not any(WIDE_WORDS.search(l) for l in locs):
         res["reason"] = f"card says {label} but the posting's locations are places in {next(iter(named))} only"
         return res
+    if kind == "countries" and named:
+        card = {c.lower() for c in (elig.get("countries") or [])}
+        if card and not ({n.lower() for n in named} & card):
+            res["reason"] = f"card says {sorted(card)} but the posting's locations name {sorted(named)}"
+            return res
     if not job.get("salaryText") and PAY.search(src["text"] or ""):
         res["reason"] = f"card says pay not stated but the posting states '{PAY.search(src['text'])[0]}'"
         return res

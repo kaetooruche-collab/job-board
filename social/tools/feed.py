@@ -151,6 +151,54 @@ def wide(jobs: list[dict], now: dt.datetime | None = None, limit: int = 10, max_
     return sorted(out, key=posted, reverse=True)
 
 
+def _country_names(job: dict) -> list[str]:
+    el = job.get("eligibility") or {}
+    return [c for c in (el.get("countries") or []) if c] if el.get("type") == "countries" else []
+
+
+def country_counts(jobs: list[dict], now: dt.datetime | None = None, max_age_days: int = 30) -> dict[str, int]:
+    """Live roles per country the employer names (KT, 8 Dec 2026: posts may name countries). Counts every role whose
+    card says it is open to applicants in that country, including multi-country roles."""
+    now = now or dt.datetime.now(dt.timezone.utc)
+    out: dict[str, int] = {}
+    for j in jobs:
+        if (now - posted(j)).days > max_age_days:
+            continue
+        for c in _country_names(j):
+            out[c] = out.get(c, 0) + 1
+    return dict(sorted(out.items(), key=lambda kv: -kv[1]))
+
+
+def country_pool(jobs: list[dict], country: str, now: dt.datetime | None = None, limit: int = 10,
+                 max_age_days: int = 14) -> list[dict]:
+    """Roles whose card says they are open to applicants in `country`, newest first, same quality filters as
+    featurable() except the country rules (a post about Canada may show a role that names Canada)."""
+    import verify_source
+    now = now or dt.datetime.now(dt.timezone.utc)
+    want = country.strip().lower()
+    out, seen_co = [], set()
+    for j in sorted(jobs, key=posted, reverse=True):
+        if want not in [c.lower() for c in _country_names(j)]:
+            continue
+        if j.get("id") in excluded() or NOT_A_JOB.search(j.get("title", "")):
+            continue
+        if _LICENSED.search(j.get("title", "")) or j.get("company", "").strip().lower() in SKIP_COMPANIES:
+            continue
+        other = {c.lower() for c in verify_source.countries_in(j.get("title", ""))} - {want}
+        if other:      # the title names a different country: tied to somewhere else whatever the card says
+            continue
+        notes = " ".join((j.get("eligibility") or {}).get("notes") or []) + " " + " ".join(j.get("unresolvedQuestions") or [])
+        if re.search(r"cannot hire in|office or in-person|in-person onboarding", notes, re.I):
+            continue
+        if (now - posted(j)).days <= max_age_days:
+            co = j.get("company", "").strip().lower()
+            if co in seen_co:     # one role per company: a card strip of near-identical postings reads as spam
+                continue
+            seen_co.add(co)
+            out.append(j)
+    return out[:limit]
+
+
 def stats(jobs: list[dict], now: dt.datetime | None = None) -> dict:
     now = now or dt.datetime.now(dt.timezone.utc)
     el = [j.get("eligibility") or {} for j in jobs]
@@ -168,6 +216,7 @@ def stats(jobs: list[dict], now: dt.datetime | None = None) -> dict:
         "named_countries": sum(1 for e in el if e.get("type") == "countries"),
         "single_country": sum(1 for e in el if e.get("type") == "countries" and len(e.get("countries") or []) == 1),
         "us_only": us_only,
+        "top_countries": dict(list(country_counts(jobs, now).items())[:12]),
         "us_only_pct": round(100 * us_only / len(jobs), 1) if jobs else 0,
         "single_country_pct": round(100 * sum(1 for e in el if e.get("type") == "countries" and len(e.get("countries") or []) == 1) / len(jobs)) if jobs else 0,
         "pay_stated": sum(1 for j in jobs if j.get("salaryText")),

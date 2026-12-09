@@ -62,4 +62,4 @@ Adding YouTube or LinkedIn means a paid Buffer plan or swapping a channel: KT's 
 - Review every Friday (`social-weekly-review`); one change a week.
 
 ## 8. Guardrails (always)
-No invented jobs, numbers, testimonials or outcomes. No promise of hiring. No "all remote jobs are worldwide". Numbers measured that day and dated. No fake urgency or scarcity. No country named in posts (KT, 26 Nov). No hiring-system names. Platform AI labels on, no visible AI badge (KT, 27 Nov). Nothing published without KT's approval (or the approved-material backup).
+No invented jobs, numbers, testimonials or outcomes. No promise of hiring. No "all remote jobs are worldwide". Numbers measured that day and dated. No fake urgency or scarcity. Countries may be named (KT, 8 Dec 2026). No hiring-system names. Platform AI labels on, no visible AI badge (KT, 27 Nov). Nothing published without KT's approval (or the approved-material backup).

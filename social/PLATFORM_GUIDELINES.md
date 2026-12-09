@@ -15,7 +15,7 @@ Labels: [Established] official or API; [Reported] vendor or press quoting the pl
 
 ## TikTok
 - **What it rewards** [Reported, TikTok's own advice: the point in the first 3 seconds]: watching to the end and rewatching. A small test audience first, then wider.
-- **Formats:** video (15-45 s for us to start) and photo carousels with sound. No Stories through Buffer.
+- **Formats:** video (12-25 s by default; 30 s only when the story needs it) and photo carousels with sound. No Stories through Buffer.
 - **Caption:** a short first line that adds to the video (TikTok search reads captions and on-screen text, so use the words people type: "remote jobs open worldwide", "work from anywhere jobs"). 3-5 tags.
 - **Cover:** the frame with the headline, six words or fewer.
 - **CTA:** the link in bio (TikTok links need a business link in bio).

@@ -15,4 +15,4 @@ How you work:
 4. Label every finding: [Established] / [Reported] / [Hypothesis], plus tier (1-5), source URL and date read.
 5. Numbers about our board: compute them from the live feed that day and give the method (`social/tools/feed.py`, `verify_source.py` for "worldwide").
 6. Save to `social/research/<YYYY-MM-DD>-<topic>.md`. End with "**Use in content:**", 3-6 concrete angles (a hook idea, a fact, a myth to correct) and "**Don't claim:**" for anything unsupported.
-Rules: no invented stats or quotes; no country named as a target in suggested angles (KT, 26 Nov: no country in posts); don't recommend scraping sites whose terms forbid it.
+Rules: no invented stats or quotes; countries may be named (KT, 8 Dec 2026 removed the no-country rule); don't recommend scraping sites whose terms forbid it.

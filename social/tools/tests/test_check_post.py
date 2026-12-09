@@ -67,26 +67,19 @@ def test_common_words_are_not_hiring_systems():
 
 @pytest.mark.parametrize("text", ["Open to people in India", "Hiring in Nigeria now", "US residents only",
                                   "Jobs in the Philippines", "UK only roles", "Remote from South Africa"])
-def test_countries_block(text):
-    assert "country" in rules(post(caption=text))
+def test_countries_are_allowed(text):
+    # KT, 8 Dec 2026 removed the "no country named" rule for social posts
+    assert "country" not in rules(post(caption=text))
 
 
 @pytest.mark.parametrize("text", ["Thank us later", "Tell us where you live", "North America and the Americas",
                                   "Open across EMEA and APAC", "Africa and Asia", "Worldwide"])
-def test_regions_and_pronouns_are_not_countries(text):
+def test_regions_and_pronouns_still_fine(text):
     assert "country" not in rules(post(caption=text))
 
 
-def test_allowed_country_needs_reason():
-    p = post(caption="US residents only.", allow_countries=["US"])
-    assert "country" in rules(p)
-    p["allow_reason"] = "Video 1 hook quoting a posting, approved by KT 26 Nov 2026"
-    assert "country" not in rules(p)
-
-
-def test_demonym_only_warns():
-    assert "country-word" in rules(post(caption="French-speaking support role"), level=cp.WARN)
-    assert "country" not in rules(post(caption="French-speaking support role"))
+def test_demonym_no_longer_warns():
+    assert "country-word" not in rules(post(caption="French-speaking support role"), level=cp.WARN)
 
 
 def test_numbers_need_measured_date():

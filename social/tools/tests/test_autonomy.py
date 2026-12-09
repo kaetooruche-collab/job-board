@@ -293,3 +293,25 @@ def test_facebook_link_keeps_its_space_after_the_colon():
         "caption": "Hook.\n\nBody sentence.\n\nThe rest are on the board: link in bio. Check each employer's rules.\n\n#a #b"})
     assert "See them on the board: https://" in t
     assert "board:https" not in t
+
+
+def _cjob(i, countries, title="Support Agent", days=1, **kw):
+    import datetime as dt
+    import feed
+    d = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=days)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    j = {"id": f"j{i}", "title": title, "company": f"Co{i}", "category": "support", "postedAt": d,
+         "eligibility": {"type": "countries", "label": f"{countries[0]} only", "countries": countries}}
+    j.update(kw)
+    return j
+
+
+def test_country_pool_and_counts():
+    import feed
+    jobs = [_cjob(1, ["Canada"]), _cjob(2, ["Canada", "Mexico"]), _cjob(3, ["Mexico"]),
+            _cjob(4, ["Canada"], title="Nurse Practitioner"),           # licensed: tied to one place
+            _cjob(5, ["Canada"], title="Support Agent, Germany"),       # title names a different country
+            _cjob(6, ["Canada"], days=40)]                              # too old
+    counts = feed.country_counts(jobs)
+    assert counts["Canada"] == 4 and counts["Mexico"] == 2
+    ids = [j["id"] for j in feed.country_pool(jobs, "Canada")]
+    assert ids == ["j1", "j2"]

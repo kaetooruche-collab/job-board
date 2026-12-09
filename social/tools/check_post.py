@@ -10,7 +10,7 @@ A posts file is a JSON list (or {"posts": [...]}) of post specs:
     id, date (YYYY-MM-DD), platforms [tiktok|instagram|facebook], pillar (jobs|tips|proof|service|brand),
     format (video|image|carousel|text), on_screen [str], script str, caption str,
     ai_presenter bool, ai_voice bool, ai_label bool, measured_on (YYYY-MM-DD, the day the numbers were measured),
-    allow_countries [str]  (only with KT's recorded approval; say where in `allow_reason`).
+    allow_countries [str]  (no longer needed: the country rule was removed on 8 Dec 2026).
 
 BLOCK findings fail the run (exit 1). WARN findings are printed and need a human look.
 Rules come from CLAUDE.md, drafts/voice-and-copy-guide.md and .claude/skills/social-agency/SKILL.md.
@@ -266,14 +266,9 @@ def check_post(post: dict, mode: str = "draft") -> list[Finding]:
         if re.search(r"\b" + re.escape(name) + r"\b", full):
             f.append(Finding(BLOCK, "hiring-system", f"'{name}': {HIRING_SYSTEM_NOTE}"))
 
-    # 2. Countries (KT, 26 Nov 2026: no country named in videos; the plan extends it to role posts)
-    hits, soft = _country_hits(full, allow_l)
-    for h in hits:
-        f.append(Finding(BLOCK, "country", f"'{h}' is named; no country in posts (KT, 26 Nov 2026)"))
-    for d in soft:
-        f.append(Finding(WARN, "country-word", f"'{d}' may read as a country (or is a language); check it"))
-    if allow and not post.get("allow_reason"):
-        f.append(Finding(BLOCK, "country", "allow_countries is set without allow_reason (where KT approved it)"))
+    # 2. Countries: no restriction (KT, 8 Dec 2026 removed the 26 Nov "no country named" rule: posts may name countries
+    #    and regions. Truth still applies: a post about a country shows only roles whose card names it, see
+    #    feed.country_pool and verify_source.check_job.)
 
     # 3. Numbers must be measured on the live board, on the post day when scheduling
     numbers = re.findall(r"(?<![\w/.:#-])\d[\d,]*(?:\.\d+)?%?(?![\w:])", _strip_for_spelling(parts["on_screen"] + "\n" + parts["script"] + "\n" + parts["caption"] + "\n" + "\n".join(v for k, v in parts.items() if k.startswith("slide"))))

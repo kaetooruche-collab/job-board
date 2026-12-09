@@ -17,7 +17,7 @@
       "ai_voice": true,
       "ai_label": true,
       "caption": "Hundreds of applications. Nothing back.\n\nWe can't make an employer reply. What we can show is the posted date and whether the role is still in the employer's job feed, on every card, so you can see how fresh it is before you give it an evening.\n\nLink in bio.\n\n#jobsearch #remotejobs #remotework #jobsearchtips",
-      "script": "Hundreds of applications. Nothing back.\nYou rewrite the CV. You send ten more. Still nothing.\nIt wears you down.\nA reply isn't ours to promise.\nBut before you give a form your evening, you can see how fresh the role is.\nOn Yi-ray Careers, every card shows the date it was posted... and whether it's still in the employer's job feed.\nTwo small lines on every card.\nLink in bio.",
+      "script": "Hundreds of applications. Nothing back.\nA reply isn't ours to promise.\nBut before you give a form your evening, you can see how fresh the role is.\nOn Yi-ray Careers, every card shows when it was posted... and whether it's still in the employer's job feed.\nLink in bio.",
       "on_screen": [
         "Hundreds of applications. Nothing back.",
         "Posted date, on every card",
@@ -52,7 +52,7 @@
       "spelling_ok": [
         "Yi"
       ],
-      "production": "Narrate and render about 28 s: about 27 voice credits + about 15 render credits (HD), roughly 42 in total, the same as w50-p1. Needs KT's yes on the plan_render estimate; December budget is 200 of the 500 monthly credits. Delivery (Daniel, tone: empathetic first, then reassuring; cast.json settings preset deliberate, speed 0.97, stability 0.6, style 0.15): quiet and level, like a friend who has been there, no jokes. Hook line: slightly slower, falling ending on 'Nothing back.' then a short pause. 'You rewrite the CV...' flat and tired, then 'It wears you down.': softer, almost under his breath, no drama. 'A reply isn't ours to promise.': plain and honest, steady, stress on 'ours'. 'But before you give a form your evening, you can check the role is current.': turn warmer, a small lift on 'But', stress on 'current'. 'Yi-ray Careers' said YAI-ray (check by ear before render); pause at '...' after 'posted' then 'last checked'. 'Two small lines. No guessing.': lighter, a half-smile, falling ending. 'Link in bio.': warm, short. Run voice_qc.py on the audio (aim about 150-160 wpm).",
+      "production": "Narrate and render about 28 s: about 20 voice credits + about 10 render credits (HD), roughly 30 in total (shorter script, 8 Dec: shorter videos hold viewers better), the same as w50-p1. Needs KT's yes on the plan_render estimate; December budget is 200 of the 500 monthly credits. Delivery (Daniel, tone: empathetic first, then reassuring; cast.json settings preset deliberate, speed 0.97, stability 0.6, style 0.15): quiet and level, like a friend who has been there, no jokes. Hook line: slightly slower, falling ending on 'Nothing back.' then a short pause. 'You rewrite the CV...' flat and tired, then 'It wears you down.': softer, almost under his breath, no drama. 'A reply isn't ours to promise.': plain and honest, steady, stress on 'ours'. 'But before you give a form your evening, you can check the role is current.': turn warmer, a small lift on 'But', stress on 'current'. 'Yi-ray Careers' said YAI-ray (check by ear before render); pause at '...' after 'posted' then 'last checked'. 'Two small lines. No guessing.': lighter, a half-smile, falling ending. 'Link in bio.': warm, short. Run voice_qc.py on the audio (aim about 150-160 wpm).",
       "note": "Presenter videos go to TikTok, Instagram and Facebook (KT, 8 Dec 2026: never skip or delay for the AI label). Meta announced on 2 Dec 2026 that unlabelled realistic AI content loses recommendations (TechCrunch, 2 Dec; Meta's own post not opened). Confirm the AI label is on in each app before posting. Honesty rule: the board cannot promise replies; say only what the card shows. No BBC quote or the 86% figure.",
       "source": "social/research/2026-12-07-week3-pain-scam-reach-board.md section 1",
       "copy_edits": [
@@ -63,6 +63,10 @@
         {
           "on": "2026-12-07",
           "what": "QA: card says 'Still in the employer's job feed X ago', not 'last checked'; script, on-screen, caption and TikTok caption now use the card's wording; cut 'No guessing' and 'current'."
+        },
+        {
+          "on": "2026-12-09",
+          "what": "Script cut to about 20 s (was 28 s) after the 8 Dec engagement review: avg watch time was 0.85-1.8 s on 29-39 s videos."
         }
       ]
     },
@@ -72,17 +76,17 @@
       "pillar": "jobs",
       "format": "carousel",
       "series": "roles-carousel",
-      "title": "Real roles (carousel)",
-      "hook": "Open worldwide or across a whole region: this week's picks.",
-      "caption": "Open worldwide or across a whole region: this week's picks.\n\nEach is open worldwide or across a whole region, and we opened every posting to check it's still live. Swipe for where you can apply from, the posted date and the pay, if stated.\n\nLink in bio. Check each employer's rules for your country before you apply.\n\n#remotejobs #remotework #jobsearch #hiring",
+      "title": "Real roles open in United Kingdom (carousel)",
+      "hook": "Job hunting in the United Kingdom? Start with these.",
+      "caption": "Job hunting in the United Kingdom? Start with these.\n\nThree of the newest, each with where it hires from, the posted date and the pay if the posting states it. We opened each posting to check it's still live.\n\nWhich country should we do next? Tell us below. Link in bio. Check each employer's rules before you apply.\n\n#remotejobs #remotework #jobsearch #hiring",
       "visuals": "Role cards picked on the day from the live feed (renderer rules).",
       "render": {
         "slides": [
           {
             "t": "cover",
-            "kicker": "Open beyond one country",
-            "title": "Open worldwide or region-wide",
-            "sub": "Three roles open beyond one country. Swipe for where you can apply from."
+            "kicker": "Remote jobs in United Kingdom",
+            "title": "Remote jobs open in United Kingdom",
+            "sub": "{country_count} open to applicants there. Swipe for three."
           },
           {
             "t": "jobs",
@@ -90,14 +94,14 @@
           },
           {
             "t": "cta",
-            "title": "See what's open to you",
-            "sub": "Type where you live and see only the jobs open to you."
+            "kicker": "Not your country?",
+            "title": "Not your country?",
+            "sub": "Type where you live. The board shows what's open to you."
           }
         ]
       },
-      "variable": "Hook wording (rotated from the bank).",
-      "featured_jobs": [],
-      "measured_on": "2026-11-27",
+      "variable": "Country named in the hook (new 8 Dec) against the generic 'beyond one country' hooks of weeks 1 and 2: judged on average watch time, saves, shares and clicks, not a winner test.",
+      "measured_on": "2026-12-09",
       "number_dated_on_screen": true,
       "platforms": [
         "instagram",
@@ -107,7 +111,15 @@
       "time_utc": "15:00",
       "day": "Fri",
       "funnel": "consideration",
-      "goal_metric": "board visits from the bio link (GoatCounter by utm_source) and saves"
+      "goal_metric": "board visits from the bio link (GoatCounter by utm_source) and saves",
+      "country": "United Kingdom",
+      "copy_edits": [
+        {
+          "on": "2026-12-09",
+          "what": "KT removed the no-country rule (8 Dec); post rewritten as a United Kingdom post with that country's live count and cards."
+        }
+      ],
+      "featured_jobs": []
     },
     {
       "id": "w51-p3",
@@ -154,28 +166,26 @@
       "pillar": "jobs",
       "format": "carousel",
       "series": "role-single",
-      "title": "Real roles (single image)",
-      "hook": "Open to applicants anywhere, posted in the last two weeks.",
-      "caption": "Open to applicants anywhere, posted in the last two weeks.\n\nWhere you can apply from, the posted date and the pay (if the posting states it) are on the card. The original posting is one tap away on the board.\n\nLink in bio. Check each employer's rules for your country before you apply.\n\n#remotejobs #remotework #jobsearch #hiring",
+      "title": "Real roles open in the Philippines (single role)",
+      "hook": "A remote role open to applicants in the Philippines.",
+      "caption": "A remote role open to applicants in the Philippines.\n\nOne of the newest, with where it hires from, the posted date and the pay if the posting states it. We opened each posting to check it's still live.\n\nWhich country should we do next? Tell us below. Link in bio. Check each employer's rules before you apply.\n\n#remotejobs #remotework #jobsearch #hiring",
       "visuals": "Role cards picked on the day from the live feed (renderer rules).",
       "render": {
         "slides": [
           {
             "t": "cover",
-            "kicker": "Open worldwide",
-            "title": "Open to anyone, anywhere",
-            "sub": "One role, with where it hires from on the card."
+            "kicker": "Remote jobs in the Philippines",
+            "title": "Remote jobs open in the Philippines",
+            "sub": "One of the newest, with pay and posted date."
           },
           {
             "t": "jobs",
-            "count": 1,
-            "worldwide_only": true
+            "count": 1
           }
         ]
       },
-      "variable": "Hook wording (rotated from the bank).",
-      "featured_jobs": [],
-      "measured_on": "2026-11-27",
+      "variable": "Country named in the hook (new 8 Dec) against the generic 'beyond one country' hooks of weeks 1 and 2: judged on average watch time, saves, shares and clicks, not a winner test.",
+      "measured_on": "2026-12-09",
       "number_dated_on_screen": true,
       "platforms": [
         "instagram",
@@ -185,7 +195,15 @@
       "time_utc": "15:00",
       "day": "Mon",
       "funnel": "consideration",
-      "goal_metric": "board visits from the bio link (GoatCounter by utm_source)"
+      "goal_metric": "board visits from the bio link (GoatCounter by utm_source)",
+      "country": "the Philippines",
+      "copy_edits": [
+        {
+          "on": "2026-12-09",
+          "what": "KT removed the no-country rule (8 Dec); post rewritten as a the Philippines post with that country's live count and cards."
+        }
+      ],
+      "featured_jobs": []
     },
     {
       "id": "w51-p5",
@@ -193,17 +211,17 @@
       "pillar": "jobs",
       "format": "carousel",
       "series": "roles-carousel",
-      "title": "Real roles (carousel)",
-      "hook": "Remote jobs beyond one country.",
-      "caption": "Remote jobs beyond one country.\n\nThree roles, each open worldwide or across a whole region. We opened each posting to check it's still live. The card shows where you can apply from, the posted date and the pay when it's stated.\n\nLink in bio. Check each employer's rules for your country before you apply.\n\n#remotejobs #remotework #jobsearch #hiring",
+      "title": "Real roles open in Nigeria (carousel)",
+      "hook": "In Nigeria and want a remote job? Try these three.",
+      "caption": "In Nigeria and want a remote job? Try these three.\n\nThree of the newest, each with where it hires from, the posted date and the pay if the posting states it. We opened each posting to check it's still live.\n\nWhich country should we do next? Tell us below. Link in bio. Check each employer's rules before you apply.\n\n#remotejobs #remotework #jobsearch #hiring",
       "visuals": "Role cards picked on the day from the live feed (renderer rules).",
       "render": {
         "slides": [
           {
             "t": "cover",
-            "kicker": "Open beyond one country",
-            "title": "Remote jobs beyond one country",
-            "sub": "Three more roles, each open beyond one country. Swipe for the details."
+            "kicker": "Remote jobs in Nigeria",
+            "title": "Remote jobs open in Nigeria",
+            "sub": "{country_count} open to applicants there. Swipe for three."
           },
           {
             "t": "jobs",
@@ -211,14 +229,14 @@
           },
           {
             "t": "cta",
-            "title": "Your country, your list",
+            "kicker": "Not your country?",
+            "title": "Not your country?",
             "sub": "Type where you live. The board shows what's open to you."
           }
         ]
       },
-      "variable": "Hook wording (rotated from the bank).",
-      "featured_jobs": [],
-      "measured_on": "2026-11-27",
+      "variable": "Country named in the hook (new 8 Dec) against the generic 'beyond one country' hooks of weeks 1 and 2: judged on average watch time, saves, shares and clicks, not a winner test.",
+      "measured_on": "2026-12-09",
       "number_dated_on_screen": true,
       "platforms": [
         "instagram",
@@ -233,8 +251,14 @@
         {
           "on": "2026-12-07",
           "what": "Body sentence varied so it differs from w51-p2's caption."
+        },
+        {
+          "on": "2026-12-09",
+          "what": "KT removed the no-country rule (8 Dec); post rewritten as a Nigeria post with that country's live count and cards."
         }
-      ]
+      ],
+      "country": "Nigeria",
+      "featured_jobs": []
     },
     {
       "id": "w51-p6",

@@ -1,6 +1,6 @@
 // Record phone-sized footage of the LIVE board for videos (free; no account, no spend).
 // Based on drafts/marketing/video/video1/record-board-footage.js, changed for KT's rule of 26 Nov 2026:
-// NO country is typed or shown. The default demo types "Worldwide roles only" into "Where do you live?".
+// A country may be typed or shown (KT, 8 Dec 2026). The default demo types "Worldwide roles only" into "Where do you live?".
 //
 //   node social/tools/record-board-footage.js --out social/output/footage/2026-12-01 [--seconds 14]
 // Cards are hidden until the worldwide filter is applied; the final view is scanned for country names (exit 1 if any).
@@ -104,6 +104,6 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
     reminder: 'Open last_card.link and confirm the role is open before using this footage (skill guardrail 6).' };
   fs.writeFileSync(path.join(OUT, 'meta.json'), JSON.stringify(meta, null, 2));
   console.log(JSON.stringify({ out: OUT, frames: n, fps: meta.fps, marks, last_card: shown, countText, countries_visible_at_end: meta.countries_visible_at_end }, null, 1));
-  if (meta.countries_visible_at_end.length) { console.error('A country is on screen: do not use this footage.'); process.exitCode = 1; }
+  // KT, 8 Dec 2026: a country on screen is fine (the old 'no country shown' rule was removed).
   await browser.close();
 })();

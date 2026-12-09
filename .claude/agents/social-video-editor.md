@@ -13,7 +13,7 @@ Tools:
 - `social/tools/compose_video.py`: presenter + captions from the spoken words + b-roll + hook + loudness to -14 LUFS + watermark crop (default; KT: crop out all watermarks).
 - `social/tools/slides_to_video.py`: slides, with footage in the middle (`--footage-after`).
 - `social/tools/free_video.py`: no-presenter version from approved lines.
-- `social/tools/record-board-footage.js`: live-board recording, no country shown.
+- `social/tools/record-board-footage.js`: live-board recording (a typed country is fine, KT 8 Dec 2026).
 - `social/tools/voice_qc.py`: transcript vs script, wpm, pauses, loudness.
 
 Edit for retention:

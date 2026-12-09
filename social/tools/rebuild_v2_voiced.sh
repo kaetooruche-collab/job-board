@@ -27,8 +27,8 @@ if m.get("last_card", {}).get("link"):
     shown.append(m["last_card"])
 shown = list({c["link"]: c for c in shown}.values())
 missing = [c["link"] for c in shown if c["link"] not in by]
-if missing or m.get("countries_visible_at_end"):
-    sys.exit(f"REFUSED: filmed cards not in today's feed {missing} or a country on screen")
+if missing:
+    sys.exit(f"REFUSED: filmed cards not in today's feed {missing}")
 json.dump({"jobs": [by[c["link"]] for c in shown], "footage": "rebuild_v2_voiced.sh"}, open(f"{out}/manifest.json", "w"), indent=2)
 print(len(shown), "cards filmed")
 EOF

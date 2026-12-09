@@ -26,7 +26,7 @@ Scheduled tasks created 27 Nov with KT's yes; they fire into the social agency s
 | `feed.py` | Live board numbers and the roles open beyond one country |
 | `render_posts.py` + `shoot.js` | 1080x1350 slides and carousels |
 | `slides_to_video.py` | Slides (and optional board footage) to a 1080x1920 video; free |
-| `record-board-footage.js` | Board screen recording with no country shown |
+| `record-board-footage.js` | Board screen recording |
 | `verify-open.js` | Re-opens every featured posting on the day |
 | `check_post.py` | The copy rules, automated (draft and schedule modes) |
 | `backup.py` | When KT can't check: swaps unapproved posts for approved ones, or holds them |

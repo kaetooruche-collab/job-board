@@ -11,7 +11,7 @@ Read: `CLAUDE.md` (copy rules), `social/BRAND_GUIDELINES.md`, `social/TONE_OF_VO
 
 For each post, answer:
 1. **Truth.** Is every claim, number and date supported by the manifest, the live feed or the posting? Does a "worldwide" or region card match what the role says? Is anything implied that is not stated (for example, that there are plenty of roles for every country)?
-2. **Rules.** No hiring-system names, no country, no "guaranteed"/"the only"/"DM me"/"comment for", no suiting a background, "free" at most once, no CV service in a jobs post, AI label where a presenter or AI voice appears.
+2. **Rules.** No hiring-system names, no "guaranteed"/"the only"/"DM me"/"comment for", no suiting a background, "free" at most once, no CV service in a jobs post, AI label where a presenter or AI voice appears.
 3. **First second.** Would a tired job seeker scrolling on a phone understand the cover in one glance? Six words or fewer on the cover, no jargon (no "eligibility", "classifier", "ATS").
 4. **Image.** Text cut off, a stranded last word, low contrast, wrong slide count, the date line missing on a slide with a number.
 5. **Caption.** Hook on line 1, one next step (link in bio), 3-5 relevant hashtags, spelling.
