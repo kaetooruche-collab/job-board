@@ -22,7 +22,7 @@ Scheduled tasks created 27 Nov with KT's yes; they fire into the social agency s
 ## The scripts (`social/tools/`)
 | Script | Job |
 |---|---|
-| `plan_week.py` | Drafts a week: slots, series, goal metric, a hook from `data/hook_bank.json` not used in 60 days, tip sets from `data/tip_sets.json`; marks what a human or Claude must write |
+| `plan_week.py` | Drafts a week (eight posts since 9 Dec: country carousels incl. two TikTok-only, one card-first video, a tip, a role with its pay, a scam sign): slots, series, goal metric, a hook from `data/hook_bank.json` not used in 60 days, a country by live supply not used in 21 days, tip sets from `data/tip_sets.json`; marks what a human or Claude must write |
 | `feed.py` | Live board numbers and the roles open beyond one country |
 | `render_posts.py` + `shoot.js` | 1080x1350 slides and carousels |
 | `slides_to_video.py` | Slides (and optional board footage) to a 1080x1920 video; free |

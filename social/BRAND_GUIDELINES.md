@@ -144,3 +144,10 @@ Evidence: our own Buffer numbers on 9 Dec (13 days in): TikTok 400-450 views on 
 - **Emoji:** one or two in a caption are fine when they add meaning. Still none in graphics.
 - **One hook idea per post; no weekly "variable tested".** At about 400 views no test has a winner. Judge a post against fixed thresholds: average watch time over 3 s, saves, shares, clicks; keep what clears them.
 - **Still binding (truth, safety, trust):** claims only what the card shows; no "guaranteed"/"the only"; no hiring-system names; no DM or comment-for-the-list calls to action; numbers dated and re-measured; roles re-opened; platform AI labels on where we can set them; entry-level wording rule; no service promotion inside jobs posts.
+
+**Added 9 Dec 2026 from the growth research** (`research/2026-12-09-growth-reevaluation.md`; evidence tiers are in that note):
+- **A specific promise first.** The first words and the first frame name something concrete: a country, a role, a pay figure ("Three remote jobs open to applicants in Brazil"). The board is mentioned once, at the end. Our earlier hooks ("You find a remote job that actually fits") named nothing.
+- **Card-first videos.** A real card is on screen from the first second with the hook over it; about 20 to 25 s. Presenter-only openings lost viewers in the first two seconds.
+- **TikTok is the lab.** Two extra country carousels a week go to TikTok only (different countries, so they are distinct posts); Instagram and Facebook get the strongest posts, not everything. `plan_week.py` now plans eight posts a week this way.
+- **People under big posts ask "Can I apply from <country>?"** Our cards answer that exactly: say so.
+- **Not claimed:** country posts beating generic posts (no data either way; we are testing, judged on fixed thresholds), or any view count as a promise.

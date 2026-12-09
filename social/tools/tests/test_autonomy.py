@@ -10,7 +10,7 @@ import buffer_payloads as bp  # noqa: E402
 import check_post  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[3]
-STATS = {"open_to_audience_regions": 120, "worldwide": 36, "jobs": 1987}
+STATS = {"open_to_audience_regions": 120, "worldwide": 36, "jobs": 1987, "country": "Brazil"}
 
 
 def test_every_hook_bank_line_passes_the_checker():

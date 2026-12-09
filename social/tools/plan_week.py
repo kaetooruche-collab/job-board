@@ -31,12 +31,49 @@ GOALS = {
     "weekly-video": ("awareness", "2-second hold rate and profile visits (TikTok Studio, Instagram Insights)"),
     "roles-carousel": ("consideration", "board visits from the bio link (GoatCounter by utm_source) and saves"),
     "role-single": ("consideration", "board visits from the bio link (GoatCounter by utm_source)"),
+    "country-carousel": ("consideration", "average watch time over 3 s, saves, shares and board clicks against fixed thresholds (no winner test)"),
     "tips": ("awareness", "saves and shares (Buffer, platform insights)"),
     "safety": ("awareness", "saves and shares (Buffer, platform insights)"),
 }
-# Day offset from Thursday (week start since 3 Dec 2026, when production slipped two posting days), series.
-# Sunday is left empty (research/2026-11-26-posting-times.md): Thu, Fri, Sat, Mon, Tue, Wed.
-SLOTS = [(0, "weekly-video"), (1, "roles-carousel"), (2, "tips"), (4, "role-single"), (5, "roles-carousel"), (6, "safety")]
+# Day offset from Thursday (week start since 3 Dec 2026), series and options. Sunday is left empty
+# (research/2026-11-26-posting-times.md). Changed 9 Dec 2026 after the growth re-evaluation
+# (social/research/2026-12-09-growth-reevaluation.md): country-named carousels lead; TikTok is the lab and gets two extra
+# distinct country carousels a week (TikTok only); the weekly video is card-first; one tip, one role with its pay, one
+# scam sign. Instagram and Facebook get the strongest posts, not everything.
+SLOTS = [(0, "weekly-video", {}), (1, "country-carousel", {}), (1, "country-carousel", {"platforms": ["tiktok"]}),
+         (2, "tips", {}), (4, "role-single", {}), (5, "country-carousel", {}),
+         (5, "country-carousel", {"platforms": ["tiktok"]}), (6, "safety", {})]
+COUNTRY_GAP_DAYS = 21          # do not feature the same country twice within three weeks
+MIN_COUNTRY_ROLES = 3          # a country post needs at least this many qualifying roles
+
+
+def pick_country(jobs: list[dict], used: list[dict], date: str, now=None) -> str | None:
+    """Next country by live supply (the US excluded: the audience is outside it), not featured in the last 21 days."""
+    d = dt.date.fromisoformat(date)
+    recent = {p.get("country") for p in used if p.get("country") and p.get("date")
+              and abs((d - dt.date.fromisoformat(p["date"])).days) <= COUNTRY_GAP_DAYS}
+    for c in feed.country_counts(jobs, now):
+        if c == "United States" or c in recent:
+            continue
+        if len(feed.country_pool(jobs, c, now, limit=MIN_COUNTRY_ROLES)) >= MIN_COUNTRY_ROLES:
+            return c
+    return None
+
+
+def country_post(pid, date, country, hook, stats, platforms):
+    slides = [{"t": "cover", "kicker": f"Remote jobs in {country}", "title": f"Remote jobs open in {country}",
+               "sub": "{country_count} open to applicants there. Swipe for three."},
+              {"t": "jobs", "count": 3},
+              {"t": "cta", "kicker": "Not your country?", "title": "Not your country?",
+               "sub": "Type where you live. The board shows what's open to you."}]
+    caption = (f"{hook}\n\nThree of the newest, each with where it hires from, the posted date and the pay if the posting states it. "
+               f"We opened each posting to check it's still live.\n\nWhich country should we do next? Tell us below. "
+               f"Link in bio. Check each employer's rules before you apply.\n\n{TAGS['roles']}")
+    return {"id": pid, "date": date, "pillar": "jobs", "format": "carousel", "series": "country-carousel", "country": country,
+            "title": f"Real roles open in {country} (carousel)", "hook": hook, "caption": caption,
+            "visuals": "Role cards for the country picked on the day from the live feed (feed.country_pool).",
+            "render": {"slides": slides}, "variable": "None: judged against fixed thresholds, not a winner test.",
+            "featured_jobs": [], "measured_on": stats["measured_on"], "number_dated_on_screen": True, "platforms": platforms}
 
 
 def history(exclude: str | None = None) -> list[dict]:
@@ -62,7 +99,7 @@ def pick_hook(series: str, date: str, used: list[dict], stats: dict) -> str | No
         return max(dates) if dates else ""
     for line in sorted(bank, key=last_use):
         try:
-            filled = line.format(**stats)
+            filled = line.format(**{**stats, "country": "{country}"})
         except (KeyError, IndexError):
             filled = line
         n = check_post._norm_hook({"hook": filled})
@@ -126,11 +163,18 @@ def build(thursday: str, jobs: list[dict], state: dict) -> dict:
     used = history(exclude=f"{thursday}.posts.json")
     wk = f"w{t.isocalendar()[1]}"
     posts = []
-    for n, (offset, series) in enumerate(SLOTS, 1):
+    for n, (offset, series, opts) in enumerate(SLOTS, 1):
         date = (t + dt.timedelta(days=offset)).isoformat()
         pid = f"{wk}-p{n}"
         hook = pick_hook(series, date, used + posts, stats)
-        if series in ("roles-carousel", "role-single"):
+        if series == "country-carousel":
+            country = pick_country(jobs, used + posts, date)
+            if not country:
+                p = {"id": pid, "date": date, "series": series, "needs_writing": "no country has enough qualifying roles: pick one by hand"}
+            else:
+                h = (hook or "Remote jobs open to applicants in {country}.").format(country=country, **{k: v for k, v in stats.items() if k != "country"})
+                p = country_post(pid, date, country, h, stats, opts.get("platforms", PLATFORMS))
+        elif series in ("roles-carousel", "role-single"):
             p = roles_post(pid, date, series, hook or "Remote roles open beyond one country.", 3, stats)
             if not hook:
                 p["needs_writing"] = "hook bank exhausted for this series: write a new hook and add it to hook_bank.json"
@@ -152,13 +196,13 @@ def build(thursday: str, jobs: list[dict], state: dict) -> dict:
         else:  # weekly video
             p = {"id": pid, "date": date, "pillar": "proof", "format": "video", "series": series, "hook": hook or "",
                  "title": "Weekly video", "ai_presenter": True, "ai_voice": True, "ai_label": True,
-                 "needs_writing": "script, on-screen lines and caption (Monday session, video recipe); or the free screen-only version",
+                 "needs_writing": "script, on-screen lines and caption (Monday session, video recipe); or the free screen-only version. Card-first recipe (9 Dec growth review): a real card on screen from the first second with the hook over it; the first spoken words are the specific promise (e.g. 'Three remote jobs open to applicants in <country>', or a pay or employer fact); about 20-25 s; the board named once, at the end",
                  "caption": "", "script": "", "on_screen": [], "visuals": "Presenter hook and close, live-board footage in the middle.",
                  "variable": "Opening line.", "measured_on": stats["measured_on"], "number_dated_on_screen": True,
                  "cast": pick_cast(date, used + posts)}
             p["needs_writing"] += (f" Write it for {p['cast']['presenter']} ({p['cast']['persona']}) in this setting: "
                                    f"{p['cast']['setting']}." + (" New presenter: generate the look and audition the voice first, then add the BHuman ids to cast.json." if p['cast']['new_presenter'] else ""))
-        p.setdefault("platforms", PLATFORMS)
+        p.setdefault("platforms", opts.get("platforms", PLATFORMS))
         p.setdefault("time_utc", state.get("posting_time_utc", "15:00"))
         p["day"] = dt.date.fromisoformat(date).strftime("%a")
         p.setdefault("funnel", GOALS[series][0])
