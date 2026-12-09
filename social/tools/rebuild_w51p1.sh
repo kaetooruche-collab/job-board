@@ -12,7 +12,7 @@ ROOT="$(cd "$(dirname "$0")/../.." && pwd)"; cd "$ROOT"
 A=social/video-briefs/assets/w51-p1
 T="$(mktemp -d)"
 mkdir -p "$OUT"
-node social/tools/record-board-footage.js --out "$T/foot" --seconds 12 --scroll
+node social/tools/record-board-footage.js --out "$T/foot" --seconds 13 --scroll
 FPS=$(python3 -c "import json;print(json.load(open('$T/foot/meta.json'))['fps'])")
 ffmpeg -loglevel error -y -framerate "$FPS" -i "$T/foot/frames/f%05d.jpg" -vf "scale=1080:1920,format=yuv420p" -c:v libx264 "$T/board.mp4"
 python3 - "$T" "$OUT" <<'PY'
@@ -34,9 +34,16 @@ print(len(shown), "cards filmed")
 PY
 python3 social/tools/verify_source.py "$OUT/manifest.json"
 node social/tools/verify-open.js "$OUT/manifest.json"
-# cards from about 6 s (as the narration says the role is fresh) to 18 s; the end card takes the last 2.2 s
+# cards: hold the first card for 2.4 s, then a slow scroll through the next two (about 11 s), from 6.7 s (as the
+# narration says the role is fresh) to 18.0 s; the end card takes the last 2.2 s. This render's BHuman mark sits at
+# about 85% of the frame height, so crop 20% off the bottom (the default 11% only reached 91-92%).
+D=$(python3 -c "import json;print(json.load(open('$T/foot/meta.json'))['marks']['D_card']/1000)")
+ffmpeg -loglevel error -y -ss "$D" -i "$T/board.mp4" -frames:v 1 "$T/hold.png"
+ffmpeg -loglevel error -y -loop 1 -t 2.4 -i "$T/hold.png" -vf "scale=1080:1920,fps=30,format=yuv420p" -c:v libx264 "$T/hold.mp4"
+ffmpeg -loglevel error -y -ss "$D" -t 3.7 -i "$T/board.mp4" -an -vf "setpts=2.4*PTS,fps=30,format=yuv420p" -c:v libx264 "$T/scroll.mp4"
+ffmpeg -loglevel error -y -i "$T/hold.mp4" -i "$T/scroll.mp4" -filter_complex "[0][1]concat=n=2:v=1[v]" -map "[v]" -c:v libx264 -pix_fmt yuv420p "$T/board2.mp4"
 python3 social/tools/compose_video.py --presenter $A/presenter.mp4 --script $A/script.txt --out "$OUT/video.mp4" \
-  --broll "6.0:18.0:$T/board.mp4" \
+  --crop-bottom 0.2 --broll "6.7:18.0:$T/board2.mp4" \
   --emph "fresh,posted,still,feed" --hook "Hundreds of applications. Nothing back." --endcard
 rm -f "$OUT/video.captions.ass"
 python3 social/tools/voice_qc.py "$OUT/video.mp4" --script $A/script.txt
