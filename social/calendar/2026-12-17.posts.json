@@ -53,7 +53,7 @@
         "Yi"
       ],
       "production": "Narrate and render about 28 s: about 20 voice credits + about 10 render credits (HD), roughly 30 in total (shorter script, 8 Dec: shorter videos hold viewers better), the same as w50-p1. Needs KT's yes on the plan_render estimate; December budget is 200 of the 500 monthly credits. Delivery (Daniel, tone: empathetic first, then reassuring; cast.json settings preset deliberate, speed 0.97, stability 0.6, style 0.15): quiet and level, like a friend who has been there, no jokes. Hook line: slightly slower, falling ending on 'Nothing back.' then a short pause. 'You rewrite the CV...' flat and tired, then 'It wears you down.': softer, almost under his breath, no drama. 'A reply isn't ours to promise.': plain and honest, steady, stress on 'ours'. 'But before you give a form your evening, you can check the role is current.': turn warmer, a small lift on 'But', stress on 'current'. 'Yi-ray Careers' said YAI-ray (check by ear before render); pause at '...' after 'posted' then 'last checked'. 'Two small lines. No guessing.': lighter, a half-smile, falling ending. 'Link in bio.': warm, short. Run voice_qc.py on the audio (aim about 150-160 wpm).",
-      "note": "Presenter videos go to TikTok, Instagram and Facebook (KT, 8 Dec 2026: never skip or delay for the AI label). Meta announced on 2 Dec 2026 that unlabelled realistic AI content loses recommendations (TechCrunch, 2 Dec; Meta's own post not opened). Confirm the AI label is on in each app before posting. Honesty rule: the board cannot promise replies; say only what the card shows. No BBC quote or the 86% figure.",
+      "note": "Presenter videos go to TikTok, Instagram and Facebook (KT, 8 Dec 2026: never skip or delay for the AI label). Meta announced on 2 Dec 2026 that unlabelled realistic AI content loses recommendations (TechCrunch, 2 Dec; Meta's own post not opened). Confirm the AI label is on in each app before posting. Honesty rule: the board cannot promise replies; say only what the card shows. No BBC quote or the 86% figure. The video is rebuilt on 16 Dec by rebuild_w51p1.sh (board footage filmed the day before; Daniel's render e517c0d2 reused, free).",
       "source": "social/research/2026-12-07-week3-pain-scam-reach-board.md section 1",
       "copy_edits": [
         {
@@ -68,7 +68,8 @@
           "on": "2026-12-09",
           "what": "Script cut to about 20 s (was 28 s) after the 8 Dec engagement review: avg watch time was 0.85-1.8 s on 29-39 s videos."
         }
-      ]
+      ],
+      "rebuild": "bash social/tools/rebuild_w51p1.sh social/output/2026-12-17/w51-p1"
     },
     {
       "id": "w51-p2",
