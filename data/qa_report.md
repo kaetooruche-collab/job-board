@@ -1,17 +1,17 @@
-# Quality report, 2026-12-09T03:40+00:00
+# Quality report, 2026-12-09T20:45+00:00
 
-- Published: **1987**
-- Held back by a quality rule (not published): **13**
-- Warnings (published, but look): **48**
+- Published: **1986**
+- Held back by a quality rule (not published): **14**
+- Warnings (published, but look): **50**
 
 ## Held back
 
-### eligibility-contradicts-exclusion (11)
+### eligibility-contradicts-exclusion (12)
+- Account Manager, Strategic Accounts at Branch: label lists ['United States'] but note says cannot hire there: The posting says it cannot hire in: United States.
 - Engineering Manager, Rewards at MetaMask: label lists ['France', 'Germany', 'Italy'] but note says cannot hire there: The posting says it cannot hire in: France, Italy, Germany.
 - Account Manager, Growth Accounts at Branch: label lists ['United States'] but note says cannot hire there: The posting says it cannot hire in: United States.
 - Paralegal at Branch: label lists ['United States'] but note says cannot hire there: The posting says it cannot hire in: United States.
 - Senior Counsel at Branch: label lists ['United States'] but note says cannot hire there: The posting says it cannot hire in: United States.
-- Senior Product Manager (PayAdmin) at Branch: label lists ['United States'] but note says cannot hire there: The posting says it cannot hire in: United States.
 
 ### says-not-remote-but-published-as-remote (2)
 - Product Operations Manager at Monzo: 00 - £68,000 ➕ Incentive Awards tied to your performance.  📍This role is based in our London office  ⏰ We offer flexible working hours and trust you to work en
@@ -19,19 +19,19 @@
 
 ## Warnings
 
-### eligibility-label-wider-than-job-locations (27)
+### eligibility-label-wider-than-job-locations (28)
+- Digital Renewals Specialist at CGS Immersive: label='Hong Kong, Singapore (Singapore), Taiwan +2 more' but the job's locations are ['Hong Kong'] (only ['Hong Kong'])
 - Senior Technical Director  at  Nearform: label='United Kingdom, Ireland' but the job's locations are ['UK'] (only ['United Kingdom'])
 - Billing Operations Manager at ElevenLabs: label='APAC, Europe, London, Ireland, Australia +5 more' but the job's locations are ['London', 'Ireland', 'Australia', 'New York'] (only ['Australia', 'Ireland', 'Poland', 'Singapore', 'United Kingdom', 'United States'])
 - Director, EMEA Sales Operations at Temporal: label='DACH, London, United Kingdom, United States' but the job's locations are ['London, England'] (only ['United Kingdom'])
 - Staff Growth Engineer, Marketing Growth at Temporal: label='San Francisco, California, United States, Canada' but the job's locations are ['San Francisco, California'] (only ['United States'])
-- Sales Representative at Clera: label='Latin America, Miami, Florida, United States' but the job's locations are ['Miami'] (only ['United States'])
 
-### pay-in-posting-but-card-says-not-stated (11)
+### pay-in-posting-but-card-says-not-stated (12)
 - Director of Engineering, Infrastructure & Security at Censys: 185,000 USD - $245,000
-- Senior Technical Product Marketing Manager, Developer Products at Spotify: $147,595.00-$210,850.00
 - Manager, Philanthropy at GiveDirectly: $50K-$100K
 - Senior Site Reliability Engineer (SRE & Platform Reliability) at Affirm: $32,000-$48,000
 - Internal Controls Specialist II  at Affirm: $16,000 - $24,000
+- Senior Accountant at Affirm: $16,000 - $24,000
 
 ### region-label-wider-than-location (7)
 - Head of People AI & Automation at AlphaSense: label='EMEA, United Kingdom, United States' but location='Remote - United Kingdom'
@@ -48,11 +48,11 @@
 ## Shape of the feed
 
 ```
-count: 1987
-bySource: {'Greenhouse': 934, 'Ashby': 658, 'Recruitee': 113, 'Lever': 282}
-pctEligibilityUnclear: 16.2
+count: 1986
+bySource: {'Greenhouse': 948, 'Ashby': 660, 'Lever': 271, 'Recruitee': 107}
+pctEligibilityUnclear: 16.3
 pctRemoteUnclear: 0.0
-pctWorldwide: 1.8
-pctEarlyCareer: 10.8
-pctSeniorPlus: 37.8
+pctWorldwide: 1.6
+pctEarlyCareer: 11.0
+pctSeniorPlus: 38.1
 ```
