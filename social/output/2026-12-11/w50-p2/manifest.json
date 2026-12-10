@@ -1,61 +1,92 @@
 {
   "post": "w50-p2",
-  "rendered_at": "2026-12-09 08:02 UTC",
+  "rendered_at": "2026-12-10 07:43 UTC",
   "stats": {
-    "measured_at": "2026-12-09 08:02 UTC",
-    "measured_on": "2026-12-09",
-    "jobs": 1987,
-    "companies": 340,
-    "posted_last_7_days": 781,
-    "worldwide": 34,
-    "region_wide": 56,
-    "open_to_audience_regions": 91,
-    "location_not_specified": 322,
-    "named_countries": 1565,
-    "single_country": 1247,
-    "us_only": 348,
+    "measured_at": "2026-12-10 07:43 UTC",
+    "measured_on": "2026-12-10",
+    "jobs": 1986,
+    "companies": 332,
+    "posted_last_7_days": 719,
+    "worldwide": 32,
+    "region_wide": 55,
+    "open_to_audience_regions": 87,
+    "location_not_specified": 324,
+    "named_countries": 1566,
+    "single_country": 1253,
+    "us_only": 354,
     "top_countries": {
-      "United States": 614,
-      "Canada": 302,
-      "United Kingdom": 214,
-      "India": 107,
-      "Germany": 104,
-      "Spain": 99,
-      "Poland": 97,
-      "Netherlands": 87,
-      "Ireland": 87,
-      "Brazil": 85,
-      "France": 76,
-      "Mexico": 72
+      "United States": 557,
+      "Canada": 244,
+      "United Kingdom": 160,
+      "India": 82,
+      "Brazil": 60,
+      "Germany": 52,
+      "Mexico": 49,
+      "Colombia": 44,
+      "Poland": 44,
+      "Spain": 40,
+      "Singapore": 39,
+      "Ireland": 39
     },
-    "us_only_pct": 17.5,
+    "us_only_pct": 17.8,
     "single_country_pct": 63,
-    "pay_stated": 911,
-    "entry_or_junior": 215,
-    "worldwide_on_board": 35,
+    "pay_stated": 897,
+    "entry_or_junior": 219,
+    "worldwide_on_board": 32,
     "worldwide_note": "counted only roles whose employer data confirms no country limit (verify_source.py)",
-    "other_eligibility": 10
+    "other_eligibility": 9
   },
   "jobs": [
     {
-      "id": "jade4c6302d",
-      "title": "Player Support Agent (English) - Remote",
-      "company": "TransPerfect",
-      "apply_from": "Latin America, Philippines, Brazil, Colombia +2 more",
-      "postedAt": "2026-12-09T00:36:58+00:00",
+      "id": "je3f8ad5b73",
+      "title": "Business Systems Analyst III",
+      "company": "Cision",
+      "apply_from": "India",
+      "postedAt": "2026-12-09T10:46:59-05:00",
       "salaryText": null,
-      "sourceUrl": "https://transperfect.com/o/player-support-agent-english-remote-1",
+      "sourceUrl": "https://job-boards.eu.greenhouse.io/cision/jobs/5020342101",
       "source_check": {
-        "checked_on": "2026-12-09",
+        "checked_on": "2026-12-10",
         "ok": true,
-        "label": "Latin America, Philippines, Brazil, Colombia +2 more",
+        "label": "India",
         "locations": [
-          "Manila Philippines",
-          "Remote, LATAM, Brazil Brazil",
-          "Colombia Colombia",
-          "South Africa South Africa",
-          "Remote in India India"
+          "Remote - India"
         ]
+      },
+      "check": {
+        "checked_open_on": "2026-12-10",
+        "ok": true,
+        "http": 200,
+        "final_url": "https://job-boards.eu.greenhouse.io/cision/jobs/5020342101",
+        "title_found": "4/4 title words",
+        "closed_wording": null,
+        "contradiction": null
+      }
+    },
+    {
+      "id": "jed881e0d63",
+      "title": "Talent Acquisition Partner",
+      "company": "AlphaSense",
+      "apply_from": "India",
+      "postedAt": "2026-12-09T07:59:50-05:00",
+      "salaryText": null,
+      "sourceUrl": "https://job-boards.greenhouse.io/alphasense/jobs/8978191002",
+      "source_check": {
+        "checked_on": "2026-12-10",
+        "ok": true,
+        "label": "India",
+        "locations": [
+          "Remote - India"
+        ]
+      },
+      "check": {
+        "checked_open_on": "2026-12-10",
+        "ok": true,
+        "http": 200,
+        "final_url": "https://job-boards.greenhouse.io/alphasense/jobs/8978191002",
+        "title_found": "3/3 title words",
+        "closed_wording": null,
+        "contradiction": null
       }
     },
     {
@@ -67,29 +98,21 @@
       "salaryText": null,
       "sourceUrl": "https://job-boards.greenhouse.io/freshprints/jobs/6280805004",
       "source_check": {
-        "checked_on": "2026-12-09",
+        "checked_on": "2026-12-10",
         "ok": true,
-        "label": "India only",
+        "label": "India",
         "locations": [
           "India (Remote)"
         ]
-      }
-    },
-    {
-      "id": "jdd1e6db621",
-      "title": "Senior Product Designer (India)",
-      "company": "Karat",
-      "apply_from": "India, Bengaluru, Bangalore",
-      "postedAt": "2026-12-04T22:09:50-05:00",
-      "salaryText": null,
-      "sourceUrl": "https://job-boards.greenhouse.io/karat/jobs/8973448002",
-      "source_check": {
-        "checked_on": "2026-12-09",
+      },
+      "check": {
+        "checked_open_on": "2026-12-10",
         "ok": true,
-        "label": "India, Bengaluru, Bangalore",
-        "locations": [
-          "Remote (India - Bangalore ONLY)"
-        ]
+        "http": 200,
+        "final_url": "https://job-boards.greenhouse.io/freshprints/jobs/6280805004",
+        "title_found": "4/4 title words",
+        "closed_wording": null,
+        "contradiction": null
       }
     }
   ]

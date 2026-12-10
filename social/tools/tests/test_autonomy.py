@@ -300,7 +300,7 @@ def _cjob(i, countries, title="Support Agent", days=1, **kw):
     import feed
     d = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=days)).strftime("%Y-%m-%dT%H:%M:%SZ")
     j = {"id": f"j{i}", "title": title, "company": f"Co{i}", "category": "support", "postedAt": d,
-         "eligibility": {"type": "countries", "label": f"{countries[0]} only", "countries": countries}}
+         "eligibility": {"type": "countries", "label": " and ".join(countries) + " only", "countries": countries}}
     j.update(kw)
     return j
 
@@ -315,3 +315,12 @@ def test_country_pool_and_counts():
     assert counts["Canada"] == 4 and counts["Mexico"] == 2
     ids = [j["id"] for j in feed.country_pool(jobs, "Canada")]
     assert ids == ["j1", "j2"]
+
+
+def test_country_post_only_uses_cards_that_name_the_country():
+    import feed
+    j = _cjob(7, ["India", "Germany", "Japan"])
+    j["eligibility"]["label"] = "APAC, Germany, Japan"       # the data lists India but the card does not say it
+    assert feed.country_pool([j], "India") == []
+    assert feed.country_counts([j]).get("India", 0) == 0
+    assert [x["id"] for x in feed.country_pool([_cjob(8, ["India"])], "India")] == ["j8"]

@@ -152,8 +152,14 @@ def wide(jobs: list[dict], now: dt.datetime | None = None, limit: int = 10, max_
 
 
 def _country_names(job: dict) -> list[str]:
+    """Countries the CARD names: the eligibility's countries, kept only when the card's own "Apply from" text says
+    them (9 Dec 2026: a role whose data lists India under APAC but whose card reads 'APAC, Germany, Japan' must not
+    appear in an India post, because the viewer would not see India on it)."""
     el = job.get("eligibility") or {}
-    return [c for c in (el.get("countries") or []) if c] if el.get("type") == "countries" else []
+    if el.get("type") != "countries":
+        return []
+    label = (apply_from(job) or "").lower()
+    return [c for c in (el.get("countries") or []) if c and re.search(r"(?<![a-z])" + re.escape(c.lower()) + r"(?![a-z])", label)]
 
 
 def country_counts(jobs: list[dict], now: dt.datetime | None = None, max_age_days: int = 30) -> dict[str, int]:
