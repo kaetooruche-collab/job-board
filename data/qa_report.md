@@ -1,4 +1,4 @@
-# Quality report, 2026-12-09T20:45+00:00
+# Quality report, 2026-12-10T14:21+00:00
 
 - Published: **1986**
 - Held back by a quality rule (not published): **14**
@@ -7,11 +7,11 @@
 ## Held back
 
 ### eligibility-contradicts-exclusion (12)
+- Senior Product Designer at Branch: label lists ['United States'] but note says cannot hire there: The posting says it cannot hire in: United States.
 - Account Manager, Strategic Accounts at Branch: label lists ['United States'] but note says cannot hire there: The posting says it cannot hire in: United States.
 - Engineering Manager, Rewards at MetaMask: label lists ['France', 'Germany', 'Italy'] but note says cannot hire there: The posting says it cannot hire in: France, Italy, Germany.
 - Account Manager, Growth Accounts at Branch: label lists ['United States'] but note says cannot hire there: The posting says it cannot hire in: United States.
 - Paralegal at Branch: label lists ['United States'] but note says cannot hire there: The posting says it cannot hire in: United States.
-- Senior Counsel at Branch: label lists ['United States'] but note says cannot hire there: The posting says it cannot hire in: United States.
 
 ### says-not-remote-but-published-as-remote (2)
 - Product Operations Manager at Monzo: 00 - £68,000 ➕ Incentive Awards tied to your performance.  📍This role is based in our London office  ⏰ We offer flexible working hours and trust you to work en
@@ -19,14 +19,14 @@
 
 ## Warnings
 
-### eligibility-label-wider-than-job-locations (28)
+### eligibility-label-wider-than-job-locations (27)
 - Digital Renewals Specialist at CGS Immersive: label='Hong Kong, Singapore (Singapore), Taiwan +2 more' but the job's locations are ['Hong Kong'] (only ['Hong Kong'])
 - Senior Technical Director  at  Nearform: label='United Kingdom, Ireland' but the job's locations are ['UK'] (only ['United Kingdom'])
 - Billing Operations Manager at ElevenLabs: label='APAC, Europe, London, Ireland, Australia +5 more' but the job's locations are ['London', 'Ireland', 'Australia', 'New York'] (only ['Australia', 'Ireland', 'Poland', 'Singapore', 'United Kingdom', 'United States'])
 - Director, EMEA Sales Operations at Temporal: label='DACH, London, United Kingdom, United States' but the job's locations are ['London, England'] (only ['United Kingdom'])
 - Staff Growth Engineer, Marketing Growth at Temporal: label='San Francisco, California, United States, Canada' but the job's locations are ['San Francisco, California'] (only ['United States'])
 
-### pay-in-posting-but-card-says-not-stated (12)
+### pay-in-posting-but-card-says-not-stated (13)
 - Director of Engineering, Infrastructure & Security at Censys: 185,000 USD - $245,000
 - Manager, Philanthropy at GiveDirectly: $50K-$100K
 - Senior Site Reliability Engineer (SRE & Platform Reliability) at Affirm: $32,000-$48,000
@@ -49,10 +49,10 @@
 
 ```
 count: 1986
-bySource: {'Greenhouse': 948, 'Ashby': 660, 'Lever': 271, 'Recruitee': 107}
+bySource: {'Greenhouse': 940, 'Lever': 264, 'Ashby': 674, 'Recruitee': 108}
 pctEligibilityUnclear: 16.3
 pctRemoteUnclear: 0.0
-pctWorldwide: 1.6
-pctEarlyCareer: 11.0
-pctSeniorPlus: 38.1
+pctWorldwide: 1.5
+pctEarlyCareer: 10.9
+pctSeniorPlus: 38.0
 ```
