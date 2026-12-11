@@ -25,7 +25,7 @@
 | 2026-12-09 | w49-p6-carousel | moved-out | carousel | instagram tiktok facebook | A real employer won't ask you to pay to get a job. | yes |  |
 | 2026-12-10 | w50-p1 | scheduled | video | tiktok instagram facebook | Ever skipped a remote job because it said EMEA? | yes | tiktok: -; instagram: -; facebook: - |
 | 2026-12-11 | w50-p2 | scheduled | carousel | instagram tiktok facebook | Remote jobs open to applicants in India. | yes | instagram: -; tiktok: -; facebook: -; instagram_story: - |
-| 2026-12-12 | w50-p3 | draft | carousel | instagram facebook | Not sure if it's your CV or the jobs? | yes |  |
+| 2026-12-12 | w50-p3 | scheduled | carousel | instagram facebook | Not sure if it's your CV or the jobs? | yes | instagram: -; facebook: - |
 | 2026-12-14 | w50-p4 | draft | carousel | instagram tiktok facebook | A remote job you can apply for from Brazil. | yes |  |
 | 2026-12-15 | w50-p5 | draft | carousel | instagram tiktok facebook | Three newer remote jobs open in Canada. | yes |  |
 | 2026-12-16 | w50-p6 | draft | carousel | instagram tiktok facebook | Read a remote posting in a minute, before you spend an hour  | yes |  |
