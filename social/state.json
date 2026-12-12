@@ -1,0 +1,265 @@
+{
+  "note": "The agency's switches. Only KT changes mode, budgets and approvals; sessions read this file before every action.",
+  "mode": "approve-week",
+  "modes_help": {
+    "drafts-only": "Phase 0: plan and render, never schedule or publish.",
+    "approve-week": "Schedule a week after KT's yes. With no answer by the deadline, only KT-approved material goes out (backup_after_deadline). KT's 'no' stops the week.",
+    "autopilot": "Phase 2: schedule automatically unless hold is set.",
+    "hold": "Stop: schedule nothing new; leave already-scheduled posts alone and tell KT."
+  },
+  "approvals": [
+    {
+      "week": "2026-12-03",
+      "by": "KT",
+      "on": "2026-11-27",
+      "words": "5. yes (week 1 wording)"
+    },
+    {
+      "post": "w50-p3",
+      "week": "2026-12-10",
+      "by": "KT",
+      "on": "2026-11-27",
+      "words": "5. yes (answer to 'Week 1 wording and the free CV-check post (w50-p3)')",
+      "scope": "this post only"
+    },
+    {
+      "week": "2026-12-03",
+      "by": "KT",
+      "on": "2026-11-27",
+      "words": "yes swaps",
+      "scope": "calendar swaps in social/CONTENT_CALENDAR.md: V1 Tue, C1 Thu, V2 Fri, S1 Sat (Facebook), V3 Mon"
+    },
+    {
+      "bhuman_render": [
+        "V1",
+        "V2",
+        "V3"
+      ],
+      "by": "KT",
+      "on": "2026-11-27",
+      "words": "yes render",
+      "scope": "narration + HD 9:16 render for the three briefs, up to about 135 credits total (about 45 each) as quoted"
+    },
+    {
+      "bhuman_render": [
+        "V3"
+      ],
+      "by": "KT",
+      "on": "2026-11-27",
+      "words": "yes V3",
+      "scope": "V3 narration + HD render, about 48 credits; total for the three videos about 147 (12 over the 135 quote), approved"
+    },
+    {
+      "bhuman_render": [
+        "V3"
+      ],
+      "by": "KT",
+      "on": "2026-11-27",
+      "words": "V3 HD",
+      "scope": "HD render 80 Speakeasy seconds (about 20 credits); V3 about 59, three videos about 158"
+    },
+    {
+      "week": "2026-12-10",
+      "by": "KT",
+      "on": "2026-11-27",
+      "words": "So week 2 approved.",
+      "note": "Covers the week's posts as written on 27 Nov. w50-p1 (weekly video) was still needs_writing: its script follows the agency's copy rules, and its BHuman render still needs KT's yes on the plan_render estimate."
+    },
+    {
+      "render": "w50-p1",
+      "by": "KT",
+      "on": "2026-11-27",
+      "words": "Okay, it's a yes. Render.",
+      "scope": "narration + HD render of the week-2 video, December budget, about 42 credits (27 voice + 15 render); stop and ask if plan_render is over 25 render credits"
+    },
+    {
+      "render": "w49-p4 voiceover",
+      "by": "KT",
+      "on": "2026-11-27",
+      "words": "I would like Daniel to voice V2.",
+      "scope": "Daniel narration for V2, December budget, about 24 credits"
+    },
+    {
+      "render": "V2-Zee (extra, not in the calendar)",
+      "by": "KT",
+      "on": "2026-11-27",
+      "words": "I want you to see the creation of Z's video through... You can dip into whatever credit you need to dip into."
+    },
+    {
+      "week": "2026-12-17",
+      "by": "KT",
+      "on": "2026-12-09",
+      "words": "yes week 2026-12-17",
+      "note": "Covers the week as rewritten on 9 Dec (country posts: UK, Philippines, Nigeria; shorter Daniel video; Zee demo; task-scam carousel). Presenter render: the hand-off quoted about 42 credits, now about 30 after the script was shortened; December budget 200, about 138.5 spent."
+    }
+  ],
+  "bhuman_monthly_credit_budget": 200,
+  "bhuman_credits_spent": {
+    "2026-11": [
+      {
+        "on": "2026-11-27",
+        "what": "voice design auditions (3 x ~10 s) for presenter Zee; requested catalog, BHuman returned designed voices",
+        "credits_estimate": 30,
+        "note": "find_voice_candidates with source=catalog fell back to voice design, which charges 1 credit per second. Guard added to the presenter-director skill: check the result's source field; KT to confirm the real balance in the BHuman app."
+      },
+      {
+        "on": "2026-11-27",
+        "what": "presenter images Daniel, Zee, Zee v2 (generate_presenter)",
+        "credits_estimate": "unknown: the tool does not state a price; check the balance in the app"
+      },
+      {
+        "on": "2026-11-27",
+        "what": "V1 narration (Amara, 28.2 s)",
+        "credits_estimate": 28
+      },
+      {
+        "on": "2026-11-27",
+        "what": "V1 HD render, 58 Speakeasy seconds",
+        "credits_estimate": 14.5
+      },
+      {
+        "on": "2026-11-27",
+        "what": "V2 narration take 1 (Zee, 26.8 s) - failed QC: 192 wpm, brand said 'Yari'",
+        "credits_estimate": 27
+      },
+      {
+        "on": "2026-11-27",
+        "what": "V2 narration take 2 (Zee, 28.6 s) - failed QC: 187 wpm, brand said 'Yari'; V2 switched to a free screen-led demo",
+        "credits_estimate": 29
+      },
+      {
+        "on": "2026-11-27",
+        "what": "presenter edits Amara kitchen, Zee kitchen (edit_presenter)",
+        "credits_estimate": "unknown"
+      },
+      {
+        "on": "2026-11-27",
+        "what": "V3 narration (Daniel, 39.2 s)",
+        "credits_estimate": 39
+      },
+      {
+        "on": "2026-11-27",
+        "what": "V3 HD render, 80 Speakeasy seconds",
+        "credits_estimate": 20
+      },
+      {
+        "on": "2026-11-27",
+        "what": "V2-Zee narration take 3 (33 s): pace fixed (169 wpm), brand heard as 'Worry'",
+        "credits_estimate": 33
+      },
+      {
+        "on": "2026-11-27",
+        "what": "V2-Zee narration take 4 (31 s): passed QC (172 wpm, brand 'Y-Ray')",
+        "credits_estimate": 31
+      },
+      {
+        "on": "2026-11-27",
+        "what": "V2-Zee HD render, 62 Speakeasy seconds",
+        "credits_estimate": 15.5
+      },
+      {
+        "on": "2026-11-27",
+        "what": "Zee brand pronunciation tests 1-3 (about 13 s each)",
+        "credits_estimate": 39
+      },
+      {
+        "on": "2026-11-27",
+        "what": "V2-Zee narration take 5 ('Yi-ray', KT-approved sound; 165 wpm)",
+        "credits_estimate": 32
+      },
+      {
+        "on": "2026-11-27",
+        "what": "V2-Zee HD re-render, 64 Speakeasy seconds",
+        "credits_estimate": 16
+      }
+    ],
+    "2026-12": [
+      {
+        "on": "2026-12-01",
+        "what": "V2 voiceover (Daniel, 29.6 s): passed QC 144 wpm",
+        "credits_estimate": 30
+      },
+      {
+        "on": "2026-12-01",
+        "what": "W50 narration take 1 (Amara, 32 s): region names unclear",
+        "credits_estimate": 33
+      },
+      {
+        "on": "2026-12-01",
+        "what": "W50 narration take 2 (Amara, 28 s): 'East and' blurred, LATAM unclear",
+        "credits_estimate": 29
+      },
+      {
+        "on": "2026-12-01",
+        "what": "W50 narration take 3 (Amara, 30 s): passed (small.en hears every word)",
+        "credits_estimate": 31
+      },
+      {
+        "on": "2026-12-01",
+        "what": "Amara presenter edit (home office, knowing smile)",
+        "credits_estimate": "unknown"
+      },
+      {
+        "on": "2026-12-01",
+        "what": "W50 HD render, 62 Speakeasy seconds",
+        "credits_estimate": 15.5
+      },
+      {
+        "on": "2026-12-09",
+        "what": "W51 narration take 1 (Daniel, 16.8 s): failed QC, 179 wpm, brand heard 'year eight' (spelled 'Yi-ray')",
+        "credits_estimate": 17
+      },
+      {
+        "on": "2026-12-09",
+        "what": "W51 narration take 2 (Daniel, 20.6 s): passed QC, 145 wpm, brand heard 'Yairay' (spelled 'Yai-ray')",
+        "credits_estimate": 21
+      },
+      {
+        "on": "2026-12-09",
+        "what": "W51 presenter edits (Daniel, two no-change edits to attach and save the presenter)",
+        "credits_estimate": "unknown"
+      },
+      {
+        "on": "2026-12-09",
+        "what": "W51 HD render, 40 Speakeasy seconds (project e517c0d2, job v2-mcp-d54bbd59eacd3432c03e63d262df); three start attempts were refused with no charge ('does not match the supported render contract'); the fourth, with default aspect ratio, started",
+        "credits_estimate": 10
+      }
+    ]
+  },
+  "posting_time_utc": "15:00",
+  "scope": "outside_us",
+  "formats_plan_approved": true,
+  "formats_plan_note": "KT, 27 Nov: 'what does the data say, if support- yes'. Evidence: research/2026-11-27-formats-and-colour.md; verdict in decisions/2026-11-27-autonomy-setup.md.",
+  "bhuman_plan": {
+    "name": "Ultimate",
+    "usd_per_month": 150,
+    "credits_per_month": 500,
+    "credits_left_on_2026-11-27": 497.75,
+    "speakeasy_credits_per_minute": 15,
+    "source": "KT's screenshots of app.bhuman.ai Plan & usage, 27 Nov 2026; bhuman.ai/pricing"
+  },
+  "bhuman_budget_note": "Social agency may use up to 200 of the 500 monthly credits (KT asked Claude to allocate, 27 Nov); the other 300 stay untouched for KT. Every render still needs KT's yes on its plan_render estimate, given in the weekly approval.",
+  "backup_after_deadline": "approved-material-only",
+  "backup_note": "KT, 27 Nov 2026 (reversing the earlier 'silence counts as yes'): 'I need to check and approve before it goes out, and if I can't check, a good back-up solution should exist.' KT's yes is required. Reminders escalate (review reminder, then a last call at 20:00 on deadline day). After 23:00 Istanbul on the Monday before the week with no answer, only KT-approved material goes out (backup.py swaps other posts for approved ones of the same series, or holds them). No BHuman render without KT's yes.",
+  "watermark_policy": {
+    "by": "KT",
+    "on": "2026-11-27",
+    "words": "crop out all watermarks",
+    "rule": "Crop the BHuman watermark out of every presenter video at compositing (compose_video.py --crop-bottom). Platform AI labels stay on."
+  },
+  "copy_authority": {
+    "by": "KT",
+    "on": "2026-11-27",
+    "words": "you are a marketing agent, debating about a tiny little wording in accuracy, your goal is conversion",
+    "rule": "The agency decides small wording itself (hooks, covers, captions, CTAs) inside CLAUDE.md's copy rules and the humanizer skill, aiming at conversion, and logs the edit on the post (copy_edits). KT is asked only about new claims, prices, service terms, spend, and publishing approvals.",
+    "framing": "Positive framing of true facts (KT, 27 Nov): 'jobs open to you', not 'jobs that say they're open to you'. Caveats once, in the caption's last line or on the board."
+  },
+  "schedule_shift": [
+    {
+      "on": "2026-12-03",
+      "by": "KT",
+      "words": "push production down a little: what was due 3 Dec becomes what was due 1 Dec, and continue like that; keep Sunday off",
+      "rule": "every post moved two posting slots later (Mon-Sat); week files and approval keys are now Thursdays"
+    }
+  ]
+}

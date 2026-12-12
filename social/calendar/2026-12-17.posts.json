@@ -1,0 +1,400 @@
+{
+  "week": "2026-12-17",
+  "title": "Week of Thursday 17 December 2026",
+  "status": "Planned Mon 7 Dec 2026 (planner). w51-p1, p3, p6 edited; p2, p4, p5 unchanged (hooks checked). Posts marked needs_writing go to the copywriter; no render or scheduling yet.",
+  "measured_on": "2026-11-27",
+  "test": "Week 3: opening-line test on the weekly video (pain-point opener vs weeks 1-2); hook wording per series (rotated); safety series: new scam pattern vs older tips; demo series: presenter-led vs screen-led (V2). One variable per series.",
+  "posts": [
+    {
+      "id": "w51-p1",
+      "date": "2026-12-17",
+      "pillar": "proof",
+      "format": "video",
+      "series": "weekly-video",
+      "hook": "Hundreds of applications. Nothing back.",
+      "title": "Weekly video: \"Hundreds of applications. Nothing back.\" (Daniel)",
+      "ai_presenter": true,
+      "ai_voice": true,
+      "ai_label": true,
+      "caption": "Hundreds of applications. Nothing back.\n\nWe can't make an employer reply. What we can show is the posted date and whether the role is still in the employer's job feed, on every card, so you can see how fresh it is before you give it an evening.\n\nLink in bio.\n\n#jobsearch #remotejobs #remotework #jobsearchtips",
+      "script": "Hundreds of applications. Nothing back.\nA reply isn't ours to promise.\nBut before you give a form your evening, you can see how fresh the role is.\nOn Yi-ray Careers, every card shows when it was posted... and whether it's still in the employer's job feed.\nLink in bio.",
+      "on_screen": [
+        "Hundreds of applications. Nothing back.",
+        "Posted date, on every card",
+        "Still in the employer's feed, on every card",
+        "yirehcareers.vercel.app"
+      ],
+      "visuals": "0-3 s Daniel with the hook on screen. Middle: live-board footage of one card, zoom on the posted date and the \"Still in the employer's job feed\" line. Close: Daniel, then end card. Captions burned in. No country names; no hiring-system logos.",
+      "variable": "Opening line: a pain-point opener ('Hundreds of applications. Nothing back.') against week 2's gain-framed region opener (w50-p1) and week 1's check-before-you-apply opener (w49-p1). Judge on 2-second hold; no winner under about 1,000 views each.",
+      "measured_on": "2026-11-27",
+      "number_dated_on_screen": false,
+      "cast": {
+        "presenter": "daniel",
+        "voice": "Daniel's fixed voice (cast.json, saved voice 348220ae, preset deliberate, speed 0.97)",
+        "persona": "Practical and direct; 'here is the one thing to check'.",
+        "look": "Man, mid 30s, short dark hair, trimmed beard, charcoal sweater",
+        "setting": "small study with a bookshelf behind (new pair: Amara used kitchen in week 1 and home office in week 2)",
+        "new_presenter": false
+      },
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "facebook"
+      ],
+      "time_utc": "15:00",
+      "day": "Thu",
+      "funnel": "awareness",
+      "goal_metric": "2-second hold rate and profile visits (TikTok Studio, Instagram Insights)",
+      "status": "drafted",
+      "captions": {
+        "tiktok": "Applying to remote jobs and hearing nothing? Check the posted date and the still-in-the-feed line before you spend the evening. #jobsearch #remotejobs #remotework"
+      },
+      "spelling_ok": [
+        "Yi"
+      ],
+      "production": "Narrate and render about 28 s: about 20 voice credits + about 10 render credits (HD), roughly 30 in total (shorter script, 8 Dec: shorter videos hold viewers better), the same as w50-p1. Needs KT's yes on the plan_render estimate; December budget is 200 of the 500 monthly credits. Delivery (Daniel, tone: empathetic first, then reassuring; cast.json settings preset deliberate, speed 0.97, stability 0.6, style 0.15): quiet and level, like a friend who has been there, no jokes. Hook line: slightly slower, falling ending on 'Nothing back.' then a short pause. 'You rewrite the CV...' flat and tired, then 'It wears you down.': softer, almost under his breath, no drama. 'A reply isn't ours to promise.': plain and honest, steady, stress on 'ours'. 'But before you give a form your evening, you can check the role is current.': turn warmer, a small lift on 'But', stress on 'current'. 'Yi-ray Careers' said YAI-ray (check by ear before render); pause at '...' after 'posted' then 'last checked'. 'Two small lines. No guessing.': lighter, a half-smile, falling ending. 'Link in bio.': warm, short. Run voice_qc.py on the audio (aim about 150-160 wpm).",
+      "note": "Presenter videos go to TikTok, Instagram and Facebook (KT, 8 Dec 2026: never skip or delay for the AI label). Meta announced on 2 Dec 2026 that unlabelled realistic AI content loses recommendations (TechCrunch, 2 Dec; Meta's own post not opened). Confirm the AI label is on in each app before posting. Honesty rule: the board cannot promise replies; say only what the card shows. No BBC quote or the 86% figure. The video is rebuilt on 16 Dec by rebuild_w51p1.sh (board footage filmed the day before; Daniel's render e517c0d2 reused, free).",
+      "source": "social/research/2026-12-07-week3-pain-scam-reach-board.md section 1",
+      "copy_edits": [
+        {
+          "on": "2026-12-07",
+          "what": "Script rebuilt to about 28 s with an empathy beat, the honest 'reply isn't ours to promise' kept, no BBC quote or figure; on-screen text cut to four lines of six words or fewer (visible AI badge line removed per brand guide section 9); caption and TikTok caption reworded; Daniel delivery direction added."
+        },
+        {
+          "on": "2026-12-07",
+          "what": "QA: card says 'Still in the employer's job feed X ago', not 'last checked'; script, on-screen, caption and TikTok caption now use the card's wording; cut 'No guessing' and 'current'."
+        },
+        {
+          "on": "2026-12-09",
+          "what": "Script cut to about 20 s (was 28 s) after the 8 Dec engagement review: avg watch time was 0.85-1.8 s on 29-39 s videos."
+        }
+      ],
+      "rebuild": "bash social/tools/rebuild_w51p1.sh social/output/2026-12-17/w51-p1"
+    },
+    {
+      "id": "w51-p2",
+      "date": "2026-12-18",
+      "pillar": "jobs",
+      "format": "carousel",
+      "series": "roles-carousel",
+      "title": "Real roles open in United Kingdom (carousel)",
+      "hook": "Job hunting in the United Kingdom? Start with these.",
+      "caption": "Job hunting in the United Kingdom? Start with these.\n\nThree of the newest, each with where it hires from, the posted date and the pay if the posting states it. We opened each posting to check it's still live.\n\nWhich country should we do next? Tell us below. Link in bio. Check each employer's rules before you apply.\n\n#remotejobs #remotework #jobsearch #hiring",
+      "visuals": "Role cards picked on the day from the live feed (renderer rules).",
+      "render": {
+        "slides": [
+          {
+            "t": "cover",
+            "kicker": "Remote jobs in United Kingdom",
+            "title": "Remote jobs open in United Kingdom",
+            "sub": "{country_count} open to applicants there. Swipe for three."
+          },
+          {
+            "t": "jobs",
+            "count": 3
+          },
+          {
+            "t": "cta",
+            "kicker": "Not your country?",
+            "title": "Not your country?",
+            "sub": "Type where you live. The board shows what's open to you."
+          }
+        ]
+      },
+      "variable": "Country named in the hook (new 8 Dec) against the generic 'beyond one country' hooks of weeks 1 and 2: judged on average watch time, saves, shares and clicks, not a winner test.",
+      "measured_on": "2026-12-09",
+      "number_dated_on_screen": true,
+      "platforms": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "time_utc": "15:00",
+      "day": "Fri",
+      "funnel": "consideration",
+      "goal_metric": "board visits from the bio link (GoatCounter by utm_source) and saves",
+      "country": "United Kingdom",
+      "copy_edits": [
+        {
+          "on": "2026-12-09",
+          "what": "KT removed the no-country rule (8 Dec); post rewritten as a United Kingdom post with that country's live count and cards."
+        }
+      ],
+      "featured_jobs": []
+    },
+    {
+      "id": "w51-p3",
+      "date": "2026-12-19",
+      "day": "Sat",
+      "time_utc": "15:00",
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "facebook"
+      ],
+      "pillar": "demo",
+      "series": "demo",
+      "format": "video",
+      "funnel": "consideration",
+      "goal_metric": "average watch time (Buffer) and board visits (utm); compare with V2 screen-led (4 Dec)",
+      "title": "Zee board demo: 'One box changes your whole board'",
+      "brief": "social/video-briefs/V2-where-do-you-live-demo.md",
+      "hook": "One box changes your whole board",
+      "variable": "Presenter-led demo (Zee) against V2's screen-led cut of the same demo (4 Dec, Daniel voiceover): does a face hold viewers longer? No winner under about 1,000 views each.",
+      "ai_presenter": true,
+      "ai_voice": true,
+      "ai_label": true,
+      "on_screen": [
+        "One box changes your whole board",
+        "yirehcareers.vercel.app"
+      ],
+      "caption": "The box at the top of the board changes everything you see.\n\nTell it where you live and the jobs open to you come up, each showing where it hires from, the posted date and the pay if it's stated. Apply opens the original posting.\n\nLink in bio.\n\n#remotejobs #jobsearch #remotework #workfromhome",
+      "captions": {
+        "tiktok": "The box at the top of the board that changes your whole board. #remotejobs #jobsearch #remotework #workfromhome"
+      },
+      "rebuild": "bash social/tools/rebuild_zee_demo.sh social/output/2026-12-19/w51-p3",
+      "note": "On the post day the daily run re-films the board and rebuilds the video (free; Zee's voice and render reused), so the cards shown are open, verified and say the right posted age. If the rebuild refuses, skip the post. Pin to TikTok and Instagram profiles after it posts (KT does pinning in the apps). Note: the spoken opener is the same as the 7 Dec screen cut (Zee's narration is already paid for and fixed); hook on screen is new.",
+      "copy_edits": [
+        {
+          "on": "2026-12-07",
+          "what": "Hook and caption reworded: 'Do this before you apply' was w49-p4's hook (screen-led cut of the same demo, 7 Dec). Same video, new framing (a discovery, not an instruction). Test note kept."
+        }
+      ]
+    },
+    {
+      "id": "w51-p4",
+      "date": "2026-12-21",
+      "pillar": "jobs",
+      "format": "carousel",
+      "series": "role-single",
+      "title": "Real roles open in the Philippines (single role)",
+      "hook": "A remote role open to applicants in the Philippines.",
+      "caption": "A remote role open to applicants in the Philippines.\n\nOne of the newest, with where it hires from, the posted date and the pay if the posting states it. We opened each posting to check it's still live.\n\nWhich country should we do next? Tell us below. Link in bio. Check each employer's rules before you apply.\n\n#remotejobs #remotework #jobsearch #hiring",
+      "visuals": "Role cards picked on the day from the live feed (renderer rules).",
+      "render": {
+        "slides": [
+          {
+            "t": "cover",
+            "kicker": "Remote jobs in the Philippines",
+            "title": "Remote jobs open in the Philippines",
+            "sub": "One of the newest, with pay and posted date."
+          },
+          {
+            "t": "jobs",
+            "count": 1
+          }
+        ]
+      },
+      "variable": "Country named in the hook (new 8 Dec) against the generic 'beyond one country' hooks of weeks 1 and 2: judged on average watch time, saves, shares and clicks, not a winner test.",
+      "measured_on": "2026-12-09",
+      "number_dated_on_screen": true,
+      "platforms": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "time_utc": "15:00",
+      "day": "Mon",
+      "funnel": "consideration",
+      "goal_metric": "board visits from the bio link (GoatCounter by utm_source)",
+      "country": "the Philippines",
+      "copy_edits": [
+        {
+          "on": "2026-12-09",
+          "what": "KT removed the no-country rule (8 Dec); post rewritten as a the Philippines post with that country's live count and cards."
+        }
+      ],
+      "featured_jobs": []
+    },
+    {
+      "id": "w51-p5",
+      "date": "2026-12-22",
+      "pillar": "jobs",
+      "format": "carousel",
+      "series": "roles-carousel",
+      "title": "Real roles open in Nigeria (carousel)",
+      "hook": "In Nigeria and want a remote job? Try these three.",
+      "caption": "In Nigeria and want a remote job? Try these three.\n\nThree of the newest, each with where it hires from, the posted date and the pay if the posting states it. We opened each posting to check it's still live.\n\nWhich country should we do next? Tell us below. Link in bio. Check each employer's rules before you apply.\n\n#remotejobs #remotework #jobsearch #hiring",
+      "visuals": "Role cards picked on the day from the live feed (renderer rules).",
+      "render": {
+        "slides": [
+          {
+            "t": "cover",
+            "kicker": "Remote jobs in Nigeria",
+            "title": "Remote jobs open in Nigeria",
+            "sub": "{country_count} open to applicants there. Swipe for three."
+          },
+          {
+            "t": "jobs",
+            "count": 3
+          },
+          {
+            "t": "cta",
+            "kicker": "Not your country?",
+            "title": "Not your country?",
+            "sub": "Type where you live. The board shows what's open to you."
+          }
+        ]
+      },
+      "variable": "Country named in the hook (new 8 Dec) against the generic 'beyond one country' hooks of weeks 1 and 2: judged on average watch time, saves, shares and clicks, not a winner test.",
+      "measured_on": "2026-12-09",
+      "number_dated_on_screen": true,
+      "platforms": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "time_utc": "15:00",
+      "day": "Tue",
+      "funnel": "consideration",
+      "goal_metric": "board visits from the bio link (GoatCounter by utm_source) and saves",
+      "copy_edits": [
+        {
+          "on": "2026-12-07",
+          "what": "Body sentence varied so it differs from w51-p2's caption."
+        },
+        {
+          "on": "2026-12-09",
+          "what": "KT removed the no-country rule (8 Dec); post rewritten as a Nigeria post with that country's live count and cards."
+        }
+      ],
+      "country": "Nigeria",
+      "featured_jobs": []
+    },
+    {
+      "id": "w51-p6",
+      "date": "2026-12-23",
+      "pillar": "tips",
+      "format": "carousel",
+      "series": "safety",
+      "tip_set": "task-job-scam",
+      "title": "Tip: the job that pays you to click",
+      "hook": "A job that pays you to click and then asks for a deposit is a scam.",
+      "caption": "A job that pays you to click and then asks for a deposit is a scam.\n\nIt starts with a message you didn't ask for: easy online tasks like liking videos or rating products. A little money arrives early. Then you're told to pay in to unlock your earnings, and a group chat of “successful workers” may keep you going.\n\nSave this, and send it to someone job hunting. Never pay to get paid. Link in bio.\n\nSource: Federal Trade Commission, Data Spotlight.\n\n#jobscams #remotejobs #jobsearch #careertips",
+      "visuals": "Tip carousel from the library.",
+      "variable": "Hook wording on a new scam pattern (task job): saves and shares against week 1's 'messages real employers won't send' (presenter video) and week 2's tip.",
+      "render": {
+        "date_line": "Source: Federal Trade Commission, Data Spotlight, 12 Dec 2024",
+        "slides": [
+          {
+            "t": "cover",
+            "kicker": "Stay safe",
+            "title": "The job that pays you to click",
+            "sub": "How the task scam works, in four steps."
+          },
+          {
+            "t": "tip",
+            "n": "1",
+            "title": "A message you didn't ask for",
+            "body": "A text or chat message offers online work with no details. Don't reply."
+          },
+          {
+            "t": "tip",
+            "n": "2",
+            "title": "Easy tasks, small payouts",
+            "body": "Liking videos or rating products. A little money arrives early, to build trust."
+          },
+          {
+            "t": "tip",
+            "n": "3",
+            "title": "Then, a deposit",
+            "body": "You're told to pay in to unlock your earnings. The money on screen isn't real."
+          },
+          {
+            "t": "tip",
+            "n": "4",
+            "title": "The group chat",
+            "body": "Messages from “successful workers” may keep you going. They’re fake."
+          },
+          {
+            "t": "cta",
+            "kicker": "The rule",
+            "title": "Never pay to get paid",
+            "sub": "We never charge you to apply."
+          }
+        ]
+      },
+      "platforms": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "time_utc": "15:00",
+      "day": "Wed",
+      "funnel": "awareness",
+      "goal_metric": "saves and shares (Buffer, platform insights)",
+      "sources": [
+        "FTC Data Spotlight, 'Paying to get paid: gamified job scams drive record losses', 12 Dec 2024, https://www.ftc.gov/news-events/data-visualizations/data-spotlight/2024/12/paying-get-paid-gamified-job-scams-drive-record-losses (read 7 Dec 2026; paraphrase, re-check wording on the page; no figures used)",
+        "Optional bonus slide: FTC 'Job Scams', consumer.ftc.gov/articles/job-scams (modified 13 Aug 2026): 'Reshipping goods is never a real job.'"
+      ],
+      "status": "drafted",
+      "copy_edits": [
+        {
+          "on": "2026-12-07",
+          "what": "Slides tightened (no app named, 'Don't reply'), footer carries the FTC source line (renderer reads date_line, not source_line), caption ends on 'Never pay to get paid', no FTC figures. Researcher still to re-open the FTC page before render."
+        }
+      ]
+    }
+  ],
+  "planner_notes": "7 Dec: Presenter video cast = Daniel, small study (Amara used kitchen wk1, home office wk2); presenter videos go to TikTok, Instagram and Facebook (KT, 8 Dec 2026 overrode the Facebook skip; Meta 2 Dec: unlabelled realistic AI content loses recommendations is a news report only). p1 uses the 'I apply and hear nothing' pain point honestly: we cannot promise replies, only show the posted date and last-checked line on each card; no BBC quote, no 86%. p3 hook/caption reworded (was w49-p4's 'Do this before you apply'); rebuild_zee_demo.sh still burns the old hook in at line 42, needs a change before the 19 Dec rebuild. p6 scam carousel = FTC task job. p2 'Open worldwide or across a whole region: this week's picks', p4 'Open to applicants anywhere, posted in the last two weeks', p5 'Remote jobs you don't have to live in one country for' are all unused in weeks 1-2 (p4 is close to w50-p4 'open to applicants anywhere'; keep, the card differs). p2 and p5 captions share the same body sentence; copywriter to vary p5's. BHuman: one render, about 42 credits, needs KT's yes.",
+  "moved_out": [
+    {
+      "id": "w51-p3-tip",
+      "date": "2026-12-19",
+      "pillar": "tips",
+      "format": "carousel",
+      "series": "tips",
+      "tip_set": "eligibility-three-places",
+      "title": "Tip: eligibility three places",
+      "hook": "Three words to search for in a remote job posting.",
+      "caption": "Three words to search for in a remote job posting.\n\nBefore you spend an hour on an application, check three things: the location line; the words “reside”, “based in” and “time zone” in the posting; and, if it's still unclear, ask the recruiter.\n\nSave this for your next application.\n\n#remotejobs #jobsearch #jobtips #remotework",
+      "visuals": "Tip carousel from the library.",
+      "variable": "Hook wording on a reused tip set.",
+      "render": {
+        "date_line": "Yireh Careers tips",
+        "slides": [
+          {
+            "t": "cover",
+            "kicker": "Before you apply",
+            "title": "Three words to search for in a remote job posting",
+            "sub": "Three places to look first. It takes about a minute."
+          },
+          {
+            "t": "tip",
+            "n": "1",
+            "title": "The location line",
+            "body": "A country or region there tells you more than the word Remote in the title."
+          },
+          {
+            "t": "tip",
+            "n": "2",
+            "title": "Search the posting",
+            "body": "Look for “reside”, “based in”, “right to work” and “time zone”."
+          },
+          {
+            "t": "tip",
+            "n": "3",
+            "title": "Not clear? Ask first",
+            "body": "Email the recruiter before you spend an hour on the form."
+          },
+          {
+            "t": "cta",
+            "kicker": "Or start with the board",
+            "title": "Tell it where you live",
+            "sub": "It shows only the jobs open to you."
+          }
+        ]
+      },
+      "platforms": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "time_utc": "15:00",
+      "day": "Sat",
+      "funnel": "awareness",
+      "goal_metric": "saves and shares (Buffer, platform insights)",
+      "moved_out": "Replaced by Zee's board-demo video (KT, 27 Nov: 'Sure, let's do that'); QA had flagged this tip as overlapping V1."
+    }
+  ]
+}

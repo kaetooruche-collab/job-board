@@ -1,0 +1,64 @@
+{
+  "note": "Weekly video cast (KT, 27 Nov 2026: don't reuse one presenter, background and voice every time). Rule: a small recurring cast, each presenter ALWAYS with their own voice (a face and voice that match keep trust; research: spokes-character studies, Ehrenberg-Bass). The setting, outfit and framing change every video; no presenter+setting pair repeats within 8 weeks. Scripts are written for the chosen presenter's persona and setting. New presenters are generated in BHuman inside the monthly credit budget; add them here with their BHuman ids once made. Hypothesis to test, not established.",
+  "presenters": [
+    {
+      "id": "amara",
+      "status": "active",
+      "bhuman_presenter_id": "53bb213d-afdc-4aab-b7bb-a73a2104deb6",
+      "bhuman_presenter_name": "Yireh presenter - warm home",
+      "voice": "ElevenLabs pPoztmvzd5p26S3MsNrV via create_narration voice {source: direct, provider: elevenlabs, voice_id: pPoztmvzd5p26S3MsNrV} (the saved-voice reference 03fdb21e failed with VOICE_REQUEST_INVALID on 27 Nov); speed 0.92 gave 170 wpm",
+      "persona": "Warm, a little wry; talks like a friend who has been through the job hunt. Short sentences. Relatable frustration, reassurance.",
+      "look": "Woman, early 30s, dark wavy hair, navy knit jumper, home office with a plant"
+    },
+    {
+      "id": "daniel",
+      "status": "active",
+      "bhuman_presenter_id": "78b7e5ad-aff1-48fc-896a-6e113c4ffcd6",
+      "bhuman_presenter_name": "Yireh cast - Daniel (practical)",
+      "voice": "Saved voice 348220ae-5319-4202-ae9f-8444bcf02496 (catalog 'Joe', ElevenLabs cdUhV8G3eltjOJdoi4lk, public_owner_id b0f5e02abf1769281d5777b1d0250a5c4575a8b5dcf79156e49ee439bbb0007d); preset deliberate, speed 0.97 gave 156 wpm (V3, 27 Nov)",
+      "persona": "Practical and direct; 'here is the one thing to check'. Demonstrations, how-to, safety.",
+      "look": "Man, mid 30s, short dark hair, trimmed beard, charcoal sweater, study with bookshelf and lamp"
+    },
+    {
+      "id": "zee",
+      "status": "active",
+      "bhuman_presenter_id": "13b33524-bb07-470f-9542-f2dd324409c9",
+      "bhuman_presenter_name": "Zee - kitchen afternoon",
+      "voice": "Saved designed voice 2c120330 (ElevenLabs designed vTY0k99cZ1kYJcuV50Xq). Settings that pass QC (27 Nov, take 4): preset deliberate, speed 0.78, stability 0.6, style 0.25, '...' for pauses; write the brand as 'Yi-ray Careers' in the narration script (KT judged 'Yi-ray', 'Yi Ray', 'Yi-rey', 'Yiray' all right by ear, 27 Nov; the recogniser writes it 'Yari'). 'Why Ray' is WRONG (W sound). 165 wpm. KT liked this voice (27 Nov).",
+      "persona": "Bright and curious; surprising numbers, discoveries, 'wait, look at this'. Light humour.",
+      "look": "Woman, mid 20s, curly hair, mustard cardigan, kitchen table with laptop and mug"
+    }
+  ],
+  "settings": [
+    "home desk by a window, morning light, plant in the background",
+    "kitchen table with a laptop and a mug, evening lamp light",
+    "sofa with a laptop on the knees, relaxed",
+    "small study with a bookshelf behind",
+    "co-working cafe corner, blurred people far behind",
+    "balcony or doorway with daylight, phone in hand"
+  ],
+  "rotation_weeks": 8,
+  "never_on_screen": [
+    "country flags or landmarks",
+    "a brand or hiring-system logo",
+    "text that names a country",
+    "anything that looks like an office the viewer is told to go to"
+  ],
+  "not_used": [
+    {
+      "bhuman_presenter_id": "6edc0aa2-768e-4ff7-8b5f-fcd7e9d80b91",
+      "name": "Yireh cast - Zee (curious) v2",
+      "why": "Created by a call KT stopped (27 Nov). KT decided to keep the current cast; never use. Delete in the BHuman app if wanted (the MCP has no delete tool)."
+    }
+  ],
+  "decisions": [
+    {
+      "on": "2026-11-27",
+      "by": "KT",
+      "decision": "Keep the current cast; presenter ethnicity is not changed by default.",
+      "evidence": "Eisend, Rossner & Hermann 2025 (J. Marketing) meta-analysis: 106 papers, 1,276 effect sizes, 21 countries, ethnic diversity effects 'small' and context-dependent, larger for ethnic minorities within a country; Alden, Steenkamp & Batra 1999 (J. Marketing) global consumer culture positioning used across Asia. Claude's earlier 'viewers identify more with presenters like them' overstated the evidence.",
+      "test_later": "Presenter look may be one tested variable once there are about 1,000 views per variant; never a default change."
+    }
+  ],
+  "presenters_status_note": "pick_cast uses status 'active' only; 'paused' presenters are skipped (Zee, 27 Nov)."
+}

@@ -1,0 +1,322 @@
+{
+  "week": "2026-12-10",
+  "title": "Week of Thursday 10 December 2026",
+  "status": "DRAFT for KT's approval (Phase 1: approve the week). Nothing is scheduled. Audience: people outside the US, wherever they live (KT, 26 Nov 2026). The plan for this week is revised on Monday 7 Dec with week 1's results. | 27 Nov-3 Dec: production slipped two posting days (KT out of tokens on 1 Dec); every post moved two slots later, Sundays stay off. Week keys are now Thursdays.",
+  "measured_on": "2026-11-26",
+  "test": "Video opening C' (a number: 'six in ten remote jobs on our board are open to one country') against B; and a role carousel whose cover leads with a number (Wed) against the plain cover of week 1.",
+  "posts": [
+    {
+      "id": "w50-p1",
+      "date": "2026-12-10",
+      "day": "Thu",
+      "time_utc": "15:00",
+      "platforms": [
+        "tiktok",
+        "instagram",
+        "facebook"
+      ],
+      "pillar": "proof",
+      "format": "video",
+      "title": "Weekly video: \"EMEA, APAC, LATAM: is that you?\" (Amara)",
+      "hook": "Ever skipped a remote job because it said EMEA?",
+      "variable": "Topic: decoding region labels (new eligibility angle, gain-framed) with message-style cards, against week 1's 'check this line' videos.",
+      "script": "Ever skipped a remote job because it said EMEA?\nEMEA is Europe, the Middle East and Africa.\nAPAC is Asia and the Pacific. LATAM is Latin America.\nSo a job marked EMEA can include you... even when it never names your country.\nSome employers narrow it down further in the posting, so give it a quick read.\nOn Yai-ray Careers, the card tells you where a job hires from, before you click.\nFind your region. Link's in the bio.",
+      "on_screen": [
+        "EMEA, APAC, LATAM: is that you?",
+        "EMEA: Europe, the Middle East and Africa",
+        "APAC: Asia and the Pacific",
+        "LATAM: Latin America",
+        "yirehcareers.vercel.app"
+      ],
+      "visuals": "0-3 s Amara with the hook on screen. Region cards as b-roll while each is named. Amara for the close, then the end card. Captions burned in.",
+      "production": "Narrate and render on 1 Dec 2026 (December's BHuman budget, KT's yes 27 Nov): about 27 voice credits + about 15 render credits (HD, ~28 s).",
+      "caption": "Ever skipped a remote job because it said EMEA?\n\nEMEA is Europe, the Middle East and Africa. APAC is Asia and the Pacific. LATAM is Latin America. A job marked EMEA can include you even when your country isn't named, so give the posting a quick read.\n\nSave this for your next search. Link in bio.\n\n#remotejobs #remotework #jobsearch #workfromhome",
+      "ai_presenter": true,
+      "ai_voice": true,
+      "ai_label": true,
+      "spelling_ok": [
+        "Yai",
+        "Latin"
+      ],
+      "series": "weekly-video",
+      "funnel": "awareness",
+      "goal_metric": "2-second hold rate and profile visits (TikTok Studio, Instagram Insights)",
+      "cast": {
+        "presenter": "amara",
+        "setting": "home office with a plant (presenter 'Yireh presenter - warm home'); V1 used her kitchen, so the pair doesn't repeat",
+        "voice": "Amara's fixed voice (cast.json)"
+      },
+      "captions": {
+        "tiktok": "EMEA, APAC, LATAM: the three labels that might include you. Link in bio. #remotejobs #remotework #jobsearch #workfromhome"
+      },
+      "note": "Facebook included (KT, 8 Dec: never skip a post for the AI label).",
+      "rewrite_27nov": "Re-angled per QA (no 'one country' framing, no repeat of week 1's 'check before you apply'); no board numbers, so nothing goes stale in a fixed render. Evidence: Reddit r/RemoteJobs 'Try searching for EMEA roles', r/micro1_ai 'Does Micro1 really hire people from the EMEA zones/Africa' (read 27 Nov).",
+      "previous_version": {
+        "hook": "About six in ten remote jobs on our board are open to people in just one country.",
+        "script": "About six in ten remote jobs on our board... are open to people in just one country.\nWe counted.\nIf you live somewhere else, that's a lot of applications going nowhere.\nSo tell Yai-ray Careers where you live... and it shows you only the remote jobs open to you.\nEvery job opens its original posting. It's free, and we never charge you to apply.\nLink in bio.",
+        "on_screen": [
+          "1,225 of 1,987 remote jobs: open to one country only",
+          "From our live board, 26 Nov 2026",
+          "We counted.",
+          "Tell it where you live",
+          "Link in bio",
+          "AI-generated presenter"
+        ],
+        "caption": "About six in ten remote jobs on our board are open to people in just one country. We counted.\n\nSo the board asks where you live, and shows only the jobs open to you, each linked to its original posting.\n\nLink in bio.\n\n#remotejobs #remotework #jobsearch #workfromhome",
+        "cast": {
+          "presenter": "daniel",
+          "voice": "a calm male catalog voice, chosen by audition (find_voice_candidates) on first use and then fixed",
+          "persona": "Practical and direct; 'here is the one thing to check'. Good for safety and how-to scripts.",
+          "look": "Man, 30s, short hair, plain shirt",
+          "setting": "sofa with a laptop on the knees, relaxed",
+          "new_presenter": true
+        },
+        "visuals": "0-5 s presenter with the number on screen. 5-20 s live-board footage (worldwide demo, no country shown). 20-27 s presenter close. Captions burned in."
+      }
+    },
+    {
+      "id": "w50-p2",
+      "date": "2026-12-11",
+      "day": "Fri",
+      "time_utc": "15:00",
+      "platforms": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "pillar": "jobs",
+      "format": "carousel",
+      "title": "Real roles open in India (carousel)",
+      "hook": "Remote jobs open to applicants in India.",
+      "variable": "Country named in the hook (new 8 Dec) against the generic 'beyond one country' hooks of weeks 1 and 2: judged on average watch time, saves, shares and clicks, not a winner test.",
+      "visuals": "Cover with the day's numbers (filled at render time from the live feed), three role cards, closing slide.",
+      "render": {
+        "slides": [
+          {
+            "t": "cover",
+            "kicker": "Remote jobs in India",
+            "title": "Remote jobs open in India",
+            "sub": "{country_count} open to applicants there. Swipe for three."
+          },
+          {
+            "t": "jobs",
+            "count": 3
+          },
+          {
+            "t": "cta",
+            "kicker": "Not your country?",
+            "title": "Not your country?",
+            "sub": "Type where you live. The board shows what's open to you."
+          }
+        ]
+      },
+      "caption": "Remote jobs open to applicants in India.\n\nThree of the newest, each with where it hires from, the posted date and the pay if the posting states it. We opened each posting to check it's still live.\n\nWhich country should we do next? Tell us below. Link in bio. Check each employer's rules before you apply.\n\n#remotejobs #remotework #jobsearch #hiring",
+      "measured_on": "2026-12-10",
+      "number_dated_on_screen": true,
+      "series": "roles-carousel",
+      "funnel": "consideration",
+      "goal_metric": "board visits from the bio link (GoatCounter by utm_source) and saves",
+      "copy_edits": [
+        {
+          "on": "2026-12-09",
+          "what": "KT removed the no-country rule (8 Dec); post rewritten as a India post with that country's live count and cards."
+        }
+      ],
+      "country": "India",
+      "featured_jobs": []
+    },
+    {
+      "id": "w50-p3",
+      "date": "2026-12-12",
+      "day": "Sat",
+      "time_utc": "15:00",
+      "platforms": [
+        "instagram",
+        "facebook"
+      ],
+      "pillar": "service",
+      "format": "carousel",
+      "title": "Service: the free CV check (1 of 12 posts across the two weeks)",
+      "hook": "Not sure if it's your CV or the jobs?",
+      "variable": "First service post; measures whether the free check gets requests from social (GoatCounter: free-check visits with utm_source).",
+      "visuals": "Two slides in the site's look: the question, then how it works. No price on the slides.",
+      "render": {
+        "date_line": "Yireh Careers",
+        "slides": [
+          {
+            "t": "cover",
+            "kicker": "Free CV check",
+            "title": "Not sure if it's your CV or the jobs?",
+            "sub": "Ask on our site and we'll reply with the three things we'd fix first. One per person."
+          },
+          {
+            "t": "tip",
+            "n": "→",
+            "title": "How it works",
+            "body": "Fill in the short form on our site, then email your CV. Never by DM. We reply within 2 working days, and delete your CV within 30 days if you don't order."
+          }
+        ]
+      },
+      "caption": "Not sure if it's your CV or the jobs?\n\nAsk for a free CV check on our site and we'll reply with the three things we'd fix first. One per person. Your CV goes by email, never by DM, and if you don't order we delete it within 30 days.\n\nLink in bio, then tap “Free CV check”.\n\n#cvtips #jobsearch #remotejobs",
+      "needs_kt": "Public service copy: KT's yes on this wording (CLAUDE.md copy rule). Terms read from /free-check on 26 Nov 2026.",
+      "measured_on": "2026-12-11",
+      "numbers_source": "free-check.html, re-read 11 Dec 2026 (reply within 2 working days; CV deleted within 30 days; one per person)",
+      "funnel": "conversion",
+      "goal_metric": "free CV check requests (free-check page visits by utm_source, then form submissions)",
+      "series": "service"
+    },
+    {
+      "id": "w50-p4",
+      "date": "2026-12-14",
+      "day": "Mon",
+      "time_utc": "15:00",
+      "platforms": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "pillar": "jobs",
+      "format": "carousel",
+      "title": "Real roles open in Brazil (single role)",
+      "hook": "A remote job you can apply for from Brazil.",
+      "variable": "Country named in the hook (new 8 Dec) against the generic 'beyond one country' hooks of weeks 1 and 2: judged on average watch time, saves, shares and clicks, not a winner test.",
+      "visuals": "One role card, open worldwide, picked on the day.",
+      "render": {
+        "slides": [
+          {
+            "t": "cover",
+            "kicker": "Remote jobs in Brazil",
+            "title": "Remote jobs open in Brazil",
+            "sub": "One of the newest, with pay and posted date."
+          },
+          {
+            "t": "jobs",
+            "count": 1
+          }
+        ]
+      },
+      "caption": "A remote job you can apply for from Brazil.\n\nOne of the newest, with where it hires from, the posted date and the pay if the posting states it. We opened each posting to check it's still live.\n\nWhich country should we do next? Tell us below. Link in bio. Check each employer's rules before you apply.\n\n#remotejobs #remotework #jobsearch #hiring",
+      "series": "role-single",
+      "funnel": "consideration",
+      "goal_metric": "board visits from the bio link (GoatCounter by utm_source)",
+      "country": "Brazil",
+      "measured_on": "2026-12-12",
+      "number_dated_on_screen": true,
+      "copy_edits": [
+        {
+          "on": "2026-12-09",
+          "what": "KT removed the no-country rule (8 Dec); post rewritten as a Brazil post with that country's live count and cards."
+        }
+      ],
+      "featured_jobs": []
+    },
+    {
+      "id": "w50-p5",
+      "date": "2026-12-15",
+      "day": "Tue",
+      "time_utc": "15:00",
+      "platforms": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "pillar": "jobs",
+      "format": "carousel",
+      "title": "Real roles open in Canada (carousel)",
+      "hook": "Three newer remote jobs open in Canada.",
+      "variable": "Country named in the hook (new 8 Dec) against the generic 'beyond one country' hooks of weeks 1 and 2: judged on average watch time, saves, shares and clicks, not a winner test.",
+      "visuals": "As week 1's carousel.",
+      "render": {
+        "slides": [
+          {
+            "t": "cover",
+            "kicker": "Remote jobs in Canada",
+            "title": "Remote jobs open in Canada",
+            "sub": "{country_count} open to applicants there. Swipe for three."
+          },
+          {
+            "t": "jobs",
+            "count": 3
+          },
+          {
+            "t": "cta",
+            "kicker": "Not your country?",
+            "title": "Not your country?",
+            "sub": "Type where you live. The board shows what's open to you."
+          }
+        ]
+      },
+      "caption": "Three newer remote jobs open in Canada.\n\nThree of the newest, each with where it hires from, the posted date and the pay if the posting states it. We opened each posting to check it's still live.\n\nWhich country should we do next? Tell us below. Link in bio. Check each employer's rules before you apply.\n\n#remotejobs #remotework #jobsearch #hiring",
+      "series": "roles-carousel",
+      "funnel": "consideration",
+      "goal_metric": "board visits from the bio link (GoatCounter by utm_source) and saves",
+      "country": "Canada",
+      "measured_on": "2026-12-09",
+      "number_dated_on_screen": true,
+      "copy_edits": [
+        {
+          "on": "2026-12-09",
+          "what": "KT removed the no-country rule (8 Dec); post rewritten as a Canada post with that country's live count and cards."
+        }
+      ],
+      "featured_jobs": []
+    },
+    {
+      "id": "w50-p6",
+      "date": "2026-12-16",
+      "day": "Wed",
+      "time_utc": "15:00",
+      "platforms": [
+        "instagram",
+        "tiktok",
+        "facebook"
+      ],
+      "pillar": "tips",
+      "format": "carousel",
+      "title": "Tip: read a remote posting in a minute",
+      "hook": "Read a remote posting in a minute, before you spend an hour on it.",
+      "variable": "Tip format: a checklist people save, against week 1's warning-sign tip.",
+      "visuals": "Five text slides: cover, three checks, closing slide.",
+      "render": {
+        "date_line": "Yireh Careers tips",
+        "slides": [
+          {
+            "t": "cover",
+            "kicker": "Save this",
+            "title": "Read a remote posting in a minute",
+            "sub": "Three checks before you spend an hour on the form."
+          },
+          {
+            "t": "tip",
+            "n": "1",
+            "title": "Where you can apply from",
+            "body": "Countries, regions or time zones, in the location line or the text. No answer? Ask first."
+          },
+          {
+            "t": "tip",
+            "n": "2",
+            "title": "The pay",
+            "body": "If it's stated, check the currency and whether it's yearly, monthly or hourly."
+          },
+          {
+            "t": "tip",
+            "n": "3",
+            "title": "When it was posted",
+            "body": "Our board shows the date from the posting itself, not the day we found it."
+          },
+          {
+            "t": "cta",
+            "kicker": "Or start with the board",
+            "title": "Tell it where you live",
+            "sub": "It shows only the jobs open to you."
+          }
+        ]
+      },
+      "caption": "Read a remote posting in a minute, before you spend an hour on it.\n\nThree checks: where you can apply from; the pay, its currency and whether it's yearly or hourly; and when it was posted.\n\nSave this for your next application.\n\n#remotejobs #jobsearch #jobtips #remotework",
+      "series": "tips",
+      "funnel": "awareness",
+      "goal_metric": "saves and shares (Buffer, platform insights)"
+    }
+  ],
+  "planner_notes": "QA 27 Nov: avoid repeating week 1 - 'jobs open to you' closed four posts; both week-1 videos taught 'check before you apply'; re-angle w50-p1/w50-p2 to the gain (not 'most are open to one country'); w51-p3 overlaps V1 and w51-p6 repeats the scam tips. Vary CTA lines."
+}
