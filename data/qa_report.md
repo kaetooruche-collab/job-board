@@ -1,8 +1,8 @@
-# Quality report, 2026-12-12T05:48+00:00
+# Quality report, 2026-12-12T21:59+00:00
 
 - Published: **1987**
 - Held back by a quality rule (not published): **13**
-- Warnings (published, but look): **50**
+- Warnings (published, but look): **46**
 
 ## Held back
 
@@ -21,26 +21,26 @@
 
 ## Warnings
 
-### eligibility-label-wider-than-job-locations (27)
+### eligibility-label-wider-than-job-locations (25)
 - APAC Performance Marketer at ElevenLabs: label='APAC, Singapore' but the job's locations are ['Singapore'] (only ['Singapore'])
 - Puerto Rico Brand Captain (Translation Review) at TransPerfect: label='United States, Puerto Rico' but the job's locations are ['San Juan (United States)'] (only ['United States'])
 - AI Video Production Specialist at CGS Immersive: label='Canada, United States' but the job's locations are ['Canada'] (only ['Canada'])
 - Digital Renewals Specialist at CGS Immersive: label='Hong Kong, Singapore (Singapore), Taiwan +2 more' but the job's locations are ['Hong Kong'] (only ['Hong Kong'])
 - Senior Technical Director  at  Nearform: label='United Kingdom, Ireland' but the job's locations are ['UK'] (only ['United Kingdom'])
 
-### pay-in-posting-but-card-says-not-stated (13)
+### pay-in-posting-but-card-says-not-stated (12)
 - Senior Staff Frontend Design Engineer at Censys: 225,000 USD - $260,000
 - Director of Engineering, Infrastructure & Security at Censys: 230,000 USD - $265,000
 - Manager, Philanthropy at GiveDirectly: $50K-$100K
 - Senior Site Reliability Engineer (SRE & Platform Reliability) at Affirm: $32,000-$48,000
 - Internal Controls Specialist II  at Affirm: $16,000 - $24,000
 
-### region-label-wider-than-location (7)
+### region-label-wider-than-location (6)
 - Director, Product Management at Fullstory: label='EMEA, United States, San Francisco, Bay Area, Seattle' but location='Remote - US; San Francisco'
 - Senior Software Engineer at Doximity: label='South America, United States, Canada' but location='San Francisco, CA or Remote (U.S.)'
 - Technical Support Engineer 2 at Twilio: label='EMEA, India, Bengaluru, Delhi' but location='Remote - India'
-- Software Development Engineer 3 at Twilio: label='Latin America, EMEA, United States' but location='Remote - US'
 - Head of People AI & Automation at AlphaSense: label='EMEA, United States' but location='Remote - United States'
+- Cloud Engineer at Valtech: label='Europe, Canada, Ontario, Quebec' but location='Canada - Remote'
 
 ### eligibility-label-partly-unsupported (3)
 - Behavioral Threat Assessment Manager, Australia (Remote) at Concentric: not found in evidence: ['Singapore']
@@ -51,10 +51,10 @@
 
 ```
 count: 1987
-bySource: {'Greenhouse': 960, 'Lever': 244, 'Ashby': 677, 'Recruitee': 106}
-pctEligibilityUnclear: 15.9
+bySource: {'Greenhouse': 969, 'Ashby': 676, 'Lever': 236, 'Recruitee': 106}
+pctEligibilityUnclear: 15.3
 pctRemoteUnclear: 0.0
-pctWorldwide: 1.3
-pctEarlyCareer: 10.2
-pctSeniorPlus: 39.3
+pctWorldwide: 1.2
+pctEarlyCareer: 9.9
+pctSeniorPlus: 39.4
 ```
