@@ -1,70 +1,78 @@
-# Board discovery report, 2026-12-06 10:47 UTC
+# Board discovery report, 2026-12-13 16:34 UTC
 
-## Health of the 554 current boards
-- 374 boards have at least one publishable listing today; 5 could not be read.
-- Retired this run: 0
+## Health of the 614 current boards
+- 389 boards have at least one publishable listing today; 6 could not be read.
+- Retired this run: 2
+  - Automattic (greenhouse/automatticcareers): feed gone (404) for 3 weekly checks
+  - Axiom (ashby/axiom): feed gone (404) for 3 weekly checks
 
 ## Discovery
-- Candidates not yet on the board: 2821; probed this run: 300; board found: 216; added: 60.
-  - Air (greenhouse/air): 2 publishable now, found by early-career list link
-  - Coco Robotics (ashby/cocodelivery): 1 publishable now, found by early-career list link
-  - CodeRabbit (ashby/coderabbit): 2 publishable now, found by early-career list link
-  - DEPT® (greenhouse/dept): 19 publishable now, found by early-career list link
-  - DLH  (greenhouse/dlhcorporation): 2 publishable now, found by early-career list link
-  - Evio (greenhouse/evio): 3 publishable now, found by early-career list link
-  - Eyebot (ashby/eyebot): 1 publishable now, found by early-career list link
-  - Harbor (greenhouse/harborglobal): 5 publishable now, found by early-career list link
-  - Hard Rock Digital (recruitee/hardrockdigital): 11 publishable now, found by early-career list link
-  - Harvey (ashby/harvey): 12 publishable now, found by early-career list link
-  - Hasbro (greenhouse/hasbro): 3 publishable now, found by early-career list link
-  - Hatch IT (lever/hatchit): 2 publishable now, found by early-career list link
-  - Hearst (greenhouse/hearst): 11 publishable now, found by early-career list link
-  - Heartflow (greenhouse/heartflowinc): 2 publishable now, found by early-career list link
-  - Hex Technologies (ashby/hex): 6 publishable now, found by early-career list link
-  - HeyGen (greenhouse/heygen): 1 publishable now, found by early-career list link
-  - HighlightTA (ashby/highlightta): 4 publishable now, found by early-career list link
-  - Hinge Health (ashby/hinge-health): 4 publishable now, found by early-career list link
-  - Hippocratic AI (ashby/hippocratic%20ai): 1 publishable now, found by early-career list link
-  - Hire Hangar (ashby/hirehangar): 6 publishable now, found by early-career list link
-  - Hiverge (ashby/hiverge): 2 publishable now, found by early-career list link
-  - Hone Health (greenhouse/honehealth): 2 publishable now, found by early-career list link
-  - Horace Mann  (greenhouse/horacemannservicecorporation): 4 publishable now, found by early-career list link
-  - Horizon3.ai (ashby/horizon3ai): 59 publishable now, found by early-career list link
-  - Horizon Industries (greenhouse/horizonindustrieslimited): 1 publishable now, found by early-career list link
-  - Humanoid (ashby/humanoid): 3 publishable now, found by early-career list link
-  - Iambic Therapeutics (ashby/iambic-therapeutics): 1 publishable now, found by early-career list link
-  - Industrial Electric Mfg.  (greenhouse/industrialelectricmanufacturing): 4 publishable now, found by early-career list link
-  - Illumio (ashby/illumio): 10 publishable now, found by early-career list link
-  - Immiland Canada (lever/immiland-canada-inc): 2 publishable now, found by early-career list link
-  - Impiricus (greenhouse/impiricus): 2 publishable now, found by early-career list link
-  - Imprint (ashby/imprint): 6 publishable now, found by early-career list link
-  - Infinitum (greenhouse/infinitumelectric): 1 publishable now, found by early-career list link
-  - Innodata Inc. (greenhouse/innodatainc): 2 publishable now, found by early-career list link
-  - Insomniac Games (greenhouse/insomniac): 2 publishable now, found by early-career list link
-  - Interwell Health (greenhouse/interwellhealth): 1 publishable now, found by early-career list link
-  - IonQ (greenhouse/ionq): 1 publishable now, found by early-career list link
-  - Istari Digital (lever/istaridigital.ai): 1 publishable now, found by early-career list link
-  - Jane Street (greenhouse/janestreet): 1 publishable now, found by early-career list link
-  - Judi Health (greenhouse/judihealth): 1 publishable now, found by early-career list link
-  - Jumio (greenhouse/jumio): 1 publishable now, found by early-career list link
-  - K2 Space  (greenhouse/k2spacecorporation): 8 publishable now, found by early-career list link
-  - Kairos Power (greenhouse/kairospower): 1 publishable now, found by early-career list link
-  - Keplar (ashby/keplar): 2 publishable now, found by early-career list link
-  - Kepler Communications (lever/kepler): 1 publishable now, found by early-career list link
-  - Keyfactor, Inc. (greenhouse/keyfactorinc): 13 publishable now, found by early-career list link
-  - k-ID (ashby/k-id): 4 publishable now, found by early-career list link
-  - Kinetic Systems (ashby/kineticsystems): 2 publishable now, found by early-career list link
-  - Kin Insurance (ashby/kin): 10 publishable now, found by early-career list link
-  - KnowBe4 (greenhouse/knowbe4): 2 publishable now, found by early-career list link
-  - Koalafi (greenhouse/koalafi): 1 publishable now, found by early-career list link
-  - Kobalt Labs (ashby/kobalt%20labs): 2 publishable now, found by early-career list link
-  - KoBold Metals (greenhouse/koboldmetals): 3 publishable now, found by early-career list link
-  - Kong (ashby/kong): 34 publishable now, found by early-career list link
-  - Kpler (lever/kpler): 4 publishable now, found by early-career list link
-  - Lambda (ashby/lambda): 4 publishable now, found by early-career list link
-  - Langan Engineering & Environmental Services (greenhouse/langanengineeringandenvironmentalservicesllc): 1 publishable now, found by early-career list link
-  - Latitude AI (greenhouse/latitude): 2 publishable now, found by early-career list link
-  - LeanTaaS (lever/leantaas): 2 publishable now, found by early-career list link
-  - Lean TECHniques (ashby/leantechniques): 2 publishable now, found by early-career list link
+- Candidates not yet on the board: 2768; probed this run: 300; board found: 280; added: 66.
+  - Baba (ashby/baba): 1 publishable now, found by early-career list link
+  - Bally's Intralot (recruitee/ballysintralotsa): 1 publishable now, found by early-career list link
+  - Bayesian Health (ashby/bayesianhealth): 2 publishable now, found by early-career list link
+  - Forward  (greenhouse/forwardnetworks): 3 publishable now, found by early-career list link
+  - Gauntlet Networks (lever/gauntlet): 1 publishable now, found by early-career list link
+  - Lendbuzz (lever/lendbuzz): 6 publishable now, found by early-career list link
+  - LeoLabs, Inc. (greenhouse/leolabsinc): 8 publishable now, found by early-career list link
+  - Lightcast (lever/economicmodeling): 3 publishable now, found by early-career list link
+  - Lightfield (ashby/lightfield): 2 publishable now, found by early-career list link
+  - Lilt (ashby/lilt-production): 14 publishable now, found by early-career list link
+  - LiteLLM (ashby/litellm): 1 publishable now, found by early-career list link
+  - Litmus (ashby/litmushiring): 1 publishable now, found by early-career list link
+  - Loft Orbital (lever/loftorbital): 1 publishable now, found by early-career list link
+  - Lucid Software (greenhouse/lucidsoftware): 4 publishable now, found by early-career list link
+  - Lumos (greenhouse/lumosfiber): 1 publishable now, found by early-career list link
+  - Lunar Energy (greenhouse/lunarenergy): 1 publishable now, found by early-career list link
+  - Mach9 (ashby/mach9): 2 publishable now, found by early-career list link
+  - Madhive (ashby/madhive): 1 publishable now, found by early-career list link
+  - Magnet Forensics (lever/magnetforensics): 11 publishable now, found by early-career list link
+  - Major League Baseball (lever/redsox): 1 publishable now, found by early-career list link
+  - Makai Labs (ashby/makai-labs): 3 publishable now, found by early-career list link
+  - Matillion (lever/matillion): 3 publishable now, found by early-career list link
+  - Maxima (ashby/maxima): 1 publishable now, found by early-career list link
+  - Maya HTT (ashby/maya-htt): 1 publishable now, found by early-career list link
+  - May Mobility (greenhouse/maymobility): 3 publishable now, found by early-career list link
+  - MedElite Group, LLC. (greenhouse/medelitellc): 3 publishable now, found by early-career list link
+  - Meds (lever/meds): 1 publishable now, found by early-career list link
+  - MegazoneCloud (ashby/megazone): 1 publishable now, found by early-career list link
+  - MEMX (greenhouse/memx): 2 publishable now, found by early-career list link
+  - Meow (ashby/meow): 2 publishable now, found by early-career list link
+  - Meshy (ashby/meshy): 1 publishable now, found by early-career list link
+  - Meter (ashby/meter): 10 publishable now, found by early-career list link
+  - Miovision (ashby/miovision): 7 publishable now, found by early-career list link
+  - Mirego (lever/mirego): 1 publishable now, found by early-career list link
+  - Mistral AI (ashby/mistral.ai): 6 publishable now, found by early-career list link
+  - Mitratech (greenhouse/mitratech): 9 publishable now, found by early-career list link
+  - Mom's Meals (lever/momsmeals): 3 publishable now, found by early-career list link
+  - Morning Consult (ashby/morningconsult): 4 publishable now, found by early-career list link
+  - Muon Space (greenhouse/muonspace): 6 publishable now, found by early-career list link
+  - Murj (greenhouse/murj): 1 publishable now, found by early-career list link
+  - Myriad360 (greenhouse/myriad360): 5 publishable now, found by early-career list link
+  - n8n (ashby/n8n): 48 publishable now, found by early-career list link
+  - Nash (ashby/nash): 3 publishable now, found by early-career list link
+  - National Information Solutions Cooperative (NISC) (greenhouse/nisc): 1 publishable now, found by early-career list link
+  - National Life Insurance Company (greenhouse/nationallifeinsurancecompany): 1 publishable now, found by early-career list link
+  - nCino, Inc. (greenhouse/ncinoinc): 1 publishable now, found by early-career list link
+  - Neros Technologies (greenhouse/nerostechnologies): 1 publishable now, found by early-career list link
+  - Nex (greenhouse/nex): 2 publishable now, found by early-career list link
+  - NextGen Federal Systems (lever/nextgenfed): 1 publishable now, found by early-career list link
+  - NICE (greenhouse/nice): 13 publishable now, found by early-career list link
+  - Nimble Gravity (greenhouse/nimblegravity): 6 publishable now, found by early-career list link
+  - Niural (ashby/niural): 1 publishable now, found by early-career list link
+  - Nooks (ashby/nooks): 1 publishable now, found by early-career list link
+  - Octopus Energy (lever/octoenergy): 3 publishable now, found by early-career list link
+  - Olo (lever/olo): 5 publishable now, found by early-career list link
+  - Onapsis (greenhouse/onapsis): 1 publishable now, found by early-career list link
+  - ONE Finance (ashby/oneapp): 8 publishable now, found by early-career list link
+  - Ontic (ashby/ontic): 2 publishable now, found by early-career list link
+  - Ooma (greenhouse/ooma): 3 publishable now, found by early-career list link
+  - OpenArt AI (ashby/openart): 1 publishable now, found by early-career list link
+  - OpenLoop (ashby/openloophealth): 18 publishable now, found by early-career list link
+  - OpenSesame (greenhouse/opensesame): 15 publishable now, found by early-career list link
+  - OpenTable (greenhouse/opentable): 1 publishable now, found by early-career list link
+  - Options Technology (ashby/options-it): 1 publishable now, found by early-career list link
+  - ŌURA (greenhouse/oura): 9 publishable now, found by early-career list link
+  - Outmarket AI (ashby/outmarket): 3 publishable now, found by early-career list link
 
 Every listing from an added board still passes the classifier and the QA rules before it is shown. To remove a company for good, add it to data/board_blocklist.json.
