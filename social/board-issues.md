@@ -31,3 +31,7 @@ Scale: 19 jobs are labelled Worldwide today; 3 of them (16%) are wrong or doubtf
 | jcee32b0502, j012bfcb29d | Customer.io | Pay: Not stated | "Starting salary for this role is $105k–$122k" / "$170k–$200k" | Pay extraction misses "Starting salary … $Xk–$Yk" in Greenhouse content |
 | TransPerfect (4 rows) | TransPerfect | Worldwide | Not checkable from a public feed | Unverifiable source |
 Effect on the board: the "Worldwide" count is 35, but only 27 survive the check. The social tools now feature only roles that pass `social/tools/verify_source.py` and count only those. All rows above are in `social/data/exclude_jobs.json` until the board is fixed. Per CLAUDE.md's quality rule, the fix needs regression fixtures (`tests/fixtures/regressions.json`), a QA rule in `scripts/qa_checks.py` comparing labels with structured locations, and an old-versus-new comparison.
+
+## 14 Dec 2026 (social QA)
+- Valtech "Lead Experience Analytics & Optimisation Consultant" (jf03d70b492): Apply-from shows Portugal, Paris (France), Madrid (Spain), but the employer says "Portugal - Remote", based in Portugal. Team locations read as eligibility.
+- Lean TECHniques "Java Engineer II" (jbc35e94532): labelled Worldwide; Ashby location is just "Remote" (US address), posting never says where applicants may live.

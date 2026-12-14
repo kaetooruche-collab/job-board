@@ -59,10 +59,10 @@
 | 2026-12-22 | w51-p5 | ready | carousel | instagram tiktok facebook | In Nigeria and want a remote job? Try these three. | yes |  |
 | 2026-12-23 | w51-p6 | ready | carousel | instagram tiktok facebook | A job that pays you to click and then asks for a deposit is  | yes |  |
 | 2026-12-24 | w52-p1 | draft | video | instagram tiktok facebook | Remote jobs. Free to browse. |  |  |
-| 2026-12-25 | w52-p2 | ready | carousel | instagram tiktok facebook | Job hunting in Germany? Start with these remote roles. |  |  |
+| 2026-12-25 | w52-p2 | ready | carousel | instagram tiktok facebook | Job hunting in Germany? Three of the newest remote roles. |  |  |
 | 2026-12-25 | w52-p3 | ready | carousel | tiktok | Remote roles open to applicants in Spain, newest first. |  |  |
 | 2026-12-26 | w52-p4 | ready | carousel | instagram tiktok facebook | "Remote" doesn't always mean anywhere. |  |  |
 | 2026-12-28 | w52-p5 | ready | image | instagram tiktok facebook | A remote role that's open worldwide. |  |  |
 | 2026-12-29 | w52-p6 | ready | carousel | instagram tiktok facebook | Looking for remote work from Poland? These are open to you. |  |  |
-| 2026-12-29 | w52-p7 | ready | carousel | tiktok | Netherlands: three remote jobs, with where they hire from. |  |  |
-| 2026-12-30 | w52-p8 | ready | carousel | instagram tiktok facebook | A real employer won't ask you to pay to get a job. |  |  |
+| 2026-12-29 | w52-p7 | ready | carousel | tiktok | The Netherlands: three remote jobs, with where they hire fro |  |  |
+| 2026-12-30 | w52-p8 | ready | carousel | instagram tiktok facebook | A real job never costs you money. |  |  |
