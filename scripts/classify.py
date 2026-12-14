@@ -581,14 +581,11 @@ def _label_for(places_countries, regions, worldwide, tz, home_countries=()):
         else:
             home = sorted(set(home_countries))
             if len(home) == 1:
-                # "Canada - Remote (ON, AB, BC, or NS Only)": the country is not a fifth location beside its own provinces,
-                # and four provinces are better listed than counted (Instacart, Monday audit 14 Dec 2026)
-                inner = [c for c in explicit_countries if c != home[0]]
-                if len(inner) < len(explicit_countries) and len(inner) >= 2:
-                    if len(inner) <= 4:
-                        return ", ".join(parts + inner)
-                    return f"{len(inner)} locations in {home[0]}"
-                return f"{len(explicit_countries)} locations in {home[0]}"
+                # "Canada - Remote (ON, AB, BC, or NS Only)": the country is not a fifth location beside its own provinces
+                # (Instacart, Monday audit 14 Dec 2026)
+                n = len([c for c in explicit_countries if c != home[0]]) or len(explicit_countries)
+                return f"{n} locations in {home[0]}"
+
             parts.extend(explicit_countries[:3])
             return ", ".join(parts) + f" +{len(explicit_countries) - 3} more"
     if parts:
