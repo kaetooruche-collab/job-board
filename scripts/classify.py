@@ -581,6 +581,13 @@ def _label_for(places_countries, regions, worldwide, tz, home_countries=()):
         else:
             home = sorted(set(home_countries))
             if len(home) == 1:
+                # "Canada - Remote (ON, AB, BC, or NS Only)": the country is not a fifth location beside its own provinces,
+                # and four provinces are better listed than counted (Instacart, Monday audit 14 Dec 2026)
+                inner = [c for c in explicit_countries if c != home[0]]
+                if len(inner) < len(explicit_countries) and len(inner) >= 2:
+                    if len(inner) <= 4:
+                        return ", ".join(parts + inner)
+                    return f"{len(inner)} locations in {home[0]}"
                 return f"{len(explicit_countries)} locations in {home[0]}"
             parts.extend(explicit_countries[:3])
             return ", ".join(parts) + f" +{len(explicit_countries) - 3} more"
@@ -799,12 +806,7 @@ def assess_eligibility(title, location, description, remote_evidence=False, remo
             worldwide_from = []
     countries, regions = g.expand(restricted_places)
     explicit = []
-    # "Canada - Remote (ON, AB, BC, or NS Only)" names four provinces: the provinces are the answer, and "Canada" beside
-    # them made the label count five locations (Instacart, Monday audit 14 Dec 2026)
-    inner_countries = {p["name"] for p in restricted_places if p["kind"] == "state"}
     for p in restricted_places:
-        if p["kind"] == "country" and p["name"] in inner_countries:
-            continue
         if p["kind"] in ("state", "city"):
             label_name = re.sub(r"\s+", " ", p["raw"]).strip()
             label_name = label_name.upper() if len(label_name) <= 3 else label_name.title()
@@ -945,10 +947,11 @@ def assess_experience(title, description):
                 if y <= 25 and (re.search(r"experience|exp\b|background|working|work", s, re.I)
                                 or YEARS_IN_ROLE_RE.match(s, m.start())):
                     years = y if years is None else years
-    if years is None:  # the heading and the figure can sit in different "sentences" of a bulleted list
+    years_required = None  # the heading and the figure can sit in different "sentences" of a bulleted list
+    if years is None:
         mr = YEARS_REQUIRED_RE.search(text)
         if mr and int(mr.group(1)) <= 25:
-            years = int(mr.group(1))
+            years_required = int(mr.group(1))
     no_exp = bool(NO_EXP_RE.search(text)) or bool(NO_EXP_RE.search(t))
     people_mgmt = bool(PEOPLE_MGMT.search(text))
     notes = []
@@ -973,6 +976,12 @@ def assess_experience(title, description):
         level, basis = "junior", "title"
     elif MANAGER_TITLE.search(t):
         level, basis = "mid", "title (individual-contributor manager)"
+    # A years figure under a "Requirements" heading sets the level only where nothing stronger decided it: a title that says
+    # senior or leadership keeps its level (Tether's "Technical Product Manager" asked 8+ years and was labelled mid)
+    if years_required is not None and (level == "unspecified" or basis == "title (individual-contributor manager)"):
+        years = years_required
+        level = "entry" if years == 0 else "junior" if years <= 2 else "mid" if years <= 5 else "senior"
+        basis = f"{years}+ years stated"
     # A title that says senior/lead/manager outranks a low years figure, which is often about one skill
     # ("2+ years of React") rather than the whole role. Titles that say junior/associate/entry/intern keep their level.
     if level in ("entry", "junior") and basis and "years" in basis or (level == "entry" and basis == "description"):
