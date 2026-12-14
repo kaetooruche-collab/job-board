@@ -673,7 +673,16 @@ def assess_eligibility(title, location, description, remote_evidence=False, remo
                     gone.append(p["name"])
             for p in kept:
                 desc_places.append((s, [p]))
-            gone += _us_states_listed(g, tail)
+            # "not eligible to be hired in San Francisco, CA, Oakland, CA, San Jose, CA": the state codes belong to cities,
+            # so the cities are what is excluded, not the whole state (Twilio, Monday audit 14 Dec 2026)
+            tail_cities = []
+            for cm in re.finditer(r"((?:[A-Z][a-z]+\.?\s?)+),\s*[A-Z]{2}\b", tail):
+                nm = cm.group(1).strip()
+                if nm and not any(q["kind"] == "state" for q in g.find_places(nm)) and nm not in tail_cities:
+                    tail_cities.append(nm)
+            tail_for_states = re.sub(r"(?:[A-Z][a-z]+\.?\s?)+,\s*[A-Z]{2}\b", lambda mm: " " if mm.group(0).split(",")[0].strip() in tail_cities else mm.group(0), tail)
+            gone += [c for c in tail_cities if c not in gone]
+            gone += _us_states_listed(g, tail_for_states)
             if gone and len(excluded_places) < 12:
                 excluded_places.extend(x for x in gone if x not in excluded_places)
             s = s[:m_ex.start()]  # what comes before the cue (for example "must be based in X") is still read as a restriction
@@ -790,7 +799,12 @@ def assess_eligibility(title, location, description, remote_evidence=False, remo
             worldwide_from = []
     countries, regions = g.expand(restricted_places)
     explicit = []
+    # "Canada - Remote (ON, AB, BC, or NS Only)" names four provinces: the provinces are the answer, and "Canada" beside
+    # them made the label count five locations (Instacart, Monday audit 14 Dec 2026)
+    inner_countries = {p["name"] for p in restricted_places if p["kind"] == "state"}
     for p in restricted_places:
+        if p["kind"] == "country" and p["name"] in inner_countries:
+            continue
         if p["kind"] in ("state", "city"):
             label_name = re.sub(r"\s+", " ", p["raw"]).strip()
             label_name = label_name.upper() if len(label_name) <= 3 else label_name.title()
@@ -896,6 +910,8 @@ ENTRY_TITLE = re.compile(r"\b(entry[- ]level|trainee|apprentice|graduate|new gra
 INTERN_TITLE = re.compile(r"\b(intern(?:ship)?|working student|werkstudent|co-?op|student (?:assistant|worker|position)|placement year|summer (?:analyst|associate))\b", re.I)
 NO_EXP_RE = re.compile(r"\bno (?:prior |previous |formal )?(?:work )?experience (?:is )?(?:required|needed|necessary)\b|\bwill (?:train|provide training)\b|\bentry[- ]level\b|\bfull training (?:is )?provided\b|\bno experience\b", re.I)
 YEARS_RE = re.compile(r"(\d{1,2})\s*(?:\+|plus)?\s*(?:-|to|–)?\s*(\d{1,2})?\s*\+?\s*(?:years?|yrs?)\b", re.I)
+# "Mandatory requirements 8+ years in product management" is a requirement even though it never says "experience"
+YEARS_REQUIRED_RE = re.compile(r"\b(?:mandatory|required|requirements?|minimum|qualifications?|must have|you have|you've)\b[^.]{0,60}?(\d{1,2})\s*\+\s*(?:years?|yrs?)\s+(?:in|of|as)\b", re.I)
 YEARS_IN_ROLE_RE = re.compile(r"\d{1,2}\s*\+?\s*(?:(?:-|to|–)\s*\d{1,2}\s*\+?\s*)?(?:years?|yrs?)\s+(?:in|of)\s+(?:an?\s+)?[^.]{0,80}?\b(?:roles?|positions?)\b", re.I)
 EQUIV_RE = re.compile(r"\b(?:or )?equivalent (?:practical |relevant |work |professional )?experience\b|\bor equivalent\b|\bin lieu of\b|\bequivalent combination\b", re.I)
 DEGREE_RE = re.compile(r"\b(bachelor'?s?|master'?s?|phd|doctorate|associate'?s? degree|degree|diploma|certification|licen[sc]e[ds]?|registered nurse|\bRN\b|CPA|CFA|ACCA|\bCA\b|bar (?:admission|exam))\b", re.I)
@@ -929,6 +945,10 @@ def assess_experience(title, description):
                 if y <= 25 and (re.search(r"experience|exp\b|background|working|work", s, re.I)
                                 or YEARS_IN_ROLE_RE.match(s, m.start())):
                     years = y if years is None else years
+    if years is None:  # the heading and the figure can sit in different "sentences" of a bulleted list
+        mr = YEARS_REQUIRED_RE.search(text)
+        if mr and int(mr.group(1)) <= 25:
+            years = int(mr.group(1))
     no_exp = bool(NO_EXP_RE.search(text)) or bool(NO_EXP_RE.search(t))
     people_mgmt = bool(PEOPLE_MGMT.search(text))
     notes = []
