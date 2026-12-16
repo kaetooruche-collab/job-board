@@ -50,19 +50,19 @@
 | 2026-12-12 | w50-p3 | scheduled | carousel | instagram facebook | Not sure if it's your CV or the jobs? | yes | instagram: -; facebook: - |
 | 2026-12-14 | w50-p4 | scheduled | carousel | instagram tiktok facebook | A remote job you can apply for from Brazil. | yes | instagram: -; tiktok: -; facebook: - |
 | 2026-12-15 | w50-p5 | scheduled | carousel | instagram tiktok facebook | Three newer remote jobs open in Canada. | yes | instagram: -; tiktok: -; facebook: -; instagram_story: - |
-| 2026-12-16 | w50-p6 | draft | carousel | instagram tiktok facebook | Read a remote posting in a minute, before you spend an hour  | yes |  |
-| 2026-12-17 | w51-p1 | draft | video | tiktok instagram facebook | Hundreds of applications. Nothing back. | yes |  |
-| 2026-12-18 | w51-p2 | ready | carousel | instagram tiktok facebook | Job hunting in the United Kingdom? Start with these. | yes |  |
-| 2026-12-19 | w51-p3 | ready | video | tiktok instagram facebook | One box changes your whole board | yes |  |
+| 2026-12-16 | w50-p6 | scheduled | carousel | tiktok facebook | Read a remote posting in a minute, before you spend an hour  | yes | tiktok: -; facebook: - |
+| 2026-12-17 | w51-p1 | scheduled | video | tiktok facebook | Hundreds of applications. Nothing back. | yes | tiktok: -; facebook: - |
+| 2026-12-18 | w51-p2 | ready | carousel | tiktok facebook | Job hunting in the United Kingdom? Start with these. | yes |  |
+| 2026-12-19 | w51-p3 | ready | video | tiktok facebook | One box changes your whole board | yes |  |
 | 2026-12-19 | w51-p3-tip | moved-out | carousel | instagram tiktok facebook | Three words to search for in a remote job posting. | yes |  |
-| 2026-12-21 | w51-p4 | ready | carousel | instagram tiktok facebook | A remote role open to applicants in the Philippines. | yes |  |
-| 2026-12-22 | w51-p5 | ready | carousel | instagram tiktok facebook | In Nigeria and want a remote job? Try these three. | yes |  |
-| 2026-12-23 | w51-p6 | ready | carousel | instagram tiktok facebook | A job that pays you to click and then asks for a deposit is  | yes |  |
-| 2026-12-24 | w52-p1 | ready | video | instagram tiktok facebook | Remote jobs. See where each one hires from. | yes |  |
-| 2026-12-25 | w52-p2 | ready | carousel | instagram tiktok facebook | Job hunting in Germany? Three of the newest remote roles. | yes |  |
+| 2026-12-21 | w51-p4 | ready | carousel | tiktok facebook | A remote role open to applicants in the Philippines. | yes |  |
+| 2026-12-22 | w51-p5 | ready | carousel | tiktok facebook | In Nigeria and want a remote job? Try these three. | yes |  |
+| 2026-12-23 | w51-p6 | ready | carousel | tiktok facebook | A job that pays you to click and then asks for a deposit is  | yes |  |
+| 2026-12-24 | w52-p1 | ready | video | tiktok facebook | Remote jobs. See where each one hires from. | yes |  |
+| 2026-12-25 | w52-p2 | ready | carousel | tiktok facebook | Job hunting in Germany? Three of the newest remote roles. | yes |  |
 | 2026-12-25 | w52-p3 | ready | carousel | tiktok | Remote roles open to applicants in Spain, newest first. | yes |  |
-| 2026-12-26 | w52-p4 | ready | carousel | instagram tiktok facebook | "Remote" doesn't always mean anywhere. | yes |  |
-| 2026-12-28 | w52-p5 | ready | image | instagram tiktok facebook | A remote role that's open worldwide. | yes |  |
-| 2026-12-29 | w52-p6 | ready | carousel | instagram tiktok facebook | Looking for remote work from Poland? These are open to you. | yes |  |
+| 2026-12-26 | w52-p4 | ready | carousel | tiktok facebook | "Remote" doesn't always mean anywhere. | yes |  |
+| 2026-12-28 | w52-p5 | ready | image | tiktok facebook | A remote role that's open worldwide. | yes |  |
+| 2026-12-29 | w52-p6 | ready | carousel | tiktok facebook | Looking for remote work from Poland? These are open to you. | yes |  |
 | 2026-12-29 | w52-p7 | ready | carousel | tiktok | The Netherlands: three remote jobs, with where they hire fro | yes |  |
-| 2026-12-30 | w52-p8 | ready | carousel | instagram tiktok facebook | A real job never costs you money. | yes |  |
+| 2026-12-30 | w52-p8 | ready | carousel | tiktok facebook | A real job never costs you money. | yes |  |
