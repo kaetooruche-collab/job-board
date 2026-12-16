@@ -1,10 +1,16 @@
-# Quality report, 2026-12-16T05:53+00:00
+# Quality report, 2026-12-16T17:05+00:00
 
-- Published: **1993**
-- Held back by a quality rule (not published): **7**
-- Warnings (published, but look): **58**
+- Published: **1991**
+- Held back by a quality rule (not published): **9**
+- Warnings (published, but look): **61**
 
 ## Held back
+
+### not-a-job-posting (4)
+- IT Applications Engineers – US Remote Talent Network at TransPerfect: IT Applications Engineers – US Remote Talent Network
+- Software Development Managers – US Remote Talent Network at TransPerfect: Software Development Managers – US Remote Talent Network
+- Senior Software Development Engineers – US Remote Talent Network at TransPerfect: Senior Software Development Engineers – US Remote Talent Network
+- Lab Talent Pool, Domain Expert at Clera: Lab Talent Pool, Domain Expert
 
 ### eligibility-contradicts-exclusion (4)
 - Engineering Manager, Rewards at MetaMask: label lists ['France', 'Germany', 'Italy'] but note says cannot hire there: The posting says it cannot hire in: France, Italy, Germany.
@@ -12,30 +18,24 @@
 - Staff Product Manager, Core UX at MetaMask: label lists ['France', 'Germany', 'Italy'] but note says cannot hire there: The posting says it cannot hire in: France, Italy, Germany.
 - Senior Director, Compensation & Benefits at MetaMask: label lists ['France', 'Germany', 'Italy'] but note says cannot hire there: The posting says it cannot hire in: France, Italy, Germany.
 
-### not-a-job-posting (1)
-- Lab Talent Pool, Domain Expert at Clera: Lab Talent Pool, Domain Expert
-
 ### eligibility-label-unsupported (1)
 - Senior Director, Emergency Cash Fundraising and GTM at GiveDirectly: label=['Cameroon', 'Canada', 'Colombia', 'Germany', 'Ghana', 'Kenya', 'Malawi', 'Mozambique', 'Nigeria', 'Poland', 'Portugal', 'Rwanda', 'South Africa', 'Spain', 'Turkey', 'Uganda', 'United Kingdom', 'United States'] but nothing in the location or evidence names them
 
-### says-not-remote-but-published-as-remote (1)
-- Product Operations Manager at Monzo: 00 - £68,000 ➕ Incentive Awards tied to your performance.  📍This role is based in our London office  ⏰ We offer flexible working hours and trust you to work en
-
 ## Warnings
 
-### eligibility-label-wider-than-job-locations (32)
+### eligibility-label-wider-than-job-locations (33)
 - Senior Account Executive - Public Sector, Nordics  at Cohere: label='Nordics, Stockholm, Sweden' but the job's locations are ['Stockholm'] (only ['Sweden'])
 - Customer Success Manager, EMEA at IonQ: label='United States only' but the job's locations are ['Oxford, England, United Kingdom'] (only ['United Kingdom'])
 - Puerto Rico Remote Financial Translator (English-Spanish) at TransPerfect: label='United States, Puerto Rico' but the job's locations are ['San Juan (United States)'] (only ['United States'])
 - Director, Internationalization Engineering at Nex: label='United States, Seattle, California, Hong Kong' but the job's locations are ['United States'] (only ['United States'])
 - APAC Performance Marketer at ElevenLabs: label='APAC, Singapore' but the job's locations are ['Singapore'] (only ['Singapore'])
 
-### pay-in-posting-but-card-says-not-stated (17)
+### pay-in-posting-but-card-says-not-stated (19)
+- Senior Software Engineer, Backend (Analytics Engineering EU) at Affirm: $32,000-$48,000
 - Staff Solutions Architect at ŌURA: $200,000- $235,000
-- Senior Staff Frontend Design Engineer at Censys: 225,000 USD - $260,000
+- Senior Staff Frontend Engineer at Censys: 225,000 USD - $260,000
 - Senior Product Manager, Health Services Experience at ŌURA: $174,000 - $205,000
-- Director of Engineering, Infrastructure & Security at Censys: 230,000 USD - $265,000
-- Renewals Manager - Remote  at n8n: €20K-€100K
+- Senior Machine Learning Engineer at Mozilla: $130,000 - $170,000
 
 ### region-label-wider-than-location (6)
 - Staff Product Manager, Authentication at GitLab: label='European Union, United Kingdom' but location='Remote, United Kingdom'
@@ -52,11 +52,11 @@
 ## Shape of the feed
 
 ```
-count: 1993
-bySource: {'Ashby': 685, 'Greenhouse': 957, 'Lever': 255, 'Recruitee': 96}
+count: 1991
+bySource: {'Ashby': 679, 'Greenhouse': 956, 'Lever': 255, 'Recruitee': 101}
 pctEligibilityUnclear: 17.7
 pctRemoteUnclear: 0.0
-pctWorldwide: 1.4
-pctEarlyCareer: 12.5
-pctSeniorPlus: 38.3
+pctWorldwide: 1.3
+pctEarlyCareer: 12.3
+pctSeniorPlus: 38.4
 ```
