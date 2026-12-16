@@ -59,3 +59,6 @@ Comments and DMs, any spend, changing `state.json`, new countries or languages, 
 
 ## Tests
 `python3 -m pytest -q social/tools/tests`: the checker, every hook-bank line, and the gate's refusals.
+
+## Instagram removed from Buffer (KT, 15-16 Dec 2026)
+KT removed the Instagram channel from Buffer (low reach: 0-27 views per post; no attributed board visits). From 16 Dec, posts list only TikTok and Facebook; no Instagram Story. The channel list in Buffer now also holds KT's own LinkedIn profile for another business: never post to it, never touch its posts. The gate only uses Instagram when a post lists it, so adding it back is a calendar edit plus a channel reconnect.
