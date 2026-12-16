@@ -35,3 +35,4 @@ Effect on the board: the "Worldwide" count is 35, but only 27 survive the check.
 ## 14 Dec 2026 (social QA)
 - Valtech "Lead Experience Analytics & Optimisation Consultant" (jf03d70b492): Apply-from shows Portugal, Paris (France), Madrid (Spain), but the employer says "Portugal - Remote", based in Portugal. Team locations read as eligibility.
 - Lean TECHniques "Java Engineer II" (jbc35e94532): labelled Worldwide; Ashby location is just "Remote" (US address), posting never says where applicants may live.
+- 16 Dec 2026: Lean TECHniques "Front End Engineer - React" (j7fb8050340) also carries a "Worldwide" badge on the board; the Ashby location is just "Remote" (as for the Java Engineer II role). Same question: does the posting say anywhere that applicants may live anywhere? It appears briefly in the 17 Dec video footage.
