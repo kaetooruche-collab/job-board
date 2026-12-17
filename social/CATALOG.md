@@ -52,7 +52,7 @@
 | 2026-12-15 | w50-p5 | scheduled | carousel | instagram tiktok facebook | Three newer remote jobs open in Canada. | yes | instagram: -; tiktok: -; facebook: -; instagram_story: - |
 | 2026-12-16 | w50-p6 | scheduled | carousel | tiktok facebook | Read a remote posting in a minute, before you spend an hour  | yes | tiktok: -; facebook: - |
 | 2026-12-17 | w51-p1 | scheduled | video | tiktok facebook | Hundreds of applications. Nothing back. | yes | tiktok: -; facebook: - |
-| 2026-12-18 | w51-p2 | ready | carousel | tiktok facebook | Job hunting in the United Kingdom? Start with these. | yes |  |
+| 2026-12-18 | w51-p2 | scheduled | carousel | tiktok facebook | Job hunting in the United Kingdom? Start with these. | yes | tiktok: -; facebook: - |
 | 2026-12-19 | w51-p3 | ready | video | tiktok facebook | One box changes your whole board | yes |  |
 | 2026-12-19 | w51-p3-tip | moved-out | carousel | instagram tiktok facebook | Three words to search for in a remote job posting. | yes |  |
 | 2026-12-21 | w51-p4 | ready | carousel | tiktok facebook | A remote role open to applicants in the Philippines. | yes |  |
