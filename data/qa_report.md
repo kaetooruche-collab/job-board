@@ -1,4 +1,4 @@
-# Quality report, 2026-12-17T05:43+00:00
+# Quality report, 2026-12-17T12:54+00:00
 
 - Published: **1991**
 - Held back by a quality rule (not published): **9**
@@ -46,17 +46,17 @@
 
 ### eligibility-label-partly-unsupported (3)
 - Behavioral Threat Assessment Manager, Australia (Remote) at Concentric: not found in evidence: ['Singapore']
-- Strategic Account Executive, France Region at n8n: not found in evidence: ['France']
+- Strategic Account Executive (French Speaking) at n8n: not found in evidence: ['France']
 - APJ Communications Lead at Dropbox: not found in evidence: ['India', 'Singapore', 'South Korea']
 
 ## Shape of the feed
 
 ```
 count: 1991
-bySource: {'Greenhouse': 950, 'Ashby': 685, 'Recruitee': 104, 'Lever': 252}
-pctEligibilityUnclear: 17.5
+bySource: {'Greenhouse': 950, 'Ashby': 683, 'Recruitee': 106, 'Lever': 252}
+pctEligibilityUnclear: 17.6
 pctRemoteUnclear: 0.0
 pctWorldwide: 1.4
-pctEarlyCareer: 12.0
-pctSeniorPlus: 38.0
+pctEarlyCareer: 11.9
+pctSeniorPlus: 38.2
 ```
