@@ -1,4 +1,4 @@
-# Quality report, 2026-12-16T23:58+00:00
+# Quality report, 2026-12-17T05:43+00:00
 
 - Published: **1991**
 - Held back by a quality rule (not published): **9**
@@ -53,10 +53,10 @@
 
 ```
 count: 1991
-bySource: {'Greenhouse': 952, 'Ashby': 682, 'Recruitee': 105, 'Lever': 252}
-pctEligibilityUnclear: 17.6
+bySource: {'Greenhouse': 950, 'Ashby': 685, 'Recruitee': 104, 'Lever': 252}
+pctEligibilityUnclear: 17.5
 pctRemoteUnclear: 0.0
 pctWorldwide: 1.4
 pctEarlyCareer: 12.0
-pctSeniorPlus: 38.4
+pctSeniorPlus: 38.0
 ```
