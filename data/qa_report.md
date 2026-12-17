@@ -1,8 +1,8 @@
-# Quality report, 2026-12-16T17:05+00:00
+# Quality report, 2026-12-16T23:58+00:00
 
 - Published: **1991**
 - Held back by a quality rule (not published): **9**
-- Warnings (published, but look): **61**
+- Warnings (published, but look): **60**
 
 ## Held back
 
@@ -30,12 +30,12 @@
 - Director, Internationalization Engineering at Nex: label='United States, Seattle, California, Hong Kong' but the job's locations are ['United States'] (only ['United States'])
 - APAC Performance Marketer at ElevenLabs: label='APAC, Singapore' but the job's locations are ['Singapore'] (only ['Singapore'])
 
-### pay-in-posting-but-card-says-not-stated (19)
+### pay-in-posting-but-card-says-not-stated (18)
+- Business Manager, Product Pricing & Forecasting at ŌURA: $151,000 - $178,000
 - Senior Software Engineer, Backend (Analytics Engineering EU) at Affirm: $32,000-$48,000
 - Staff Solutions Architect at ŌURA: $200,000- $235,000
-- Senior Staff Frontend Engineer at Censys: 225,000 USD - $260,000
-- Senior Product Manager, Health Services Experience at ŌURA: $174,000 - $205,000
 - Senior Machine Learning Engineer at Mozilla: $130,000 - $170,000
+- Director of Engineering, Infrastructure & Reliability  at Censys: 230,000 USD - $265,000
 
 ### region-label-wider-than-location (6)
 - Staff Product Manager, Authentication at GitLab: label='European Union, United Kingdom' but location='Remote, United Kingdom'
@@ -53,10 +53,10 @@
 
 ```
 count: 1991
-bySource: {'Ashby': 679, 'Greenhouse': 956, 'Lever': 255, 'Recruitee': 101}
-pctEligibilityUnclear: 17.7
+bySource: {'Greenhouse': 952, 'Ashby': 682, 'Recruitee': 105, 'Lever': 252}
+pctEligibilityUnclear: 17.6
 pctRemoteUnclear: 0.0
-pctWorldwide: 1.3
-pctEarlyCareer: 12.3
+pctWorldwide: 1.4
+pctEarlyCareer: 12.0
 pctSeniorPlus: 38.4
 ```
