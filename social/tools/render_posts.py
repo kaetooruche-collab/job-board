@@ -107,11 +107,11 @@ def esc(s) -> str:
     return html.escape(re.sub(r"(?<=\w)'(?=\w)", "\u2019", str(s or "")), quote=True)
 
 
-def page(inner: str, idx: int, total: int, date_line: str, theme: str = "navy") -> str:
+def page(inner: str, idx: int, total: int, date_line: str, theme: str = "navy", foot: str = "Link in bio") -> str:
     count = f"<span class='count'>{idx} / {total}</span>" if total > 1 else ""
     return (f"<!doctype html><html><head><meta charset='utf-8'><style>{theme_css(theme)}{CSS}</style></head><body><div class='wrap'>"
             f"<div class='brand'>{MARK}<span>Yireh Careers</span>{count}</div><div class='main'>{inner}</div></div>"
-            f"<div class='foot'><span>{esc(date_line)}</span><span><b>Link in bio</b></span></div></body></html>")
+            f"<div class='foot'><span>{esc(date_line)}</span><span><b>{esc(foot)}</b></span></div></body></html>")
 
 
 def fmt_day(d: dt.datetime) -> str:
@@ -147,7 +147,8 @@ def tip(s: dict) -> str:
 
 def cta(s: dict) -> str:
     return (f"<div class='kicker'>{esc(s.get('kicker', 'Your next step'))}</div><h1>{esc(s.get('title'))}</h1>"
-            f"<div class='sub'>{esc(s.get('sub'))}</div><span class='url'>yirehcareers.vercel.app</span>")
+            f"<div class='sub'>{esc(s.get('sub'))}</div>"
+            + ("" if s.get("no_url") else "<span class='url'>yirehcareers.vercel.app</span>"))
 
 
 def fill(text: str, st: dict) -> str:
@@ -229,7 +230,7 @@ def build(posts: list[dict], jobs: list[dict], out_root: Path, only: set[str] | 
         for old in list(d.glob("*.png")) + list(d.glob("*.jpg")):
             old.unlink()
         for i, inner in enumerate(slides, 1):
-            (d / f"{i:02d}.html").write_text(page(inner, i, len(slides), date_line, theme), encoding="utf-8")
+            (d / f"{i:02d}.html").write_text(page(inner, i, len(slides), date_line, theme, r.get("foot", "Link in bio")), encoding="utf-8")
         (d / "manifest.json").write_text(json.dumps({
             "post": p["id"], "rendered_at": st["measured_at"], "stats": st,
             "jobs": [{"id": j["id"], "title": j["title"].strip(), "company": j["company"].strip(),

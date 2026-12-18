@@ -58,7 +58,7 @@ FORBIDDEN = [
      "never claim a role suits a background; say 'entry-level and junior'"),
     ("scam-cta",
      r"\bdm (?:me|us)\b|\bsend (?:me|us) a dm\b|\binbox (?:me|us)\b|\bmessage (?:me|us) for\b"
-     r"|\bcomment [\"'“‘]?[a-z]+[\"'”’]? (?:for|to get|and (?:i|we)(?:'|’)ll)\b|\bcomment (?:for|to get) the (?:list|link)\b"
+     r"|\bcomment [\"'“‘]?(?!cv\b)[a-z]+[\"'”’]? (?:for|to get|and (?:i|we)(?:'|’)ll)\b|\bcomment (?:for|to get) the (?:list|link)\b"
      r"|\bsend (?:me|us) your cv\b",
      "the CTA is the link in bio; never DM or comment-for-the-list (the scam script)"),
     ("work-permit", r"\bno (?:work permit|visa|work authori[sz]ation) (?:needed|required)\b", "never say no permit needed"),

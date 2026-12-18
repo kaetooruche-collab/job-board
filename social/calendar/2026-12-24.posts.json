@@ -1,9 +1,9 @@
 {
   "week": "2026-12-24",
   "title": "Week of Thursday 24 December 2026",
-  "status": "DRAFT by plan_week.py (2026-12-09). Mode: approve-week. Posts marked needs_writing are finished in the Monday session.",
-  "measured_on": "2026-12-09",
-  "test": "Hook wording per series (rotated); see each post.",
+  "status": "REVISED 18 Dec 2026 for KT's strategy change: four posts, three aimed at the free CV check. Needs KT's yes (service wording). Old seven posts kept under skipped_posts.",
+  "measured_on": "2026-12-18",
+  "test": "Offer with comment keyword vs specific checks with board proof vs before/after example; judged on free-check page visits by utm_source and keyword comments.",
   "posts": [
     {
       "id": "w52-p1",
@@ -50,6 +50,230 @@
       ],
       "approval_note": "KT, 14 Dec 2026: 'The Canva clip with our logo inside can be posted as the test.'"
     },
+    {
+      "pillar": "service",
+      "format": "carousel",
+      "series": "service",
+      "platforms": [
+        "tiktok",
+        "facebook"
+      ],
+      "time_utc": "15:00",
+      "funnel": "conversion",
+      "goal_metric": "free CV check requests (free-check page visits by utm_source, then form submissions) and comments with the keyword CV",
+      "measured_on": "2026-12-18",
+      "number_dated_on_screen": false,
+      "numbers_source": "free-check page (https://yirehcareers.vercel.app/free-check), re-read 18 Dec 2026: three things we'd fix first; free, one per person; about 10 a week, reply within 2 working days, if full we'll say so; CV by email not WhatsApp; deleted within 30 days if no order; role field optional",
+      "needs_kt": "Public service copy: KT's yes on this wording (CLAUDE.md copy rule). Terms re-read from /free-check on 18 Dec 2026.",
+      "featured_jobs": [],
+      "id": "w52-p2",
+      "date": "2026-12-26",
+      "day": "Sat",
+      "title": "Service: free CV check, comment keyword",
+      "hook": "Applying, but no replies?",
+      "variable": "Comment-keyword offer: do comments with CV and free-check page visits (utm_source) come from social?",
+      "visuals": "Three slides, teal-accent light theme: the question, how it works in one line of steps, the comment step. No URL box, no footer link.",
+      "render": {
+        "date_line": "Yireh Careers",
+        "foot": "",
+        "slides": [
+          {
+            "t": "cover",
+            "kicker": "Free CV check",
+            "title": "Applying, but no replies?",
+            "sub": "Get the three things we'd fix first."
+          },
+          {
+            "t": "tip",
+            "n": "→",
+            "title": "How it works",
+            "body": "Fill in the short form. Email your CV. We reply with the three things we'd fix first."
+          },
+          {
+            "t": "cta",
+            "kicker": "Want the link?",
+            "title": "Comment CV",
+            "sub": "We'll reply with the link to the page.",
+            "no_url": true
+          }
+        ]
+      },
+      "caption": "Applying, but no replies?\n\nIt might be the CV. Get the three things we'd fix first, free, one per person. Comment CV and we'll reply with the link. Your CV goes by email, never by DM.\n\nWe take about 10 a week, reply within 2 working days, and if we're full we'll say so. If you don't order anything, we delete your CV within 30 days.",
+      "captions": {
+        "tiktok": "Comment CV and we'll reply with the link to the free CV check. One per person, CV by email. #cvtips #jobsearch #remotejobs"
+      },
+      "copy_edits": [
+        {
+          "on": "2026-12-18",
+          "what": "Rewritten for the 18 Dec strategy change (free CV check, board as proof); terms only from /free-check re-read 18 Dec; no results or testimonials invented."
+        },
+        {
+          "on": "2026-12-18",
+          "what": "QA fixes: claims match the page word for word, no invented method, one CTA each and different per post, covers six words or fewer, dark navy theme on p3."
+        }
+      ]
+    },
+    {
+      "pillar": "service",
+      "format": "carousel",
+      "series": "service",
+      "platforms": [
+        "tiktok",
+        "facebook"
+      ],
+      "time_utc": "15:00",
+      "funnel": "conversion",
+      "goal_metric": "free CV check requests (free-check page visits by utm_source, then form submissions) and comments with the keyword CV",
+      "measured_on": "2026-12-18",
+      "number_dated_on_screen": false,
+      "numbers_source": "free-check page (https://yirehcareers.vercel.app/free-check), re-read 18 Dec 2026: three things we'd fix first; free, one per person; about 10 a week, reply within 2 working days, if full we'll say so; CV by email not WhatsApp; deleted within 30 days if no order; role field optional",
+      "needs_kt": "Public service copy: KT's yes on this wording (CLAUDE.md copy rule). Terms re-read from /free-check on 18 Dec 2026.",
+      "featured_jobs": [
+        {
+          "id": "j009da2ab31",
+          "title": "Workforce Management - Real Time Analyst",
+          "company": "Clipboard Health",
+          "checked_open_on": null,
+          "note": "Region card (Middle East, Africa) matching the employer's own data (verify_source ok 18 Dec). On 28 Dec the daily run must re-open it, or swap in a role whose employer text states worldwide/anywhere or a country card; prefer entry-level or broadly relevant. Never j03cbf42248 (excluded)."
+        }
+      ],
+      "id": "w52-p3",
+      "date": "2026-12-28",
+      "day": "Mon",
+      "title": "Service: CV advice with a live board card",
+      "hook": "Your CV: 3 checks first",
+      "variable": "Specific checks plus a real board card as proof vs the offer-led post on Saturday.",
+      "live_fact": true,
+      "visuals": "Dark navy theme: cover, three CV-advice slides, one live board card, call to action. Card chosen by hand (employer-stated regions, pay stated); the daily run must re-pick and re-open a role on 28 Dec.",
+      "render": {
+        "date_line": "Yireh Careers",
+        "theme": "navy",
+        "foot": "",
+        "slides": [
+          {
+            "t": "cover",
+            "kicker": "CV advice",
+            "title": "Your CV: 3 checks first",
+            "sub": "Before you send it to a posting."
+          },
+          {
+            "t": "tip",
+            "n": "1",
+            "title": "Name the role",
+            "body": "Put the job you want at the top of your CV."
+          },
+          {
+            "t": "tip",
+            "n": "2",
+            "title": "Use the posting's words",
+            "body": "If the posting says customer support, say it too, where it's true."
+          },
+          {
+            "t": "tip",
+            "n": "3",
+            "title": "Show where you live",
+            "body": "Each board card says where a job hires from. Make yours clear."
+          },
+          {
+            "t": "job",
+            "id": "j009da2ab31"
+          },
+          {
+            "t": "cta",
+            "kicker": "Free CV check",
+            "title": "Link in bio",
+            "sub": "Get the three things we'd fix first.",
+            "no_url": true
+          }
+        ]
+      },
+      "caption": "Your CV: 3 checks first.\n\nName the role at the top, use the posting's words where they're true, and make your location clear. Slide 5 is a live role from the board, with where it hires from, the posted date and the pay if the posting states it.\n\nWant us to look at yours? Get a free CV check: link in bio. One per person, CV by email.",
+      "captions": {
+        "tiktok": "3 CV checks to make before you apply, with a live remote role from the board. Free CV check: link in bio. #cvtips #jobsearch #remotejobs"
+      },
+      "copy_edits": [
+        {
+          "on": "2026-12-18",
+          "what": "Rewritten for the 18 Dec strategy change (free CV check, board as proof); terms only from /free-check re-read 18 Dec; no results or testimonials invented."
+        },
+        {
+          "on": "2026-12-18",
+          "what": "QA fixes: claims match the page word for word, no invented method, one CTA each and different per post, covers six words or fewer, dark navy theme on p3."
+        }
+      ]
+    },
+    {
+      "pillar": "service",
+      "format": "carousel",
+      "series": "service",
+      "platforms": [
+        "tiktok",
+        "facebook"
+      ],
+      "time_utc": "15:00",
+      "funnel": "conversion",
+      "goal_metric": "free CV check requests (free-check page visits by utm_source, then form submissions) and comments with the keyword CV",
+      "measured_on": "2026-12-18",
+      "number_dated_on_screen": false,
+      "numbers_source": "free-check page (https://yirehcareers.vercel.app/free-check), re-read 18 Dec 2026: three things we'd fix first; free, one per person; about 10 a week, reply within 2 working days, if full we'll say so; CV by email not WhatsApp; deleted within 30 days if no order; role field optional",
+      "needs_kt": "Public service copy: KT's yes on this wording (CLAUDE.md copy rule). Terms re-read from /free-check on 18 Dec 2026.",
+      "featured_jobs": [],
+      "id": "w52-p4",
+      "date": "2026-12-30",
+      "day": "Wed",
+      "title": "Service: customer support CV line, before and after (example)",
+      "hook": "Customer support CV line",
+      "variable": "Before/after example format (made-up line, labelled) vs the checks list.",
+      "visuals": "Cover, before line, after line, labelled as an example we wrote, then the call to action.",
+      "render": {
+        "date_line": "Yireh Careers",
+        "theme": "light",
+        "foot": "",
+        "slides": [
+          {
+            "t": "cover",
+            "kicker": "Example line, not a client",
+            "title": "Customer support CV line",
+            "sub": "Two ways to write the same job."
+          },
+          {
+            "t": "tip",
+            "n": "Before",
+            "title": "Responsible for customer emails.",
+            "body": "It says the duty. Not what you did."
+          },
+          {
+            "t": "tip",
+            "n": "After",
+            "title": "Replied to customer emails and closed each ticket.",
+            "body": "It says what you did, in the verbs a posting uses."
+          },
+          {
+            "t": "cta",
+            "kicker": "Want us to look at yours?",
+            "title": "Free check, link in bio",
+            "sub": "One per person.",
+            "no_url": true
+          }
+        ]
+      },
+      "caption": "Customer support CV line, two ways.\n\nThis is an example line we wrote to show the idea, not a client's CV. Say what you did, in the verbs the posting uses.\n\nWant us to look at yours? Free CV check, link in bio. One per person, CV by email, never by DM.",
+      "captions": {
+        "tiktok": "One customer support CV line, two ways. An example we wrote, not a client. Free CV check: link in bio. #cvtips #cvwriting #jobsearch"
+      },
+      "copy_edits": [
+        {
+          "on": "2026-12-18",
+          "what": "Rewritten for the 18 Dec strategy change (free CV check, board as proof); terms only from /free-check re-read 18 Dec; no results or testimonials invented."
+        },
+        {
+          "on": "2026-12-18",
+          "what": "QA fixes: claims match the page word for word, no invented method, one CTA each and different per post, covers six words or fewer, dark navy theme on p3."
+        }
+      ]
+    }
+  ],
+  "skipped_posts": [
     {
       "id": "w52-p2",
       "date": "2026-12-25",
