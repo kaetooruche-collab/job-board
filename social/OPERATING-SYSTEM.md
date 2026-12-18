@@ -62,3 +62,6 @@ Comments and DMs, any spend, changing `state.json`, new countries or languages, 
 
 ## Instagram removed from Buffer (KT, 15-16 Dec 2026)
 KT removed the Instagram channel from Buffer (low reach: 0-27 views per post; no attributed board visits). From 16 Dec, posts list only TikTok and Facebook; no Instagram Story. The channel list in Buffer now also holds KT's own LinkedIn profile for another business: never post to it, never touch its posts. The gate only uses Instagram when a post lists it, so adding it back is a calendar edit plus a channel reconnect.
+
+## Strategy change (KT, 18 Dec 2026)
+Posts now aim at the revenue path: about four a week, each pointing to the free CV check, with board proof. The one-in-six cap on CV-offer posts is lifted (wording still KT-approved). A comment-keyword offer is allowed: KT replies to comments himself (agents never reply). Facebook group posts by KT continue. The consistent faces are the AI presenters (Amara, Zee, Daniel), always labelled AI-generated; no real person's face or name on social until KT decides. BHuman narration has been refused with a billing error since 14 Dec.
