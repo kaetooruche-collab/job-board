@@ -1,5 +1,14 @@
 [
  {
+  "title": "Visual and Motion Designer",
+  "company": "MetaMask",
+  "url": "https://job-boards.greenhouse.io/consensys/jobs/8500138",
+  "location": "UNITED STATES - Remote, EMEA - Remote, CANADA - Remote, LATAM - Remote",
+  "reason": "quality check: eligibility-contradicts-exclusion",
+  "detail": "label lists ['France', 'Germany', 'Italy'] but note says cannot hire there: The posting says it cannot hire in: France, Italy, Germany.",
+  "source": "Greenhouse"
+ },
+ {
   "title": "Software Development Managers – US Remote Talent Network",
   "company": "TransPerfect",
   "url": "https://transperfect.com/o/software-development-managers-us-remote-talent-network",
@@ -163,34 +172,6 @@
   ],
   "unresolved": [
    "The listing contradicts itself about remote versus office work; needs review."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Project Manager-Venue Development",
-  "company": "AEG Worldwide",
-  "url": "https://job-boards.greenhouse.io/aegworldwide/jobs/8933684002",
-  "location": "Los Angeles, CA",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 3.0,
-   "office": 2.0
-  },
-  "evidence": [
-   {
-    "signal": "description",
-    "text": "Support turnover, commissioning, move-in, GM/on-site team readiness, punch-list follow-up, warranty tracking, and post-opening issue resolution in coordination with the …",
-    "effect": "on_site"
-   },
-   {
-    "signal": "description",
-    "text": "Position is fully remote",
-    "effect": "remote"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review.",
-   "The location field names a place but does not say the role is remote there; confirm whether applicants elsewhere are accepted."
   ],
   "source": "Greenhouse"
  },
@@ -369,6 +350,34 @@
   "unresolved": [
    "The listing contradicts itself about remote versus office work; needs review.",
    "The location field lists Remote - North America, but the listing does not confirm the role is remote there."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Project Manager-Venue Development",
+  "company": "AEG Worldwide",
+  "url": "https://job-boards.greenhouse.io/aegworldwide/jobs/8933684002",
+  "location": "Los Angeles, CA",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.0,
+   "office": 2.0
+  },
+  "evidence": [
+   {
+    "signal": "description",
+    "text": "Support turnover, commissioning, move-in, GM/on-site team readiness, punch-list follow-up, warranty tracking, and post-opening issue resolution in coordination with the …",
+    "effect": "on_site"
+   },
+   {
+    "signal": "description",
+    "text": "Position is fully remote",
+    "effect": "remote"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review.",
+   "The location field names a place but does not say the role is remote there; confirm whether applicants elsewhere are accepted."
   ],
   "source": "Greenhouse"
  },
@@ -640,8 +649,8 @@
  {
   "title": "Sr. Corporate Communications Specialist",
   "company": "Anaplan",
-  "url": "https://job-boards.greenhouse.io/anaplan/jobs/8967689002",
-  "location": "Bangalore, India",
+  "url": "https://job-boards.greenhouse.io/anaplan/jobs/8967688002",
+  "location": "Gurugram, India",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.0,
@@ -694,8 +703,8 @@
  {
   "title": "Sr. Corporate Communications Specialist",
   "company": "Anaplan",
-  "url": "https://job-boards.greenhouse.io/anaplan/jobs/8967688002",
-  "location": "Gurugram, India",
+  "url": "https://job-boards.greenhouse.io/anaplan/jobs/8967689002",
+  "location": "Bangalore, India",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.0,
@@ -710,6 +719,77 @@
    {
     "signal": "description",
     "text": "3 days a week- Remote role from Gurugram/Mumbai/Bangalore on 2:00 PM",
+    "effect": "remote"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Senior Support Specialist - Korean Speaker (Seoul/Bangkok)",
+  "company": "Agoda",
+  "url": "https://job-boards.greenhouse.io/agoda/jobs/8413128",
+  "location": "Seoul/Bangkok",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.0,
+   "office": 3.0
+  },
+  "evidence": [
+   {
+    "signal": "description",
+    "text": "Based in Bangkok/Seoul, this role is open to both local and international candidates, and we offer a relocation package to help the right person make Bangkok/Seoul home.",
+    "effect": "on_site"
+   },
+   {
+    "signal": "description",
+    "text": "Based in or willing to relocate to Seoul/Bangkok",
+    "effect": "on_site"
+   },
+   {
+    "signal": "description",
+    "text": "Work from anywhere for up to 30 days per year",
+    "effect": "remote"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review.",
+   "The location field and the description disagree about where applicants can be; check the employer's wording.",
+   "Eligibility wording conflicts inside the listing."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Support Associate-  24/7 Japanese (Bangkok, requires relocation to Bangkok)",
+  "company": "Agoda",
+  "url": "https://job-boards.greenhouse.io/agoda/jobs/8398477",
+  "location": "Bangkok",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.0,
+   "office": 5.0
+  },
+  "evidence": [
+   {
+    "signal": "description",
+    "text": "That is why we provide in-person, real-time help around the clock and in 16 languages .",
+    "effect": "on_site"
+   },
+   {
+    "signal": "description",
+    "text": "Perform office-based administrative duties whenever required.",
+    "effect": "on_site"
+   },
+   {
+    "signal": "description",
+    "text": "Visa sponsorship and relocation support for eligible roles and locations",
+    "effect": "on_site"
+   },
+   {
+    "signal": "description",
+    "text": "Work from anywhere for up to 30 days per year",
     "effect": "remote"
    }
   ],
@@ -898,77 +978,6 @@
   "source": "Greenhouse"
  },
  {
-  "title": "Senior Support Specialist - Korean Speaker (Seoul/Bangkok)",
-  "company": "Agoda",
-  "url": "https://job-boards.greenhouse.io/agoda/jobs/8413128",
-  "location": "Seoul/Bangkok",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 3.0,
-   "office": 3.0
-  },
-  "evidence": [
-   {
-    "signal": "description",
-    "text": "Based in Bangkok/Seoul, this role is open to both local and international candidates, and we offer a relocation package to help the right person make Bangkok/Seoul home.",
-    "effect": "on_site"
-   },
-   {
-    "signal": "description",
-    "text": "Based in or willing to relocate to Seoul/Bangkok",
-    "effect": "on_site"
-   },
-   {
-    "signal": "description",
-    "text": "Work from anywhere for up to 30 days per year",
-    "effect": "remote"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review.",
-   "The location field and the description disagree about where applicants can be; check the employer's wording.",
-   "Eligibility wording conflicts inside the listing."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Support Associate-  24/7 Japanese (Bangkok, requires relocation to Bangkok)",
-  "company": "Agoda",
-  "url": "https://job-boards.greenhouse.io/agoda/jobs/8398477",
-  "location": "Bangkok",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 3.0,
-   "office": 5.0
-  },
-  "evidence": [
-   {
-    "signal": "description",
-    "text": "That is why we provide in-person, real-time help around the clock and in 16 languages .",
-    "effect": "on_site"
-   },
-   {
-    "signal": "description",
-    "text": "Perform office-based administrative duties whenever required.",
-    "effect": "on_site"
-   },
-   {
-    "signal": "description",
-    "text": "Visa sponsorship and relocation support for eligible roles and locations",
-    "effect": "on_site"
-   },
-   {
-    "signal": "description",
-    "text": "Work from anywhere for up to 30 days per year",
-    "effect": "remote"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review."
-  ],
-  "source": "Greenhouse"
- },
- {
   "title": "Head of Global Campaigns",
   "company": "Asana",
   "url": "https://job-boards.greenhouse.io/asana/jobs/8447897",
@@ -997,38 +1006,6 @@
    {
     "signal": "description",
     "text": "To protect candidates from identity fraud, finalists for remote roles may be asked to verify their identity using a method designated by Asana.",
-    "effect": "remote (weak)"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Commercial Account Executive",
-  "company": "Boomi ",
-  "url": "https://job-boards.greenhouse.io/boomilp/jobs/6266087004",
-  "location": "Singapore",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 4.0,
-   "office": 2.0
-  },
-  "evidence": [
-   {
-    "signal": "description",
-    "text": "This is a remote role based in Singapore, with regular travel to meet customers and partners.",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "Confidence leading onsite meetings with C-level and senior technology stakeholders",
-    "effect": "on_site"
-   },
-   {
-    "signal": "description",
-    "text": "The self-direction to run a territory independently and remotely, with the discipline to plan customer travel efficiently",
     "effect": "remote (weak)"
    }
   ],
@@ -1072,6 +1049,38 @@
   "unresolved": [
    "The listing contradicts itself about remote versus office work; needs review.",
    "The location field names a place but does not say the role is remote there; confirm whether applicants elsewhere are accepted."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Commercial Account Executive",
+  "company": "Boomi ",
+  "url": "https://job-boards.greenhouse.io/boomilp/jobs/6266087004",
+  "location": "Singapore",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 4.0,
+   "office": 2.0
+  },
+  "evidence": [
+   {
+    "signal": "description",
+    "text": "This is a remote role based in Singapore, with regular travel to meet customers and partners.",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "Confidence leading onsite meetings with C-level and senior technology stakeholders",
+    "effect": "on_site"
+   },
+   {
+    "signal": "description",
+    "text": "The self-direction to run a territory independently and remotely, with the discipline to plan customer travel efficiently",
+    "effect": "remote (weak)"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review."
   ],
   "source": "Greenhouse"
  },
@@ -4388,6 +4397,43 @@
   "source": "Greenhouse"
  },
  {
+  "title": "Security Governance, Risk and Compliance (GRC) Manager",
+  "company": "Canonical",
+  "url": "https://job-boards.greenhouse.io/canonical/jobs/8352284",
+  "location": "Home based - EMEA; Office Based - London, UK",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.5,
+   "office": 5.5
+  },
+  "evidence": [
+   {
+    "signal": "location field",
+    "text": "Home based - EMEA; Office Based - London, UK",
+    "effect": "on_site"
+   },
+   {
+    "signal": "location field",
+    "text": "Home based - EMEA; Office Based - London, UK",
+    "effect": "remote"
+   },
+   {
+    "signal": "description (mixed office and remote wording)",
+    "text": "fully remote (home-based), with the option to work from our London office.",
+    "effect": "remote (weak)"
+   },
+   {
+    "signal": "description",
+    "text": "fully remote (home-based), with the option to work from our London office.",
+    "effect": "on_site"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review."
+  ],
+  "source": "Greenhouse"
+ },
+ {
   "title": "Director, Technical Success",
   "company": "CircleCI",
   "url": "https://job-boards.greenhouse.io/circleci/jobs/8959150002",
@@ -4421,6 +4467,39 @@
   ],
   "unresolved": [
    "The listing contradicts itself about remote versus office work; needs review."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "(2028 Bachelor's/Master's graduates) Economics Consulting Analyst/Associate Intern (Summer 2027)",
+  "company": "Charles River Associates",
+  "url": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/8413002",
+  "location": "Toronto, ON, Canada",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.0,
+   "office": 3.5
+  },
+  "evidence": [
+   {
+    "signal": "description",
+    "text": "At the same time, we realize that individuals realize a range of benefits when working from home periodically.",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "We currently ask that individuals spend 4 days a week working in the office, with specific days determined in coordination with your practice or team.",
+    "effect": "on_site"
+   },
+   {
+    "signal": "description",
+    "text": "and commuter benefits.",
+    "effect": "on_site"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review.",
+   "The location field names a place but does not say the role is remote there; confirm whether applicants elsewhere are accepted."
   ],
   "source": "Greenhouse"
  },
@@ -4520,76 +4599,6 @@
     "signal": "description",
     "text": "with four days a week in the office and Fridays from home for those near one of our offices, plus team and company-wide events depending on location.",
     "effect": "hybrid"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "(2028 Bachelor's/Master's graduates) Economics Consulting Analyst/Associate Intern (Summer 2027)",
-  "company": "Charles River Associates",
-  "url": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/8413002",
-  "location": "Toronto, ON, Canada",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 3.0,
-   "office": 3.5
-  },
-  "evidence": [
-   {
-    "signal": "description",
-    "text": "At the same time, we realize that individuals realize a range of benefits when working from home periodically.",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "We currently ask that individuals spend 4 days a week working in the office, with specific days determined in coordination with your practice or team.",
-    "effect": "on_site"
-   },
-   {
-    "signal": "description",
-    "text": "and commuter benefits.",
-    "effect": "on_site"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review.",
-   "The location field names a place but does not say the role is remote there; confirm whether applicants elsewhere are accepted."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Security Governance, Risk and Compliance (GRC) Manager",
-  "company": "Canonical",
-  "url": "https://job-boards.greenhouse.io/canonical/jobs/8352284",
-  "location": "Home based - EMEA; Office Based - London, UK",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 3.5,
-   "office": 5.5
-  },
-  "evidence": [
-   {
-    "signal": "location field",
-    "text": "Home based - EMEA; Office Based - London, UK",
-    "effect": "on_site"
-   },
-   {
-    "signal": "location field",
-    "text": "Home based - EMEA; Office Based - London, UK",
-    "effect": "remote"
-   },
-   {
-    "signal": "description (mixed office and remote wording)",
-    "text": "fully remote (home-based), with the option to work from our London office.",
-    "effect": "remote (weak)"
-   },
-   {
-    "signal": "description",
-    "text": "fully remote (home-based), with the option to work from our London office.",
-    "effect": "on_site"
    }
   ],
   "unresolved": [
@@ -4707,97 +4716,68 @@
   "source": "Greenhouse"
  },
  {
-  "title": "Applied Data Scientist",
-  "company": "Cresta",
-  "url": "https://job-boards.greenhouse.io/cresta/jobs/5486727008",
-  "location": "United States (Remote)",
+  "title": "Security Engineer Intern",
+  "company": "Coinbase",
+  "url": "https://job-boards.greenhouse.io/coinbase/jobs/8415869",
+  "location": "Hybrid - New York, NY",
   "reason": "contradictory remote/office information",
   "scores": {
-   "remote": 3.0,
-   "office": 2.0
+   "remote": 2.0,
+   "office": 3.0
   },
   "evidence": [
    {
     "signal": "location field",
-    "text": "United States (Remote)",
-    "effect": "remote"
-   },
-   {
-    "signal": "description (company-level wording, not counted)",
-    "text": "Remote work setup budget to help you create a productive home office",
-    "effect": "unclear"
+    "text": "Hybrid - New York, NY",
+    "effect": "hybrid"
    },
    {
     "signal": "description",
-    "text": "In-office meal program and commuter benefits provided for onsite employees",
-    "effect": "on_site"
+    "text": "Coinbase is a remote-first, but not remote-only company.",
+    "effect": "remote"
+   },
+   {
+    "signal": "description (occasional attendance)",
+    "text": "Expect to get together quarterly for in-person working sessions.",
+    "effect": "occasional"
    }
   ],
   "unresolved": [
    "The listing contradicts itself about remote versus office work; needs review.",
-   "The listing only mentions remote work in general company terms; it does not confirm this role.",
-   "The location field lists United States (Remote), but the listing does not confirm the role is remote there."
+   "The location field names a place but does not say the role is remote there; confirm whether applicants elsewhere are accepted."
   ],
   "source": "Greenhouse"
  },
  {
-  "title": "Japan Marketing Manager",
-  "company": "Cresta",
-  "url": "https://job-boards.greenhouse.io/cresta/jobs/5493162008",
-  "location": "Japan (Remote)",
+  "title": "Senior Software Engineer",
+  "company": "Coinbase",
+  "url": "https://job-boards.greenhouse.io/coinbase/jobs/8443257",
+  "location": "Berlin, Germany",
   "reason": "contradictory remote/office information",
   "scores": {
-   "remote": 3.0,
+   "remote": 2.0,
    "office": 4.0
   },
   "evidence": [
    {
-    "signal": "location field",
-    "text": "Japan (Remote)",
+    "signal": "description",
+    "text": "Coinbase is a remote-first, but not remote-only company.",
     "effect": "remote"
    },
    {
+    "signal": "description (occasional attendance)",
+    "text": "Expect to get together quarterly for in-person working sessions.",
+    "effect": "occasional"
+   },
+   {
     "signal": "description",
-    "text": "Location: Tokyo, Japan (hybrid)",
+    "text": "#LI-Hybrid",
     "effect": "hybrid"
    }
   ],
   "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Strategic Team Lead, Forward-Deployed Product Management",
-  "company": "Cresta",
-  "url": "https://job-boards.greenhouse.io/cresta/jobs/5512468008",
-  "location": "United States (Remote)",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 3.0,
-   "office": 2.0
-  },
-  "evidence": [
-   {
-    "signal": "location field",
-    "text": "United States (Remote)",
-    "effect": "remote"
-   },
-   {
-    "signal": "description (company-level wording, not counted)",
-    "text": "Remote work setup budget to help you create a productive home office",
-    "effect": "unclear"
-   },
-   {
-    "signal": "description",
-    "text": "In-office meal program and commuter benefits provided for onsite employees",
-    "effect": "on_site"
-   }
-  ],
-  "unresolved": [
    "The listing contradicts itself about remote versus office work; needs review.",
-   "The listing only mentions remote work in general company terms; it does not confirm this role.",
-   "The location field lists United States (Remote), but the listing does not confirm the role is remote there."
+   "The location field names a place but does not say the role is remote there; confirm whether applicants elsewhere are accepted."
   ],
   "source": "Greenhouse"
  }

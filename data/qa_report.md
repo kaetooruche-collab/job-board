@@ -1,12 +1,13 @@
-# Quality report, 2026-12-18T05:11+00:00
+# Quality report, 2026-12-18T12:33+00:00
 
-- Published: **1993**
-- Held back by a quality rule (not published): **7**
+- Published: **1992**
+- Held back by a quality rule (not published): **8**
 - Warnings (published, but look): **55**
 
 ## Held back
 
-### eligibility-contradicts-exclusion (4)
+### eligibility-contradicts-exclusion (5)
+- Visual and Motion Designer at MetaMask: label lists ['France', 'Germany', 'Italy'] but note says cannot hire there: The posting says it cannot hire in: France, Italy, Germany.
 - Engineering Manager, Rewards at MetaMask: label lists ['France', 'Germany', 'Italy'] but note says cannot hire there: The posting says it cannot hire in: France, Italy, Germany.
 - Product Designer, Money at MetaMask: label lists ['France', 'Germany', 'Italy'] but note says cannot hire there: The posting says it cannot hire in: France, Italy, Germany.
 - Staff Product Manager, Core UX at MetaMask: label lists ['France', 'Germany', 'Italy'] but note says cannot hire there: The posting says it cannot hire in: France, Italy, Germany.
@@ -21,19 +22,19 @@
 
 ## Warnings
 
-### eligibility-label-wider-than-job-locations (29)
+### eligibility-label-wider-than-job-locations (28)
 - Senior Account Executive - Public Sector, Nordics  at Cohere: label='Nordics, Stockholm, Sweden' but the job's locations are ['Stockholm'] (only ['Sweden'])
 - Customer Success Manager, EMEA at IonQ: label='United States only' but the job's locations are ['Oxford, England, United Kingdom'] (only ['United Kingdom'])
 - Puerto Rico Remote Financial Translator (English-Spanish) at TransPerfect: label='United States, Puerto Rico' but the job's locations are ['San Juan (United States)'] (only ['United States'])
 - Director, Internationalization Engineering at Nex: label='United States, Seattle, California, Hong Kong' but the job's locations are ['United States'] (only ['United States'])
 - APAC Performance Marketer at ElevenLabs: label='APAC, Singapore' but the job's locations are ['Singapore'] (only ['Singapore'])
 
-### pay-in-posting-but-card-says-not-stated (17)
+### pay-in-posting-but-card-says-not-stated (18)
 - Business Manager, Product Pricing & Forecasting at ŌURA: $151,000 - $178,000
 - Senior Software Engineer, Backend (Analytics Engineering EU) at Affirm: $32,000-$48,000
 - Staff Solutions Architect at ŌURA: $200,000- $235,000
 - Senior Staff Frontend Engineer at Censys: 225,000 USD - $260,000
-- Director of Engineering, Infrastructure & Reliability  at Censys: 230,000 USD - $265,000
+- Senior Machine Learning Engineer at Mozilla: $130,000 - $170,000
 
 ### region-label-wider-than-location (6)
 - Senior Product Manager, Authentication at GitLab: label='European Union, United Kingdom' but location='Remote, United Kingdom'
@@ -50,11 +51,11 @@
 ## Shape of the feed
 
 ```
-count: 1993
-bySource: {'Lever': 265, 'Greenhouse': 951, 'Ashby': 671, 'Recruitee': 106}
-pctEligibilityUnclear: 17.7
+count: 1992
+bySource: {'Greenhouse': 948, 'Lever': 263, 'Ashby': 675, 'Recruitee': 106}
+pctEligibilityUnclear: 17.6
 pctRemoteUnclear: 0.0
 pctWorldwide: 1.4
-pctEarlyCareer: 11.9
+pctEarlyCareer: 12.0
 pctSeniorPlus: 37.7
 ```
