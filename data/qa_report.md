@@ -1,8 +1,8 @@
-# Quality report, 2026-12-19T05:00+00:00
+# Quality report, 2026-12-19T11:55+00:00
 
 - Published: **1994**
 - Held back by a quality rule (not published): **6**
-- Warnings (published, but look): **61**
+- Warnings (published, but look): **60**
 
 ## Held back
 
@@ -20,7 +20,7 @@
 
 ## Warnings
 
-### eligibility-label-wider-than-job-locations (27)
+### eligibility-label-wider-than-job-locations (26)
 - Account Executive at Boomi : label='Singapore (Singapore), Malaysia' but the job's locations are ['Singapore'] (only ['Singapore'])
 - Senior Account Executive - Public Sector, Nordics  at Cohere: label='Nordics, Stockholm, Sweden' but the job's locations are ['Stockholm'] (only ['Sweden'])
 - Puerto Rico Remote Financial Translator (English-Spanish) at TransPerfect: label='United States, Puerto Rico' but the job's locations are ['San Juan (United States)'] (only ['United States'])
@@ -51,10 +51,10 @@
 
 ```
 count: 1994
-bySource: {'Ashby': 702, 'Lever': 256, 'Greenhouse': 932, 'Recruitee': 104}
+bySource: {'Greenhouse': 933, 'Lever': 256, 'Ashby': 703, 'Recruitee': 102}
 pctEligibilityUnclear: 17.9
 pctRemoteUnclear: 0.0
 pctWorldwide: 1.6
 pctEarlyCareer: 12.3
-pctSeniorPlus: 37.9
+pctSeniorPlus: 38.0
 ```
