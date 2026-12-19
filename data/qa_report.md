@@ -1,8 +1,8 @@
-# Quality report, 2026-12-19T16:57+00:00
+# Quality report, 2026-12-19T21:12+00:00
 
 - Published: **1994**
 - Held back by a quality rule (not published): **6**
-- Warnings (published, but look): **61**
+- Warnings (published, but look): **60**
 
 ## Held back
 
@@ -27,7 +27,7 @@
 - Puerto Rico Remote Financial Translator (English-Spanish) at TransPerfect: label='United States, Puerto Rico' but the job's locations are ['San Juan (United States)'] (only ['United States'])
 - Director, Internationalization Engineering at Nex: label='United States, Seattle, California, Hong Kong' but the job's locations are ['United States'] (only ['United States'])
 
-### pay-in-posting-but-card-says-not-stated (23)
+### pay-in-posting-but-card-says-not-stated (22)
 - Business Operations Lead at ŌURA: $179,000 - $210,000
 - Software Engineer at Resend: $140,000 - $200,000
 - Software Engineer at Resend: $140,000 - $200,000
@@ -51,10 +51,10 @@
 
 ```
 count: 1994
-bySource: {'Ashby': 701, 'Greenhouse': 939, 'Lever': 255, 'Recruitee': 99}
-pctEligibilityUnclear: 17.7
+bySource: {'Ashby': 701, 'Greenhouse': 935, 'Lever': 258, 'Recruitee': 100}
+pctEligibilityUnclear: 17.4
 pctRemoteUnclear: 0.0
 pctWorldwide: 1.5
-pctEarlyCareer: 12.1
+pctEarlyCareer: 12.0
 pctSeniorPlus: 38.1
 ```
