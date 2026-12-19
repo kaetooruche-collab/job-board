@@ -767,6 +767,34 @@
   "source": "Greenhouse"
  },
  {
+  "title": "Account Director, Corporate (Energy and Industrials)",
+  "company": "AlphaSense",
+  "url": "https://job-boards.greenhouse.io/alphasense/jobs/8980795002",
+  "location": "Remote - United States",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.0,
+   "office": 2.0
+  },
+  "evidence": [
+   {
+    "signal": "location field",
+    "text": "Remote - United States",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "Serve as our boots on the ground and physical presence within each client (floor walks, lunch and learns, etc.)",
+    "effect": "on_site"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review.",
+   "The location field lists Remote - United States, but the listing does not confirm the role is remote there."
+  ],
+  "source": "Greenhouse"
+ },
+ {
   "title": "Senior Support Specialist - Korean Speaker (Seoul/Bangkok)",
   "company": "Agoda",
   "url": "https://job-boards.greenhouse.io/agoda/jobs/8413128",
@@ -797,34 +825,6 @@
    "The listing contradicts itself about remote versus office work; needs review.",
    "The location field and the description disagree about where applicants can be; check the employer's wording.",
    "Eligibility wording conflicts inside the listing."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Account Director, Corporate (Energy and Industrials)",
-  "company": "AlphaSense",
-  "url": "https://job-boards.greenhouse.io/alphasense/jobs/8980795002",
-  "location": "Remote - United States",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 3.0,
-   "office": 2.0
-  },
-  "evidence": [
-   {
-    "signal": "location field",
-    "text": "Remote - United States",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "Serve as our boots on the ground and physical presence within each client (floor walks, lunch and learns, etc.)",
-    "effect": "on_site"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review.",
-   "The location field lists Remote - United States, but the listing does not confirm the role is remote there."
   ],
   "source": "Greenhouse"
  },
@@ -1056,6 +1056,43 @@
   "source": "Greenhouse"
  },
  {
+  "title": "Head of Global Campaigns",
+  "company": "Asana",
+  "url": "https://job-boards.greenhouse.io/asana/jobs/8447897",
+  "location": "Remote",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 6.5,
+   "office": 9.0
+  },
+  "evidence": [
+   {
+    "signal": "location field",
+    "text": "Remote",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "This role can be fully remote depending on which US state you live in.",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "In-office culinary options to cater to your dietary preferences",
+    "effect": "on_site"
+   },
+   {
+    "signal": "description",
+    "text": "To protect candidates from identity fraud, finalists for remote roles may be asked to verify their identity using a method designated by Asana.",
+    "effect": "remote (weak)"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review."
+  ],
+  "source": "Greenhouse"
+ },
+ {
   "title": "Senior Executive Assistant to Chairman/CEO",
   "company": "Bertram Capital Management",
   "url": "https://job-boards.greenhouse.io/bertramcapitalmanagement/jobs/8992927002",
@@ -1093,34 +1130,29 @@
   "source": "Greenhouse"
  },
  {
-  "title": "Head of Global Campaigns",
-  "company": "Asana",
-  "url": "https://job-boards.greenhouse.io/asana/jobs/8447897",
-  "location": "Remote",
+  "title": "Commercial Account Executive",
+  "company": "Boomi ",
+  "url": "https://job-boards.greenhouse.io/boomilp/jobs/6266087004",
+  "location": "Singapore",
   "reason": "contradictory remote/office information",
   "scores": {
-   "remote": 6.5,
-   "office": 9.0
+   "remote": 4.0,
+   "office": 2.0
   },
   "evidence": [
    {
-    "signal": "location field",
-    "text": "Remote",
+    "signal": "description",
+    "text": "This is a remote role based in Singapore, with regular travel to meet customers and partners.",
     "effect": "remote"
    },
    {
     "signal": "description",
-    "text": "This role can be fully remote depending on which US state you live in.",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "In-office culinary options to cater to your dietary preferences",
+    "text": "Confidence leading onsite meetings with C-level and senior technology stakeholders",
     "effect": "on_site"
    },
    {
     "signal": "description",
-    "text": "To protect candidates from identity fraud, finalists for remote roles may be asked to verify their identity using a method designated by Asana.",
+    "text": "The self-direction to run a territory independently and remotely, with the discipline to plan customer travel efficiently",
     "effect": "remote (weak)"
    }
   ],
@@ -1164,70 +1196,6 @@
   "unresolved": [
    "The listing contradicts itself about remote versus office work; needs review.",
    "The location field names a place but does not say the role is remote there; confirm whether applicants elsewhere are accepted."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Commercial Account Executive",
-  "company": "Boomi ",
-  "url": "https://job-boards.greenhouse.io/boomilp/jobs/6266087004",
-  "location": "Singapore",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 4.0,
-   "office": 2.0
-  },
-  "evidence": [
-   {
-    "signal": "description",
-    "text": "This is a remote role based in Singapore, with regular travel to meet customers and partners.",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "Confidence leading onsite meetings with C-level and senior technology stakeholders",
-    "effect": "on_site"
-   },
-   {
-    "signal": "description",
-    "text": "The self-direction to run a territory independently and remotely, with the discipline to plan customer travel efficiently",
-    "effect": "remote (weak)"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Staff Product Researcher, Strategy & Insights",
-  "company": "Calendly",
-  "url": "https://job-boards.greenhouse.io/calendly/jobs/8987108002",
-  "location": "Remote - US",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 3.0,
-   "office": 4.5
-  },
-  "evidence": [
-   {
-    "signal": "location field",
-    "text": "Remote - US",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "Willingness to travel to San Francisco multiple times per year for in-person collaboration and team meetings.",
-    "effect": "on_site"
-   },
-   {
-    "signal": "description",
-    "text": "Calendly uses the zip code of an employee's remote work location, or the onsite building location if hybrid, to determine which metropolitan pay range we use.",
-    "effect": "hybrid"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review."
   ],
   "source": "Greenhouse"
  },
@@ -4734,6 +4702,38 @@
   "unresolved": [
    "The listing contradicts itself about remote versus office work; needs review.",
    "Occasional office or in-person attendance is mentioned; confirm how often."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Staff Product Researcher, Strategy & Insights",
+  "company": "Calendly",
+  "url": "https://job-boards.greenhouse.io/calendly/jobs/8987108002",
+  "location": "Remote - US",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.0,
+   "office": 4.5
+  },
+  "evidence": [
+   {
+    "signal": "location field",
+    "text": "Remote - US",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "Willingness to travel to San Francisco multiple times per year for in-person collaboration and team meetings.",
+    "effect": "on_site"
+   },
+   {
+    "signal": "description",
+    "text": "Calendly uses the zip code of an employee's remote work location, or the onsite building location if hybrid, to determine which metropolitan pay range we use.",
+    "effect": "hybrid"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review."
   ],
   "source": "Greenhouse"
  },
