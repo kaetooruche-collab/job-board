@@ -1,8 +1,8 @@
-# Quality report, 2026-12-19T21:12+00:00
+# Quality report, 2026-12-20T04:51+00:00
 
 - Published: **1994**
 - Held back by a quality rule (not published): **6**
-- Warnings (published, but look): **60**
+- Warnings (published, but look): **58**
 
 ## Held back
 
@@ -20,7 +20,7 @@
 
 ## Warnings
 
-### eligibility-label-wider-than-job-locations (27)
+### eligibility-label-wider-than-job-locations (26)
 - Account Executive at Boomi : label='Singapore (Singapore), Malaysia' but the job's locations are ['Singapore'] (only ['Singapore'])
 - Senior Account Executive - Public Sector, Nordics  at Cohere: label='Nordics, Stockholm, Sweden' but the job's locations are ['Stockholm'] (only ['Sweden'])
 - Customer Success Manager, EMEA at IonQ: label='United States only' but the job's locations are ['Oxford, England, United Kingdom'] (only ['United Kingdom'])
@@ -41,20 +41,19 @@
 - Technical Support Engineer 2 at Twilio: label='EMEA, India, Bengaluru, Delhi' but location='Remote - India'
 - Head of People AI & Automation at AlphaSense: label='EMEA, United States' but location='Remote - United States'
 
-### eligibility-label-partly-unsupported (4)
+### eligibility-label-partly-unsupported (3)
 - Senior Exploration Geologist, Quebec (P.Geo. required) at KoBold Metals: not found in evidence: ['Botswana', 'Democratic Republic of the Congo', 'Finland', 'Namibia', 'Sweden']
 - Behavioral Threat Assessment Manager, Australia (Remote) at Concentric: not found in evidence: ['Singapore']
 - Strategic Account Executive (French Speaking) at n8n: not found in evidence: ['France']
-- APJ Communications Lead at Dropbox: not found in evidence: ['India', 'Singapore', 'South Korea']
 
 ## Shape of the feed
 
 ```
 count: 1994
-bySource: {'Ashby': 701, 'Greenhouse': 935, 'Lever': 258, 'Recruitee': 100}
-pctEligibilityUnclear: 17.4
+bySource: {'Ashby': 694, 'Greenhouse': 943, 'Lever': 259, 'Recruitee': 98}
+pctEligibilityUnclear: 17.1
 pctRemoteUnclear: 0.0
 pctWorldwide: 1.5
-pctEarlyCareer: 12.0
-pctSeniorPlus: 38.1
+pctEarlyCareer: 11.9
+pctSeniorPlus: 38.2
 ```
