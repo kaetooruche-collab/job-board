@@ -9,15 +9,6 @@
   "source": "Greenhouse"
  },
  {
-  "title": "Software Development Managers – US Remote Talent Network",
-  "company": "TransPerfect",
-  "url": "https://transperfect.com/o/software-development-managers-us-remote-talent-network",
-  "location": "Remote - United States",
-  "reason": "quality check: not-a-job-posting",
-  "detail": "Software Development Managers – US Remote Talent Network",
-  "source": "Recruitee"
- },
- {
   "title": "Senior Director, Emergency Cash Fundraising and GTM",
   "company": "GiveDirectly",
   "url": "https://job-boards.greenhouse.io/givedirectly/jobs/4762906005",
@@ -45,12 +36,59 @@
   "source": "Greenhouse"
  },
  {
+  "title": "Customer Service Agent (Bilingual in Spanish and English)",
+  "company": "Kafene",
+  "url": "https://jobs.ashbyhq.com/kafene/0e52bb90-ec35-47c2-924a-16dc042393c6",
+  "location": "Guatemala City",
+  "reason": "quality check: salary-looks-estimated",
+  "detail": "$8 per hour • Plus overtime; about $1,000 to $1,400 per month on average",
+  "source": "Ashby"
+ },
+ {
   "title": "Staff Product Manager, Core UX",
   "company": "MetaMask",
   "url": "https://job-boards.greenhouse.io/consensys/jobs/8399928",
   "location": "United States - Remote, EMEA - Remote",
   "reason": "quality check: eligibility-contradicts-exclusion",
   "detail": "label lists ['France', 'Germany', 'Italy'] but note says cannot hire there: The posting says it cannot hire in: France, Italy, Germany.",
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Vice President, Corporate Controller",
+  "company": "2U",
+  "url": "https://job-boards.greenhouse.io/2u/jobs/8962996002",
+  "location": "US Remote",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 7.5,
+   "office": 2.0
+  },
+  "evidence": [
+   {
+    "signal": "location field",
+    "text": "US Remote",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "Guiding a geographically distributed team, this leader champions a culture of accountability, innovation, and continuous improvement across the organization.",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "This role will be 100% remote, with a strong preference for someone who can work East Coast hours.",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "Free snacks and drinks in-office",
+    "effect": "on_site"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review.",
+   "The location field lists US Remote, but the listing does not confirm the role is remote there."
+  ],
   "source": "Greenhouse"
  },
  {
@@ -89,44 +127,6 @@
    "The listing contradicts itself about remote versus office work; needs review.",
    "Occasional office or in-person attendance is mentioned; confirm how often.",
    "The location field names a place but does not say the role is remote there; confirm whether applicants elsewhere are accepted."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Vice President, Corporate Controller",
-  "company": "2U",
-  "url": "https://job-boards.greenhouse.io/2u/jobs/8962996002",
-  "location": "US Remote",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 7.5,
-   "office": 2.0
-  },
-  "evidence": [
-   {
-    "signal": "location field",
-    "text": "US Remote",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "Guiding a geographically distributed team, this leader champions a culture of accountability, innovation, and continuous improvement across the organization.",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "This role will be 100% remote, with a strong preference for someone who can work East Coast hours.",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "Free snacks and drinks in-office",
-    "effect": "on_site"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review.",
-   "The location field lists US Remote, but the listing does not confirm the role is remote there."
   ],
   "source": "Greenhouse"
  },
@@ -215,6 +215,206 @@
   "unresolved": [
    "The listing contradicts itself about remote versus office work; needs review.",
    "The location field lists Remote - North America, but the listing does not confirm the role is remote there."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Affirm Bank Enterprise Risk Management Manager",
+  "company": "Affirm",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8234753003",
+  "location": "Remote US",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 7.5,
+   "office": 2.0
+  },
+  "evidence": [
+   {
+    "signal": "location field",
+    "text": "Remote US",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "#LI-Remote",
+    "effect": "remote (weak)"
+   },
+   {
+    "signal": "description",
+    "text": "Remote-first with flexibility built in",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "Affirm is proud to be a remote-first company.",
+    "effect": "remote"
+   }
+  ],
+  "unresolved": [
+   "Mentions in-person onboarding or training; confirm how long and whether the ongoing role is remote.",
+   "The listing contradicts itself about remote versus office work; needs review.",
+   "Occasional office or in-person attendance is mentioned; confirm how often.",
+   "The location field lists Remote US, but the listing does not confirm the role is remote there."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "BSA Compliance Manager - Affirm Bank",
+  "company": "Affirm",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8219408003",
+  "location": "Remote US",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 8.0,
+   "office": 3.0
+  },
+  "evidence": [
+   {
+    "signal": "location field",
+    "text": "Remote US",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "#LI-Remote",
+    "effect": "remote (weak)"
+   },
+   {
+    "signal": "description",
+    "text": "Affirm is proud to be a remote-first company!",
+    "effect": "remote"
+   },
+   {
+    "signal": "description (company-level wording, not counted)",
+    "text": "Affirmers in proximal roles have the flexibility to work remotely, but will occasionally be required to work out of their assigned Affirm office.",
+    "effect": "unclear"
+   }
+  ],
+  "unresolved": [
+   "Mentions in-person onboarding or training; confirm how long and whether the ongoing role is remote.",
+   "The listing contradicts itself about remote versus office work; needs review.",
+   "The listing only mentions remote work in general company terms; it does not confirm this role.",
+   "Occasional office or in-person attendance is mentioned; confirm how often.",
+   "The location field lists Remote US, but the listing does not confirm the role is remote there."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Compensation Analyst I, Early Career",
+  "company": "Affirm",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8200669003",
+  "location": "New York, New York, United States",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 4.0,
+   "office": 5.5
+  },
+  "evidence": [
+   {
+    "signal": "description",
+    "text": "You'll be paired with a mentor from your team and collaborate in person three days a week from our New York office.",
+    "effect": "on_site"
+   },
+   {
+    "signal": "description",
+    "text": "After your first year, you'll have the flexibility to remain hybrid, transition to remote work, or continue working from an office.",
+    "effect": "hybrid"
+   },
+   {
+    "signal": "description",
+    "text": "Remote-first with flexibility built in",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "Affirm is proud to be a remote-first company.",
+    "effect": "remote"
+   }
+  ],
+  "unresolved": [
+   "Mentions in-person onboarding or training; confirm how long and whether the ongoing role is remote.",
+   "The listing contradicts itself about remote versus office work; needs review.",
+   "The location field names a place but does not say the role is remote there; confirm whether applicants elsewhere are accepted."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Loan Funding & Servicing Operations Lead",
+  "company": "Affirm",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8237191003",
+  "location": "Remote US",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 8.0,
+   "office": 4.0
+  },
+  "evidence": [
+   {
+    "signal": "location field",
+    "text": "Remote US",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "#LI-Remote",
+    "effect": "remote (weak)"
+   },
+   {
+    "signal": "description",
+    "text": "Affirm is proud to be a remote-first company!",
+    "effect": "remote"
+   },
+   {
+    "signal": "description (company-level wording, not counted)",
+    "text": "Affirmers in proximal roles have the flexibility to work remotely, but will occasionally be required to work out of their assigned Affirm office.",
+    "effect": "unclear"
+   }
+  ],
+  "unresolved": [
+   "Mentions in-person onboarding or training; confirm how long and whether the ongoing role is remote.",
+   "The listing contradicts itself about remote versus office work; needs review.",
+   "The listing only mentions remote work in general company terms; it does not confirm this role.",
+   "Occasional office or in-person attendance is mentioned; confirm how often.",
+   "The location field lists Remote US, but the listing does not confirm the role is remote there."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Technical Account Manager I",
+  "company": "Affirm",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8227155003",
+  "location": "Remote Canada",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 9.0,
+   "office": 2.0
+  },
+  "evidence": [
+   {
+    "signal": "location field",
+    "text": "Remote Canada",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "Remote Canada.",
+    "effect": "remote (weak)"
+   },
+   {
+    "signal": "description",
+    "text": "This remote role is open only to candidates residing in Alberta, British Columbia, Manitoba, New Brunswick, Newfoundland and Labrador, Nova Scotia, Ontario, Prince Edwar…",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "Remote-first with flexibility built in",
+    "effect": "remote"
+   }
+  ],
+  "unresolved": [
+   "Mentions in-person onboarding or training; confirm how long and whether the ongoing role is remote.",
+   "The listing contradicts itself about remote versus office work; needs review.",
+   "Occasional office or in-person attendance is mentioned; confirm how often."
   ],
   "source": "Greenhouse"
  },
@@ -489,206 +689,6 @@
   "source": "Greenhouse"
  },
  {
-  "title": "Affirm Bank Enterprise Risk Management Manager",
-  "company": "Affirm",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8234753003",
-  "location": "Remote US",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 7.5,
-   "office": 2.0
-  },
-  "evidence": [
-   {
-    "signal": "location field",
-    "text": "Remote US",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "#LI-Remote",
-    "effect": "remote (weak)"
-   },
-   {
-    "signal": "description",
-    "text": "Remote-first with flexibility built in",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "Affirm is proud to be a remote-first company.",
-    "effect": "remote"
-   }
-  ],
-  "unresolved": [
-   "Mentions in-person onboarding or training; confirm how long and whether the ongoing role is remote.",
-   "The listing contradicts itself about remote versus office work; needs review.",
-   "Occasional office or in-person attendance is mentioned; confirm how often.",
-   "The location field lists Remote US, but the listing does not confirm the role is remote there."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "BSA Compliance Manager - Affirm Bank",
-  "company": "Affirm",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8219408003",
-  "location": "Remote US",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 8.0,
-   "office": 3.0
-  },
-  "evidence": [
-   {
-    "signal": "location field",
-    "text": "Remote US",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "#LI-Remote",
-    "effect": "remote (weak)"
-   },
-   {
-    "signal": "description",
-    "text": "Affirm is proud to be a remote-first company!",
-    "effect": "remote"
-   },
-   {
-    "signal": "description (company-level wording, not counted)",
-    "text": "Affirmers in proximal roles have the flexibility to work remotely, but will occasionally be required to work out of their assigned Affirm office.",
-    "effect": "unclear"
-   }
-  ],
-  "unresolved": [
-   "Mentions in-person onboarding or training; confirm how long and whether the ongoing role is remote.",
-   "The listing contradicts itself about remote versus office work; needs review.",
-   "The listing only mentions remote work in general company terms; it does not confirm this role.",
-   "Occasional office or in-person attendance is mentioned; confirm how often.",
-   "The location field lists Remote US, but the listing does not confirm the role is remote there."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Compensation Analyst I, Early Career",
-  "company": "Affirm",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8200669003",
-  "location": "New York, New York, United States",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 4.0,
-   "office": 5.5
-  },
-  "evidence": [
-   {
-    "signal": "description",
-    "text": "You'll be paired with a mentor from your team and collaborate in person three days a week from our New York office.",
-    "effect": "on_site"
-   },
-   {
-    "signal": "description",
-    "text": "After your first year, you'll have the flexibility to remain hybrid, transition to remote work, or continue working from an office.",
-    "effect": "hybrid"
-   },
-   {
-    "signal": "description",
-    "text": "Remote-first with flexibility built in",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "Affirm is proud to be a remote-first company.",
-    "effect": "remote"
-   }
-  ],
-  "unresolved": [
-   "Mentions in-person onboarding or training; confirm how long and whether the ongoing role is remote.",
-   "The listing contradicts itself about remote versus office work; needs review.",
-   "The location field names a place but does not say the role is remote there; confirm whether applicants elsewhere are accepted."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Loan Funding & Servicing Operations Lead",
-  "company": "Affirm",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8237191003",
-  "location": "Remote US",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 8.0,
-   "office": 4.0
-  },
-  "evidence": [
-   {
-    "signal": "location field",
-    "text": "Remote US",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "#LI-Remote",
-    "effect": "remote (weak)"
-   },
-   {
-    "signal": "description",
-    "text": "Affirm is proud to be a remote-first company!",
-    "effect": "remote"
-   },
-   {
-    "signal": "description (company-level wording, not counted)",
-    "text": "Affirmers in proximal roles have the flexibility to work remotely, but will occasionally be required to work out of their assigned Affirm office.",
-    "effect": "unclear"
-   }
-  ],
-  "unresolved": [
-   "Mentions in-person onboarding or training; confirm how long and whether the ongoing role is remote.",
-   "The listing contradicts itself about remote versus office work; needs review.",
-   "The listing only mentions remote work in general company terms; it does not confirm this role.",
-   "Occasional office or in-person attendance is mentioned; confirm how often.",
-   "The location field lists Remote US, but the listing does not confirm the role is remote there."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Technical Account Manager I",
-  "company": "Affirm",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8227155003",
-  "location": "Remote Canada",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 9.0,
-   "office": 2.0
-  },
-  "evidence": [
-   {
-    "signal": "location field",
-    "text": "Remote Canada",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "Remote Canada.",
-    "effect": "remote (weak)"
-   },
-   {
-    "signal": "description",
-    "text": "This remote role is open only to candidates residing in Alberta, British Columbia, Manitoba, New Brunswick, Newfoundland and Labrador, Nova Scotia, Ontario, Prince Edwar…",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "Remote-first with flexibility built in",
-    "effect": "remote"
-   }
-  ],
-  "unresolved": [
-   "Mentions in-person onboarding or training; confirm how long and whether the ongoing role is remote.",
-   "The listing contradicts itself about remote versus office work; needs review.",
-   "Occasional office or in-person attendance is mentioned; confirm how often."
-  ],
-  "source": "Greenhouse"
- },
- {
   "title": "Account Director, Corporate (Energy and Industrials)",
   "company": "AlphaSense",
   "url": "https://job-boards.greenhouse.io/alphasense/jobs/8980795002",
@@ -717,10 +717,10 @@
   "source": "Greenhouse"
  },
  {
-  "title": "Senior Support Specialist - Korean Speaker (Seoul/Bangkok)",
-  "company": "Agoda",
-  "url": "https://job-boards.greenhouse.io/agoda/jobs/8413128",
-  "location": "Seoul/Bangkok",
+  "title": "Sr. Corporate Communications Specialist",
+  "company": "Anaplan",
+  "url": "https://job-boards.greenhouse.io/anaplan/jobs/8967689002",
+  "location": "Bangalore, India",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.0,
@@ -729,52 +729,67 @@
   "evidence": [
    {
     "signal": "description",
-    "text": "Based in Bangkok/Seoul, this role is open to both local and international candidates, and we offer a relocation package to help the right person make Bangkok/Seoul home.",
-    "effect": "on_site"
+    "text": "2 days a week- Hybrid role from Gurugram/Mumbai/Bangalore office on 9:00am- 5:00pm IST shift time",
+    "effect": "hybrid"
    },
    {
     "signal": "description",
-    "text": "Based in or willing to relocate to Seoul/Bangkok",
-    "effect": "on_site"
-   },
-   {
-    "signal": "description",
-    "text": "Work from anywhere for up to 30 days per year",
+    "text": "3 days a week- Remote role from Gurugram/Mumbai/Bangalore on 2:00 PM",
     "effect": "remote"
    }
   ],
   "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review.",
-   "The location field and the description disagree about where applicants can be; check the employer's wording.",
-   "Eligibility wording conflicts inside the listing."
+   "The listing contradicts itself about remote versus office work; needs review."
   ],
   "source": "Greenhouse"
  },
  {
-  "title": "Manufacturing Operations Manager- Modular Data Centers",
-  "company": "Armada",
-  "url": "https://job-boards.greenhouse.io/armada/jobs/5491595008",
-  "location": "Ireland (Remote)",
+  "title": "Sr. Corporate Communications Specialist",
+  "company": "Anaplan",
+  "url": "https://job-boards.greenhouse.io/anaplan/jobs/8967684002",
+  "location": "Mumbai, India",
   "reason": "contradictory remote/office information",
   "scores": {
-   "remote": 6.0,
-   "office": 4.0
+   "remote": 3.0,
+   "office": 3.0
   },
   "evidence": [
    {
-    "signal": "location field",
-    "text": "Ireland (Remote)",
-    "effect": "remote"
-   },
-   {
     "signal": "description",
-    "text": "This role is remote-based in Dublin, Ireland.",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "#LI-Hybrid",
+    "text": "2 days a week- Hybrid role from Gurugram/Mumbai/Bangalore office on 9:00am- 5:00pm IST shift time",
     "effect": "hybrid"
+   },
+   {
+    "signal": "description",
+    "text": "3 days a week- Remote role from Gurugram/Mumbai/Bangalore on 2:00 PM",
+    "effect": "remote"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Sr. Corporate Communications Specialist",
+  "company": "Anaplan",
+  "url": "https://job-boards.greenhouse.io/anaplan/jobs/8967688002",
+  "location": "Gurugram, India",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.0,
+   "office": 3.0
+  },
+  "evidence": [
+   {
+    "signal": "description",
+    "text": "2 days a week- Hybrid role from Gurugram/Mumbai/Bangalore office on 9:00am- 5:00pm IST shift time",
+    "effect": "hybrid"
+   },
+   {
+    "signal": "description",
+    "text": "3 days a week- Remote role from Gurugram/Mumbai/Bangalore on 2:00 PM",
+    "effect": "remote"
    }
   ],
   "unresolved": [
@@ -897,6 +912,38 @@
   "source": "Greenhouse"
  },
  {
+  "title": "Manufacturing Operations Manager- Modular Data Centers",
+  "company": "Armada",
+  "url": "https://job-boards.greenhouse.io/armada/jobs/5491595008",
+  "location": "Ireland (Remote)",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 6.0,
+   "office": 4.0
+  },
+  "evidence": [
+   {
+    "signal": "location field",
+    "text": "Ireland (Remote)",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "This role is remote-based in Dublin, Ireland.",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "#LI-Hybrid",
+    "effect": "hybrid"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review."
+  ],
+  "source": "Greenhouse"
+ },
+ {
   "title": "Head of Global Campaigns",
   "company": "Asana",
   "url": "https://job-boards.greenhouse.io/asana/jobs/8447897",
@@ -934,10 +981,10 @@
   "source": "Greenhouse"
  },
  {
-  "title": "Sr. Corporate Communications Specialist",
-  "company": "Anaplan",
-  "url": "https://job-boards.greenhouse.io/anaplan/jobs/8967689002",
-  "location": "Bangalore, India",
+  "title": "Senior Support Specialist - Korean Speaker (Seoul/Bangkok)",
+  "company": "Agoda",
+  "url": "https://job-boards.greenhouse.io/agoda/jobs/8413128",
+  "location": "Seoul/Bangkok",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.0,
@@ -946,71 +993,24 @@
   "evidence": [
    {
     "signal": "description",
-    "text": "2 days a week- Hybrid role from Gurugram/Mumbai/Bangalore office on 9:00am- 5:00pm IST shift time",
-    "effect": "hybrid"
+    "text": "Based in Bangkok/Seoul, this role is open to both local and international candidates, and we offer a relocation package to help the right person make Bangkok/Seoul home.",
+    "effect": "on_site"
    },
    {
     "signal": "description",
-    "text": "3 days a week- Remote role from Gurugram/Mumbai/Bangalore on 2:00 PM",
+    "text": "Based in or willing to relocate to Seoul/Bangkok",
+    "effect": "on_site"
+   },
+   {
+    "signal": "description",
+    "text": "Work from anywhere for up to 30 days per year",
     "effect": "remote"
    }
   ],
   "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Sr. Corporate Communications Specialist",
-  "company": "Anaplan",
-  "url": "https://job-boards.greenhouse.io/anaplan/jobs/8967684002",
-  "location": "Mumbai, India",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 3.0,
-   "office": 3.0
-  },
-  "evidence": [
-   {
-    "signal": "description",
-    "text": "2 days a week- Hybrid role from Gurugram/Mumbai/Bangalore office on 9:00am- 5:00pm IST shift time",
-    "effect": "hybrid"
-   },
-   {
-    "signal": "description",
-    "text": "3 days a week- Remote role from Gurugram/Mumbai/Bangalore on 2:00 PM",
-    "effect": "remote"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Sr. Corporate Communications Specialist",
-  "company": "Anaplan",
-  "url": "https://job-boards.greenhouse.io/anaplan/jobs/8967688002",
-  "location": "Gurugram, India",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 3.0,
-   "office": 3.0
-  },
-  "evidence": [
-   {
-    "signal": "description",
-    "text": "2 days a week- Hybrid role from Gurugram/Mumbai/Bangalore office on 9:00am- 5:00pm IST shift time",
-    "effect": "hybrid"
-   },
-   {
-    "signal": "description",
-    "text": "3 days a week- Remote role from Gurugram/Mumbai/Bangalore on 2:00 PM",
-    "effect": "remote"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review."
+   "The listing contradicts itself about remote versus office work; needs review.",
+   "The location field and the description disagree about where applicants can be; check the employer's wording.",
+   "Eligibility wording conflicts inside the listing."
   ],
   "source": "Greenhouse"
  },
@@ -1052,6 +1052,45 @@
   "source": "Greenhouse"
  },
  {
+  "title": "Event Manager, Axios Local Connect",
+  "company": "Axios",
+  "url": "https://job-boards.greenhouse.io/axios/jobs/8439107",
+  "location": "Remote",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 4.3,
+   "office": 4.0
+  },
+  "evidence": [
+   {
+    "signal": "location field",
+    "text": "Remote",
+    "effect": "remote"
+   },
+   {
+    "signal": "description (occasional attendance)",
+    "text": "You will be the on-site lead driving operations, managing local vendor barters, facilitating local sales conversations, and ensuring every gathering feels like the newsl…",
+    "effect": "occasional"
+   },
+   {
+    "signal": "description",
+    "text": "Editorial Coordination: Coordinate on-site presence with local Axios reporters and manage brief welcome remarks and potential 10-minute fireside chats.",
+    "effect": "on_site"
+   },
+   {
+    "signal": "description",
+    "text": "On-Site Competency: High autonomy and comfort acting as the sole leader on-site-handling check-in technology, venue staff, sponsors, and attendees simultaneously.",
+    "effect": "on_site"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review.",
+   "Occasional office or in-person attendance is mentioned; confirm how often.",
+   "The listing does not state where applicants must live or be authorised to work."
+  ],
+  "source": "Greenhouse"
+ },
+ {
   "title": "Community & Events Manager (SEA)",
   "company": "Binance",
   "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5025838101",
@@ -1086,6 +1125,38 @@
   "unresolved": [
    "The listing contradicts itself about remote versus office work; needs review.",
    "The location field names a place but does not say the role is remote there; confirm whether applicants elsewhere are accepted."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Commercial Account Executive",
+  "company": "Boomi ",
+  "url": "https://job-boards.greenhouse.io/boomilp/jobs/6266087004",
+  "location": "Singapore",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 4.0,
+   "office": 2.0
+  },
+  "evidence": [
+   {
+    "signal": "description",
+    "text": "This is a remote role based in Singapore, with regular travel to meet customers and partners.",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "Confidence leading onsite meetings with C-level and senior technology stakeholders",
+    "effect": "on_site"
+   },
+   {
+    "signal": "description",
+    "text": "The self-direction to run a territory independently and remotely, with the discipline to plan customer travel efficiently",
+    "effect": "remote (weak)"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review."
   ],
   "source": "Greenhouse"
  },
@@ -4628,30 +4699,25 @@
   "source": "Greenhouse"
  },
  {
-  "title": "Commercial Account Executive",
-  "company": "Boomi ",
-  "url": "https://job-boards.greenhouse.io/boomilp/jobs/6266087004",
-  "location": "Singapore",
+  "title": "Bilingual Customer Content Specialist",
+  "company": "Cision",
+  "url": "https://job-boards.eu.greenhouse.io/cision/jobs/5082076101",
+  "location": "Remote - Canada",
   "reason": "contradictory remote/office information",
   "scores": {
-   "remote": 4.0,
-   "office": 2.0
+   "remote": 3.0,
+   "office": 3.0
   },
   "evidence": [
    {
-    "signal": "description",
-    "text": "This is a remote role based in Singapore, with regular travel to meet customers and partners.",
+    "signal": "location field",
+    "text": "Remote - Canada",
     "effect": "remote"
    },
    {
     "signal": "description",
-    "text": "Confidence leading onsite meetings with C-level and senior technology stakeholders",
-    "effect": "on_site"
-   },
-   {
-    "signal": "description",
-    "text": "The self-direction to run a territory independently and remotely, with the discipline to plan customer travel efficiently",
-    "effect": "remote (weak)"
+    "text": "Hybrid work model based on performance and career progression",
+    "effect": "hybrid"
    }
   ],
   "unresolved": [
@@ -4660,39 +4726,41 @@
   "source": "Greenhouse"
  },
  {
-  "title": "Senior Manager, Learning Programs & Training Delivery",
-  "company": "Chime",
-  "url": "https://boards.greenhouse.io/chime/jobs/8975337002?gh_jid=8975337002",
-  "location": "Remote, USA",
+  "title": "Field Marketing Manager",
+  "company": "Cision",
+  "url": "https://job-boards.eu.greenhouse.io/cision/jobs/5016490101",
+  "location": "Remote - USA",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.5,
-   "office": 6.0
+   "office": 3.0
   },
   "evidence": [
    {
     "signal": "location field",
-    "text": "Remote, USA",
+    "text": "Remote - USA",
     "effect": "remote"
    },
    {
-    "signal": "description",
-    "text": "#LI-Remote #LI-AM1",
-    "effect": "remote (weak)"
+    "signal": "description (occasional attendance)",
+    "text": "It also requires effective communication in person and through digital channels, occasional movement within the workspace, and handling of light materials (typically und…",
+    "effect": "occasional"
    },
    {
     "signal": "description",
-    "text": "🏢 Our in-office work policy is designed to keep you connected",
-    "effect": "on_site"
-   },
-   {
-    "signal": "description",
-    "text": "with four days a week in the office and Fridays from home for those near one of our offices, plus team and company-wide events depending on location.",
+    "text": "It may be performed in an office, remote, or hybrid work environment, depending on business needs and applicable work arrangements.",
     "effect": "hybrid"
+   },
+   {
+    "signal": "description",
+    "text": "Remote USA Pay Range",
+    "effect": "remote (weak)"
    }
   ],
   "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review."
+   "The listing contradicts itself about remote versus office work; needs review.",
+   "Occasional office or in-person attendance is mentioned; confirm how often.",
+   "The location field lists Remote - USA, but the listing does not confirm the role is remote there."
   ],
   "source": "Greenhouse"
  },
@@ -4734,100 +4802,34 @@
   "source": "Greenhouse"
  },
  {
-  "title": "(2028 Bachelor's/Master's graduates) Economics Consulting Analyst/Associate Intern (Summer 2027)",
-  "company": "Charles River Associates",
-  "url": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/8413002",
-  "location": "Toronto, ON, Canada",
+  "title": "Security Governance, Risk and Compliance (GRC) Manager",
+  "company": "Canonical",
+  "url": "https://job-boards.greenhouse.io/canonical/jobs/8352284",
+  "location": "Home based - EMEA; Office Based - London, UK",
   "reason": "contradictory remote/office information",
   "scores": {
-   "remote": 3.0,
-   "office": 3.5
-  },
-  "evidence": [
-   {
-    "signal": "description",
-    "text": "At the same time, we realize that individuals realize a range of benefits when working from home periodically.",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "We currently ask that individuals spend 4 days a week working in the office, with specific days determined in coordination with your practice or team.",
-    "effect": "on_site"
-   },
-   {
-    "signal": "description",
-    "text": "and commuter benefits.",
-    "effect": "on_site"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review.",
-   "The location field names a place but does not say the role is remote there; confirm whether applicants elsewhere are accepted."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Development & Strategic Growth Fellow",
-  "company": "Climate Corps",
-  "url": "https://job-boards.greenhouse.io/cc/jobs/5507738008",
-  "location": "2705 E Burnside St, Portland, OR 97214 (Remote, Local Area Only)",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 4.0,
-   "office": 4.0
+   "remote": 3.5,
+   "office": 5.5
   },
   "evidence": [
    {
     "signal": "location field",
-    "text": "2705 E Burnside St, Portland, OR 97214 (Remote, Local Area Only)",
-    "effect": "remote"
+    "text": "Home based - EMEA; Office Based - London, UK",
+    "effect": "on_site"
    },
    {
-    "signal": "description",
-    "text": "Location Type: Primarily Remote",
-    "effect": "remote (weak)"
+    "signal": "location field",
+    "text": "Home based - EMEA; Office Based - London, UK",
+    "effect": "remote"
    },
    {
     "signal": "description (mixed office and remote wording)",
-    "text": "This is a primarily remote position with the expectation of onsite work 2-3 days per month.",
+    "text": "fully remote (home-based), with the option to work from our London office.",
     "effect": "remote (weak)"
    },
    {
     "signal": "description",
-    "text": "This is a primarily remote position with the expectation of onsite work 2-3 days per month.",
-    "effect": "on_site"
-   }
-  ],
-  "unresolved": [
-   "Applicants must live near an office; confirm whether office attendance is expected.",
-   "The listing contradicts itself about remote versus office work; needs review."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Sr. Manager, NERC & Regulatory Compliance",
-  "company": "Clēnera, LLC",
-  "url": "https://job-boards.greenhouse.io/clenera/jobs/5315033007",
-  "location": "Boise, Idaho, United States; Remote",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 3.0,
-   "office": 3.0
-  },
-  "evidence": [
-   {
-    "signal": "location field",
-    "text": "Boise, Idaho, United States; Remote",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "Strong preference for this role to be based in Boise, so priority will be given to those candidates in the Boise area or willing to relocate to the Boise area.",
-    "effect": "on_site"
-   },
-   {
-    "signal": "description",
-    "text": "Relocation Packages Negotiable",
+    "text": "fully remote (home-based), with the option to work from our London office.",
     "effect": "on_site"
    }
   ],

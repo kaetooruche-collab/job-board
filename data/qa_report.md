@@ -1,8 +1,8 @@
-# Quality report, 2026-12-20T04:51+00:00
+# Quality report, 2026-12-20T12:01+00:00
 
 - Published: **1994**
 - Held back by a quality rule (not published): **6**
-- Warnings (published, but look): **58**
+- Warnings (published, but look): **60**
 
 ## Held back
 
@@ -12,34 +12,34 @@
 - Product Designer, Money at MetaMask: label lists ['France', 'Germany', 'Italy'] but note says cannot hire there: The posting says it cannot hire in: France, Italy, Germany.
 - Staff Product Manager, Core UX at MetaMask: label lists ['France', 'Germany', 'Italy'] but note says cannot hire there: The posting says it cannot hire in: France, Italy, Germany.
 
-### not-a-job-posting (1)
-- Software Development Managers – US Remote Talent Network at TransPerfect: Software Development Managers – US Remote Talent Network
-
 ### eligibility-label-unsupported (1)
 - Senior Director, Emergency Cash Fundraising and GTM at GiveDirectly: label=['Cameroon', 'Canada', 'Colombia', 'Germany', 'Ghana', 'Kenya', 'Malawi', 'Mozambique', 'Nigeria', 'Poland', 'Portugal', 'Rwanda', 'South Africa', 'Spain', 'Turkey', 'Uganda', 'United Kingdom', 'United States'] but nothing in the location or evidence names them
 
+### salary-looks-estimated (1)
+- Customer Service Agent (Bilingual in Spanish and English) at Kafene: $8 per hour • Plus overtime; about $1,000 to $1,400 per month on average
+
 ## Warnings
 
-### eligibility-label-wider-than-job-locations (26)
+### eligibility-label-wider-than-job-locations (28)
 - Account Executive at Boomi : label='Singapore (Singapore), Malaysia' but the job's locations are ['Singapore'] (only ['Singapore'])
 - Senior Account Executive - Public Sector, Nordics  at Cohere: label='Nordics, Stockholm, Sweden' but the job's locations are ['Stockholm'] (only ['Sweden'])
-- Customer Success Manager, EMEA at IonQ: label='United States only' but the job's locations are ['Oxford, England, United Kingdom'] (only ['United Kingdom'])
 - Puerto Rico Remote Financial Translator (English-Spanish) at TransPerfect: label='United States, Puerto Rico' but the job's locations are ['San Juan (United States)'] (only ['United States'])
 - Director, Internationalization Engineering at Nex: label='United States, Seattle, California, Hong Kong' but the job's locations are ['United States'] (only ['United States'])
+- APAC Performance Marketer at ElevenLabs: label='APAC, Singapore' but the job's locations are ['Singapore'] (only ['Singapore'])
 
-### pay-in-posting-but-card-says-not-stated (22)
+### pay-in-posting-but-card-says-not-stated (20)
 - Business Operations Lead at ŌURA: $179,000 - $210,000
 - Software Engineer at Resend: $140,000 - $200,000
 - Software Engineer at Resend: $140,000 - $200,000
 - Security Engineer, Platform at Resend: $140,000 - $160,000
 - Security Engineer, Platform at Resend: $140,000 - $160,000
 
-### region-label-wider-than-location (7)
+### region-label-wider-than-location (9)
 - Benefits Manager, North America  at Valtech: label='Europe, Canada, Ontario' but location='Canada - Remote'
+- Recruiter, GTM at Rescale: label='EMEA, United States, Japan' but location='Remote (United States)'
 - Senior Product Manager, Authentication at GitLab: label='European Union, United Kingdom' but location='Remote, United Kingdom'
 - Senior Software Engineer at Doximity: label='South America, United States, Canada' but location='San Francisco, CA or Remote (U.S.)'
 - Technical Support Engineer 2 at Twilio: label='EMEA, India, Bengaluru, Delhi' but location='Remote - India'
-- Head of People AI & Automation at AlphaSense: label='EMEA, United States' but location='Remote - United States'
 
 ### eligibility-label-partly-unsupported (3)
 - Senior Exploration Geologist, Quebec (P.Geo. required) at KoBold Metals: not found in evidence: ['Botswana', 'Democratic Republic of the Congo', 'Finland', 'Namibia', 'Sweden']
@@ -50,10 +50,10 @@
 
 ```
 count: 1994
-bySource: {'Ashby': 694, 'Greenhouse': 943, 'Lever': 259, 'Recruitee': 98}
-pctEligibilityUnclear: 17.1
+bySource: {'Ashby': 736, 'Greenhouse': 894, 'Lever': 273, 'Recruitee': 91}
+pctEligibilityUnclear: 19.7
 pctRemoteUnclear: 0.0
 pctWorldwide: 1.5
-pctEarlyCareer: 11.9
-pctSeniorPlus: 38.2
+pctEarlyCareer: 13.1
+pctSeniorPlus: 37.9
 ```
