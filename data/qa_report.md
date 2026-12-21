@@ -1,8 +1,8 @@
-# Quality report, 2026-12-21T05:26+00:00
+# Quality report, 2026-12-21T07:37+00:00
 
-- Published: **1993**
-- Held back by a quality rule (not published): **7**
-- Warnings (published, but look): **59**
+- Published: **1994**
+- Held back by a quality rule (not published): **6**
+- Warnings (published, but look): **64**
 
 ## Held back
 
@@ -12,9 +12,6 @@
 - Product Designer, Money at MetaMask: label lists ['France', 'Germany', 'Italy'] but note says cannot hire there: The posting says it cannot hire in: France, Italy, Germany.
 - Staff Product Manager, Core UX at MetaMask: label lists ['France', 'Germany', 'Italy'] but note says cannot hire there: The posting says it cannot hire in: France, Italy, Germany.
 
-### not-a-job-posting (1)
-- Software Development Managers – US Remote Talent Network at TransPerfect: Software Development Managers – US Remote Talent Network
-
 ### eligibility-label-unsupported (1)
 - Senior Director, Emergency Cash Fundraising and GTM at GiveDirectly: label=['Cameroon', 'Canada', 'Colombia', 'Germany', 'Ghana', 'Kenya', 'Malawi', 'Mozambique', 'Nigeria', 'Poland', 'Portugal', 'Rwanda', 'South Africa', 'Spain', 'Turkey', 'Uganda', 'United Kingdom', 'United States'] but nothing in the location or evidence names them
 
@@ -23,14 +20,14 @@
 
 ## Warnings
 
-### eligibility-label-wider-than-job-locations (28)
+### eligibility-label-wider-than-job-locations (32)
 - Account Executive at Boomi : label='Singapore (Singapore), Malaysia' but the job's locations are ['Singapore'] (only ['Singapore'])
 - Senior Account Executive - Public Sector, Nordics  at Cohere: label='Nordics, Stockholm, Sweden' but the job's locations are ['Stockholm'] (only ['Sweden'])
 - Puerto Rico Remote Financial Translator (English-Spanish) at TransPerfect: label='United States, Puerto Rico' but the job's locations are ['San Juan (United States)'] (only ['United States'])
 - Director, Internationalization Engineering at Nex: label='United States, Seattle, California, Hong Kong' but the job's locations are ['United States'] (only ['United States'])
 - APAC Performance Marketer at ElevenLabs: label='APAC, Singapore' but the job's locations are ['Singapore'] (only ['Singapore'])
 
-### pay-in-posting-but-card-says-not-stated (20)
+### pay-in-posting-but-card-says-not-stated (21)
 - Business Operations Lead at ŌURA: $179,000 - $210,000
 - Software Engineer at Resend: $140,000 - $200,000
 - Software Engineer at Resend: $140,000 - $200,000
@@ -52,11 +49,11 @@
 ## Shape of the feed
 
 ```
-count: 1993
-bySource: {'Ashby': 738, 'Greenhouse': 912, 'Lever': 252, 'Recruitee': 91}
-pctEligibilityUnclear: 19.2
+count: 1994
+bySource: {'Lever': 271, 'Greenhouse': 900, 'Ashby': 732, 'Recruitee': 91}
+pctEligibilityUnclear: 19.1
 pctRemoteUnclear: 0.0
 pctWorldwide: 1.4
-pctEarlyCareer: 12.9
+pctEarlyCareer: 13.0
 pctSeniorPlus: 38.0
 ```
