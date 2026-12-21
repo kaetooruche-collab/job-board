@@ -1048,7 +1048,9 @@ def assess_employment_type(title, declared, description):
     # "Permanent, full-time employee (this is not a contractor position)" is not a contract (Webflow, audit 30 Nov 2026)
     # "from outbound prospecting to signed contract", "negotiate pricing, terms and contracts" are sales duties, not the
     # kind of job (Ema Enterprise Account Executive, Monday audit 21 Dec 2026)
-    blob_c = re.sub(r"\b(?:signed|signing|negotiat\w+|execut\w+|review\w*|draft\w*)\b[^.;]{0,60}?\bcontracts?\b|\bto\s+(?:a\s+)?contract\b|\bcontracts?\s+(?:terms|negotiations?|renewals?|value|signature|cycle)\b", " ", blob)
+    # (only the description is cleaned: a declared "Contract" next to a title such as "Reviewer" must stay)
+    desc_c = re.sub(r"\b(?:signed|signing|negotiat\w+|execut\w+|review\w*|draft\w*)\b[^.;]{0,60}?\bcontracts?\b|\bto\s+(?:a\s+)?contract\b|\bcontracts?\s+(?:terms|negotiations?|renewals?|value|signature|cycle)\b|\bcontract(?:ing)?\s+signing\b|\bnegotiation and contracting\b", " ", clean_text(description)[:1500].lower())
+    blob_c = " ".join([title or "", declared or "", desc_c]).lower()
     if re.search(r"\bcontract(or)?\b|\bfixed[- ]term\b", re.sub(r"\b(?:not|never|no)\s+(?:an?\s+)?(?:independent\s+)?contract(?:or)?\b", " ", blob_c)):
         out.append("Contract")
     if re.search(r"\bpart[- ]time\b", blob):
