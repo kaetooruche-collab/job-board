@@ -62,7 +62,7 @@
 | 2026-12-26 | w52-p2 | ready | carousel | tiktok facebook | Applying, but no replies? | yes |  |
 | 2026-12-28 | w52-p3 | ready | carousel | tiktok facebook | Your CV: 3 checks first | yes |  |
 | 2026-12-30 | w52-p4 | ready | carousel | tiktok facebook | Customer support CV line | yes |  |
-| 2026-12-31 | w53-p1 | ready | carousel | tiktok facebook | Reset your CV: three steps |  |  |
+| 2026-12-31 | w53-p1 | ready | carousel | tiktok facebook | Make your CV easy to read |  |  |
 | 2027-01-02 | w53-p2 | ready | carousel | tiktok facebook | Virtual assistant CV line |  |  |
-| 2027-01-04 | w53-p3 | ready | carousel | tiktok facebook | Remote jobs open in India |  |  |
-| 2027-01-06 | w53-p4 | ready | carousel | tiktok facebook | A real job never costs money |  |  |
+| 2027-01-04 | w53-p3 | ready | carousel | tiktok facebook | Remote jobs open in Poland |  |  |
+| 2027-01-06 | w53-p4 | ready | carousel | tiktok facebook | A real job doesn't ask you to pay |  |  |
