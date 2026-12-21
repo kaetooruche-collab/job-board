@@ -568,6 +568,9 @@ US_CLEARANCE_RE = re.compile(
 OPTIONAL_REQ_RE = re.compile(r"\b(?:preferred|a plus|nice[- ]to[- ]have|bonus|ideally|desirable|advantage)\b", re.I)
 
 
+OTHER_FUNCTION_RE = re.compile(r"\bfor\s+(?:(?:remote|all|our)\s+)?(technical|engineering|software|sales|marketing|product|design|legal|finance|clinical|medical)\s+(?:positions?|roles?|jobs?)\b", re.I)
+
+
 def _label_for(places_countries, regions, worldwide, tz, home_countries=()):
     if worldwide:
         return "Worldwide"
@@ -613,6 +616,10 @@ def _us_states_listed(g, text):
 def assess_eligibility(title, location, description, remote_evidence=False, remote_feed=False, remote_hint=False):
     g = geo()
     loc = location or ""
+    # "Remote-United-States" (Acquia) is "Remote - United States": hyphens that join words with no spaces hid the country and
+    # the card said "Eligibility unclear" (Monday audit 21 Dec 2026)
+    loc = re.sub(r"(?i)\bremote-(?=[A-Za-z])", "Remote - ", loc)
+    loc = re.sub(r"(?<=[A-Za-z])-(?=[A-Z][a-z])", " ", loc)
     text = clean_text(description)
     sents = split_sentences(text)
     ev = []
@@ -649,10 +656,21 @@ def assess_eligibility(title, location, description, remote_evidence=False, remo
 
     desc_ww, desc_places, tz_hit = [], [], None
     excluded_places = []
+    skip_next_applicants = False
     has_pay_ctx = bool(re.search(r"\b(?:salary|pay)\s+(?:range|information)|estimated pay|pay ranges?|compensation (?:range|band)|base (?:salary|pay)", text, re.I))
     for s in sents:
         # a pay-table heading such as "Canadian employees (any location):" is not worldwide wording (Mercury, 25 Nov 2026)
         if has_pay_ctx and re.search(r"\b(?:employees|candidates|hires|residents)\s*\((?:any|all)\s+locations?\)", s, re.I):
+            continue
+        # "For remote technical positions located in Canada, we are only able to hire individuals who reside in Ontario"
+        # is about technical roles; a customer service role does not inherit it (Kin, Monday audit 21 Dec 2026)
+        if skip_next_applicants and re.match(r"\s*(?:applicants|candidates)\b", s, re.I):
+            skip_next_applicants = False
+            continue
+        skip_next_applicants = False
+        mfn = OTHER_FUNCTION_RE.search(s)
+        if mfn and mfn.group(1).lower() not in (title or "").lower():
+            skip_next_applicants = True
             continue
         if WORLDWIDE_DESC.search(s) and APPLICANT_CONTEXT.search(s) and not ANYWHERE_IN_PLACE_RE.search(s):
             m = WORLDWIDE_DESC.search(s)
@@ -718,6 +736,11 @@ def assess_eligibility(title, location, description, remote_evidence=False, remo
         loc_raw = {p["raw"].lower() for p in spec_loc}
 
         def _explains_list(sent, ps):
+            # "Fully Remote (Latin America)" over a field listing ten Latin American countries is the same statement twice
+            # (Pragmatike, Monday audit 21 Dec 2026)
+            if len(spec_loc) >= 3 and all(q["kind"] == "country" for q in spec_loc) and \
+                    any(p["kind"] == "region" and loc_countries <= set(g.regions[p["name"]]["members"]) for p in ps):
+                return True
             return bool(WIDE_REGION_RE.search(sent)) or any(
                 (p["kind"] == "country" and p["name"] in loc_countries) or (p["kind"] in ("city", "state") and p["raw"].lower() in loc_raw)
                 for p in ps)
@@ -1023,7 +1046,10 @@ def assess_employment_type(title, declared, description):
     if re.search(r"\bfreelance|\bfreelancer\b", blob):
         out.append("Freelance")
     # "Permanent, full-time employee (this is not a contractor position)" is not a contract (Webflow, audit 30 Nov 2026)
-    if re.search(r"\bcontract(or)?\b|\bfixed[- ]term\b", re.sub(r"\b(?:not|never|no)\s+(?:an?\s+)?(?:independent\s+)?contract(?:or)?\b", " ", blob)):
+    # "from outbound prospecting to signed contract", "negotiate pricing, terms and contracts" are sales duties, not the
+    # kind of job (Ema Enterprise Account Executive, Monday audit 21 Dec 2026)
+    blob_c = re.sub(r"\b(?:signed|signing|negotiat\w+|execut\w+|review\w*|draft\w*)\b[^.;]{0,60}?\bcontracts?\b|\bto\s+(?:a\s+)?contract\b|\bcontracts?\s+(?:terms|negotiations?|renewals?|value|signature|cycle)\b", " ", blob)
+    if re.search(r"\bcontract(or)?\b|\bfixed[- ]term\b", re.sub(r"\b(?:not|never|no)\s+(?:an?\s+)?(?:independent\s+)?contract(?:or)?\b", " ", blob_c)):
         out.append("Contract")
     if re.search(r"\bpart[- ]time\b", blob):
         out.append("Part-time")
