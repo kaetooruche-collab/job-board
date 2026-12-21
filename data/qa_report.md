@@ -1,8 +1,8 @@
-# Quality report, 2026-12-21T07:37+00:00
+# Quality report, 2026-12-21T14:59+00:00
 
 - Published: **1994**
 - Held back by a quality rule (not published): **6**
-- Warnings (published, but look): **64**
+- Warnings (published, but look): **65**
 
 ## Held back
 
@@ -27,7 +27,7 @@
 - Director, Internationalization Engineering at Nex: label='United States, Seattle, California, Hong Kong' but the job's locations are ['United States'] (only ['United States'])
 - APAC Performance Marketer at ElevenLabs: label='APAC, Singapore' but the job's locations are ['Singapore'] (only ['Singapore'])
 
-### pay-in-posting-but-card-says-not-stated (21)
+### pay-in-posting-but-card-says-not-stated (22)
 - Business Operations Lead at ŌURA: $179,000 - $210,000
 - Software Engineer at Resend: $140,000 - $200,000
 - Software Engineer at Resend: $140,000 - $200,000
@@ -50,10 +50,10 @@
 
 ```
 count: 1994
-bySource: {'Lever': 271, 'Greenhouse': 900, 'Ashby': 732, 'Recruitee': 91}
-pctEligibilityUnclear: 19.1
+bySource: {'Ashby': 726, 'Greenhouse': 901, 'Lever': 276, 'Recruitee': 91}
+pctEligibilityUnclear: 19.3
 pctRemoteUnclear: 0.0
 pctWorldwide: 1.4
 pctEarlyCareer: 13.0
-pctSeniorPlus: 38.0
+pctSeniorPlus: 38.2
 ```
