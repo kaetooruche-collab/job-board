@@ -1,77 +1,118 @@
 {
   "post": "w51-p5",
-  "rendered_at": "2026-12-07 06:52 UTC",
+  "rendered_at": "2026-12-21 07:44 UTC",
   "stats": {
-    "measured_at": "2026-12-07 06:52 UTC",
-    "measured_on": "2026-12-07",
-    "jobs": 1987,
-    "companies": 359,
-    "posted_last_7_days": 871,
-    "worldwide": 36,
-    "region_wide": 50,
-    "open_to_audience_regions": 86,
-    "location_not_specified": 315,
-    "named_countries": 1579,
-    "single_country": 1268,
-    "us_only": 351,
-    "us_only_pct": 17.7,
-    "single_country_pct": 64,
-    "pay_stated": 898,
-    "entry_or_junior": 211,
-    "worldwide_on_board": 36,
+    "measured_at": "2026-12-21 07:44 UTC",
+    "measured_on": "2026-12-21",
+    "jobs": 1993,
+    "companies": 394,
+    "posted_last_7_days": 844,
+    "worldwide": 28,
+    "region_wide": 69,
+    "open_to_audience_regions": 97,
+    "location_not_specified": 382,
+    "named_countries": 1504,
+    "single_country": 1160,
+    "us_only": 287,
+    "top_countries": {
+      "United States": 518,
+      "Canada": 238,
+      "United Kingdom": 161,
+      "India": 76,
+      "Germany": 64,
+      "Spain": 60,
+      "Poland": 44,
+      "Ireland": 42,
+      "Mexico": 41,
+      "Netherlands": 36,
+      "Colombia": 30,
+      "Brazil": 30
+    },
+    "us_only_pct": 14.4,
+    "single_country_pct": 58,
+    "pay_stated": 810,
+    "entry_or_junior": 258,
+    "worldwide_on_board": 28,
     "worldwide_note": "counted only roles whose employer data confirms no country limit (verify_source.py)",
-    "other_eligibility": 7
+    "other_eligibility": 10
   },
   "jobs": [
     {
-      "id": "jbdde9a32e1",
-      "title": "Sales Intern, Italian",
-      "company": "Clera",
-      "apply_from": "Europe",
-      "postedAt": "2026-12-05T21:31:37.777000+00:00",
-      "salaryText": "\u20ac24K - \u20ac26K",
-      "sourceUrl": "https://jobs.ashbyhq.com/Clera/0ce6aef7-25db-4bac-805b-9dea4c6d64cc",
-      "source_check": {
-        "checked_on": "2026-12-07",
-        "ok": true,
-        "label": "Europe",
-        "locations": [
-          "remote"
-        ]
-      }
-    },
-    {
-      "id": "jbc35e94532",
-      "title": "Java Engineer II",
-      "company": "Lean TECHniques",
-      "apply_from": "Worldwide",
-      "postedAt": "2026-12-04T18:11:43.577000+00:00",
-      "salaryText": "$90K - $110K",
-      "sourceUrl": "https://jobs.ashbyhq.com/leantechniques/8289b496-1779-4599-b100-df0e447e08a8",
-      "source_check": {
-        "checked_on": "2026-12-07",
-        "ok": true,
-        "label": "Worldwide",
-        "locations": [
-          "Remote"
-        ]
-      }
-    },
-    {
-      "id": "j8ee0f2a50e",
-      "title": "Product Counsel, Tokenization & Digital Assets",
-      "company": "Alpaca",
-      "apply_from": "Americas",
-      "postedAt": "2026-12-03T20:06:09-05:00",
+      "id": "j441f9e6882",
+      "title": "Senior Sales Engineer - Majors (Germany)",
+      "company": "Datadog",
+      "apply_from": "Germany",
+      "postedAt": "2026-12-16T11:29:27-05:00",
       "salaryText": null,
-      "sourceUrl": "https://job-boards.greenhouse.io/alpaca/jobs/6280466004",
+      "sourceUrl": "https://job-boards.greenhouse.io/datadog/jobs/8487835",
       "source_check": {
-        "checked_on": "2026-12-07",
+        "checked_on": "2026-12-21",
         "ok": true,
-        "label": "Americas",
+        "label": "Germany",
         "locations": [
-          "Remote - Americas"
+          "Germany, Remote"
         ]
+      },
+      "check": {
+        "checked_open_on": "2026-12-21",
+        "ok": true,
+        "http": 200,
+        "final_url": "https://careers.datadoghq.com/detail/8487835/?gh_jid=8487835",
+        "title_found": "5/5 title words",
+        "closed_wording": null,
+        "contradiction": null
+      }
+    },
+    {
+      "id": "jf158f2fd61",
+      "title": "Senior Software Engineer, DOM LWS",
+      "company": "Mozilla",
+      "apply_from": "Germany",
+      "postedAt": "2026-12-15T18:40:28-05:00",
+      "salaryText": "EUR 68,250–91,000",
+      "sourceUrl": "https://job-boards.greenhouse.io/mozilla/jobs/8490056",
+      "source_check": {
+        "checked_on": "2026-12-21",
+        "ok": true,
+        "label": "Germany",
+        "locations": [
+          "Remote Germany"
+        ]
+      },
+      "check": {
+        "checked_open_on": "2026-12-21",
+        "ok": true,
+        "http": 200,
+        "final_url": "https://job-boards.greenhouse.io/mozilla/jobs/8490056",
+        "title_found": "5/5 title words",
+        "closed_wording": null,
+        "contradiction": null
+      }
+    },
+    {
+      "id": "j32e582e080",
+      "title": "SE Manager Enterprise",
+      "company": "Everpure",
+      "apply_from": "Germany",
+      "postedAt": "2026-12-14T06:29:31-05:00",
+      "salaryText": null,
+      "sourceUrl": "https://job-boards.greenhouse.io/purestorage/jobs/8484106",
+      "source_check": {
+        "checked_on": "2026-12-21",
+        "ok": true,
+        "label": "Germany",
+        "locations": [
+          "Remote, Germany"
+        ]
+      },
+      "check": {
+        "checked_open_on": "2026-12-21",
+        "ok": true,
+        "http": 200,
+        "final_url": "https://job-boards.greenhouse.io/purestorage/jobs/8484106",
+        "title_found": "2/2 title words",
+        "closed_wording": null,
+        "contradiction": null
       }
     }
   ]
