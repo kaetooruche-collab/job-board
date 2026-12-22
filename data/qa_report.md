@@ -1,12 +1,13 @@
-# Quality report, 2026-12-21T14:59+00:00
+# Quality report, 2026-12-22T00:27+00:00
 
-- Published: **1994**
-- Held back by a quality rule (not published): **6**
-- Warnings (published, but look): **65**
+- Published: **1993**
+- Held back by a quality rule (not published): **7**
+- Warnings (published, but look): **70**
 
 ## Held back
 
-### eligibility-contradicts-exclusion (4)
+### eligibility-contradicts-exclusion (5)
+- Payroll Associate (Temp) at American Institutes for Research: label lists ['United States'] but note says cannot hire there: The posting says it cannot hire in: United States.
 - Visual and Motion Designer at MetaMask: label lists ['France', 'Germany', 'Italy'] but note says cannot hire there: The posting says it cannot hire in: France, Italy, Germany.
 - Engineering Manager, Rewards at MetaMask: label lists ['France', 'Germany', 'Italy'] but note says cannot hire there: The posting says it cannot hire in: France, Italy, Germany.
 - Product Designer, Money at MetaMask: label lists ['France', 'Germany', 'Italy'] but note says cannot hire there: The posting says it cannot hire in: France, Italy, Germany.
@@ -27,12 +28,12 @@
 - Director, Internationalization Engineering at Nex: label='United States, Seattle, California, Hong Kong' but the job's locations are ['United States'] (only ['United States'])
 - APAC Performance Marketer at ElevenLabs: label='APAC, Singapore' but the job's locations are ['Singapore'] (only ['Singapore'])
 
-### pay-in-posting-but-card-says-not-stated (22)
-- Business Operations Lead at ŌURA: $179,000 - $210,000
-- Software Engineer at Resend: $140,000 - $200,000
-- Software Engineer at Resend: $140,000 - $200,000
-- Security Engineer, Platform at Resend: $140,000 - $160,000
-- Security Engineer, Platform at Resend: $140,000 - $160,000
+### pay-in-posting-but-card-says-not-stated (27)
+-  Data Engineer at Resend: $160,000 - $200,000
+- Data Engineer at Resend: $160,000 - $200,000
+- Manager, Solutions Architecture at Buildkite: 230,000 USD - $250,000
+- Strategic Account Executive - SLED EAST at Ping Identity: $133,000 - $170,000
+- Recruiter at Resend: $125,000 - $200,000
 
 ### region-label-wider-than-location (8)
 - Benefits Manager, North America  at Valtech: label='Europe, Canada, Ontario' but location='Canada - Remote'
@@ -49,11 +50,11 @@
 ## Shape of the feed
 
 ```
-count: 1994
-bySource: {'Ashby': 726, 'Greenhouse': 901, 'Lever': 276, 'Recruitee': 91}
-pctEligibilityUnclear: 19.3
+count: 1993
+bySource: {'Greenhouse': 891, 'Ashby': 730, 'Lever': 282, 'Recruitee': 90}
+pctEligibilityUnclear: 20.3
 pctRemoteUnclear: 0.0
-pctWorldwide: 1.4
-pctEarlyCareer: 13.0
-pctSeniorPlus: 38.2
+pctWorldwide: 1.5
+pctEarlyCareer: 13.4
+pctSeniorPlus: 37.9
 ```
