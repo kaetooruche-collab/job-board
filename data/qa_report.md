@@ -1,8 +1,8 @@
-# Quality report, 2026-12-23T13:37+00:00
+# Quality report, 2026-12-23T22:51+00:00
 
-- Published: **1993**
-- Held back by a quality rule (not published): **7**
-- Warnings (published, but look): **68**
+- Published: **1992**
+- Held back by a quality rule (not published): **8**
+- Warnings (published, but look): **74**
 
 ## Held back
 
@@ -16,24 +16,27 @@
 - Merchant Support Specialist at Kafene: $9 per hour • About $1,560 per month for a 40-hour week
 - Customer Service Agent (Bilingual in Spanish and English) at Kafene: $8 per hour • Plus overtime; about $1,000 to $1,400 per month on average
 
+### not-a-job-posting (1)
+- Lab Talent Pool at Clera: Lab Talent Pool
+
 ### eligibility-label-unsupported (1)
 - Senior Director, Emergency Cash Fundraising and GTM at GiveDirectly: label=['Cameroon', 'Canada', 'Colombia', 'Germany', 'Ghana', 'Kenya', 'Malawi', 'Mozambique', 'Nigeria', 'Poland', 'Portugal', 'Rwanda', 'South Africa', 'Spain', 'Turkey', 'Uganda', 'United Kingdom', 'United States'] but nothing in the location or evidence names them
 
 ## Warnings
 
-### eligibility-label-wider-than-job-locations (32)
+### eligibility-label-wider-than-job-locations (35)
+- Analyst - Sales Support at Veeva: label='European Union, Spain, Barcelona' but the job's locations are ['Spain - Barcelona'] (only ['Spain'])
+- Analyst - Sales Support at Veeva: label='European Union, Hungary, Budapest' but the job's locations are ['Hungary - Budapest'] (only ['Hungary'])
+- Analyst - Sales Support at Veeva: label='European Union, United Kingdom, London' but the job's locations are ['United Kingdom - London'] (only ['United Kingdom'])
 - Account Executive at Boomi : label='Singapore (Singapore), Malaysia' but the job's locations are ['Singapore'] (only ['Singapore'])
 - Senior Account Executive - Public Sector, Nordics  at Cohere: label='Nordics, Stockholm, Sweden' but the job's locations are ['Stockholm'] (only ['Sweden'])
-- Puerto Rico Remote Financial Translator (English-Spanish) at TransPerfect: label='United States, Puerto Rico' but the job's locations are ['San Juan (United States)'] (only ['United States'])
-- Director, Internationalization Engineering at Nex: label='United States, Seattle, California, Hong Kong' but the job's locations are ['United States'] (only ['United States'])
-- APAC Performance Marketer at ElevenLabs: label='APAC, Singapore' but the job's locations are ['Singapore'] (only ['Singapore'])
 
-### pay-in-posting-but-card-says-not-stated (25)
+### pay-in-posting-but-card-says-not-stated (28)
+- Senior Networking Systems Engineer- Scanning at Censys: 145,000 USD - $175,000
+- Security Researcher - Rapid Response at Censys: 125,000 USD - $150,000
+- Offensive Security Engineer at Censys: 205,000 USD - $250,000
 - Director of Offensive Security at Censys: 250,000 USD - $297,000
 - Staff Distributed Systems Engineer at Censys: 190,000 USD - $250,000
--  Data Engineer at Resend: $160,000 - $200,000
-- Data Engineer at Resend: $160,000 - $200,000
-- Manager, Solutions Architecture at Buildkite: 230,000 USD - $250,000
 
 ### region-label-wider-than-location (8)
 - AI Strategist at Valtech: label='Europe, Canada, Ontario' but location='Canada - Remote'
@@ -50,11 +53,11 @@
 ## Shape of the feed
 
 ```
-count: 1993
-bySource: {'Recruitee': 93, 'Greenhouse': 893, 'Ashby': 724, 'Lever': 283}
-pctEligibilityUnclear: 20.6
+count: 1992
+bySource: {'Greenhouse': 882, 'Ashby': 744, 'Lever': 279, 'Recruitee': 87}
+pctEligibilityUnclear: 20.8
 pctRemoteUnclear: 0.0
-pctWorldwide: 1.6
-pctEarlyCareer: 13.6
-pctSeniorPlus: 36.8
+pctWorldwide: 1.4
+pctEarlyCareer: 13.5
+pctSeniorPlus: 37.2
 ```
