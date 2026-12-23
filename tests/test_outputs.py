@@ -25,6 +25,17 @@ class WhatsAppPost(unittest.TestCase):
         self.assertEqual(len(companies), len(set(companies)))
         self.assertNotIn("B", companies)
 
+    def test_listing_that_would_name_a_hiring_system_stays_out_of_the_post(self):
+        """The employer "Ashby" (autopilot issue 92 and 93, 22 Dec 2026): its name and its /Ashby/ link failed the test that keeps
+        hiring-system names off every public surface, and blocked the refresh."""
+        ashby = row(1, "Ashby", 1)
+        ashby["sourceUrl"] = "https://jobs.ashbyhq.com/Ashby/80c79e3b-8ace-4ef5-aefb-a1fcd74dd670"
+        rows = [ashby, row(2, "B", 2, category="X"), row(3, "C", 3, category="Y"), row(4, "D", 4, category="Z")]
+        ids = [r["id"] for r in make_outputs.pick(rows, NOW)]
+        self.assertNotIn("j1", ids)
+        self.assertEqual(len(ids), 3)
+        self.assertNotRegex(make_outputs.render(make_outputs.pick(rows, NOW), NOW), r"(?i)\bashby\b")
+
     def test_old_listings_excluded(self):
         rows = [row(1, "A", 100), row(2, "B", 2)]
         self.assertEqual([r["id"] for r in make_outputs.pick(rows, NOW)], ["j2"])

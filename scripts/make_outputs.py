@@ -7,6 +7,7 @@ anywhere come first, because most of the board is restricted to one country or r
 Posting dates are the source's original posting date, in UTC.
 """
 import json
+import re
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -18,6 +19,9 @@ MIN_ITEMS = 3
 MAX_AGE_HOURS = 72
 WEEKLY_AGE_HOURS = 168
 MAX_PER_CATEGORY = 2
+# KT, 25 Nov 2026: no public surface names a hiring system. An employer that shares its name with one (a job at the
+# system's own company page) would put that name in the post twice, so such a listing stays on the board and out of the post.
+HIRING_SYSTEM_RE = re.compile(r"\b(?:greenhouse|lever|ashby|recruitee|personio|workable)\b", re.I)
 LEVEL_LABEL = {
     "internship": "Internship", "entry": "Entry level", "junior": "Junior", "mid": "Mid level",
     "senior": "Senior", "leadership": "Leadership", "unspecified": "Level not stated",
@@ -38,6 +42,8 @@ def pick(rows, now=None, max_age_hours=MAX_AGE_HOURS):
     fresh = []
     for r in rows:
         if r.get("workArrangement") not in ("fully_remote", "remote_geo_restricted"):
+            continue
+        if any(HIRING_SYSTEM_RE.search(str(r.get(k) or "")) for k in ("company", "title", "sourceUrl")):
             continue
         try:
             age = (now - _parse(r["postedAt"])).total_seconds() / 3600
