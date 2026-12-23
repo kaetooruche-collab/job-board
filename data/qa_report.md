@@ -1,8 +1,8 @@
-# Quality report, 2026-12-23T07:13+00:00
+# Quality report, 2026-12-23T13:37+00:00
 
 - Published: **1993**
 - Held back by a quality rule (not published): **7**
-- Warnings (published, but look): **72**
+- Warnings (published, but look): **68**
 
 ## Held back
 
@@ -28,7 +28,7 @@
 - Director, Internationalization Engineering at Nex: label='United States, Seattle, California, Hong Kong' but the job's locations are ['United States'] (only ['United States'])
 - APAC Performance Marketer at ElevenLabs: label='APAC, Singapore' but the job's locations are ['Singapore'] (only ['Singapore'])
 
-### pay-in-posting-but-card-says-not-stated (29)
+### pay-in-posting-but-card-says-not-stated (25)
 - Director of Offensive Security at Censys: 250,000 USD - $297,000
 - Staff Distributed Systems Engineer at Censys: 190,000 USD - $250,000
 -  Data Engineer at Resend: $160,000 - $200,000
@@ -51,10 +51,10 @@
 
 ```
 count: 1993
-bySource: {'Greenhouse': 896, 'Ashby': 726, 'Recruitee': 90, 'Lever': 281}
-pctEligibilityUnclear: 20.7
+bySource: {'Recruitee': 93, 'Greenhouse': 893, 'Ashby': 724, 'Lever': 283}
+pctEligibilityUnclear: 20.6
 pctRemoteUnclear: 0.0
-pctWorldwide: 1.5
-pctEarlyCareer: 13.4
-pctSeniorPlus: 36.6
+pctWorldwide: 1.6
+pctEarlyCareer: 13.6
+pctSeniorPlus: 36.8
 ```
