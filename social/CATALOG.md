@@ -59,7 +59,7 @@
 | 2026-12-22 | w51-p5 | scheduled | carousel | tiktok facebook | In Germany and want a remote job? Try these three. | yes | tiktok: -; facebook: - |
 | 2026-12-23 | w51-p6 | scheduled | carousel | tiktok facebook | A job that pays you to click and then asks for a deposit is  | yes | tiktok: -; facebook: - |
 | 2026-12-24 | w52-p1 | scheduled | video | tiktok facebook | Remote jobs. See where each one hires from. | yes | tiktok: -; facebook: - |
-| 2026-12-26 | w52-p2 | ready | carousel | tiktok facebook | Applying, but no replies? | yes |  |
+| 2026-12-26 | w52-p2 | scheduled | carousel | tiktok facebook | Applying, but no replies? | yes | tiktok: -; facebook: - |
 | 2026-12-28 | w52-p3 | ready | carousel | tiktok facebook | Your CV: 3 checks first | yes |  |
 | 2026-12-30 | w52-p4 | ready | carousel | tiktok facebook | Customer support CV line | yes |  |
 | 2026-12-31 | w53-p1 | ready | carousel | tiktok facebook | Make your CV easy to read | yes |  |
