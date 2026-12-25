@@ -1,8 +1,8 @@
-# Quality report, 2026-12-25T13:36+00:00
+# Quality report, 2026-12-25T22:48+00:00
 
 - Published: **1992**
 - Held back by a quality rule (not published): **8**
-- Warnings (published, but look): **78**
+- Warnings (published, but look): **73**
 
 ## Held back
 
@@ -24,40 +24,38 @@
 
 ## Warnings
 
-### eligibility-label-wider-than-job-locations (34)
+### eligibility-label-wider-than-job-locations (33)
 - Analyst - Sales Support at Veeva: label='European Union, Spain, Barcelona' but the job's locations are ['Spain - Barcelona'] (only ['Spain'])
 - Analyst - Sales Support at Veeva: label='European Union, Hungary, Budapest' but the job's locations are ['Hungary - Budapest'] (only ['Hungary'])
 - Analyst - Sales Support at Veeva: label='European Union, United Kingdom, London' but the job's locations are ['United Kingdom - London'] (only ['United Kingdom'])
 - Account Executive at Boomi : label='Singapore (Singapore), Malaysia' but the job's locations are ['Singapore'] (only ['Singapore'])
 - Senior Account Executive - Public Sector, Nordics  at Cohere: label='Nordics, Stockholm, Sweden' but the job's locations are ['Stockholm'] (only ['Sweden'])
 
-### pay-in-posting-but-card-says-not-stated (32)
+### pay-in-posting-but-card-says-not-stated (31)
 - Senior Networking Systems Engineer- Scanning at Censys: 145,000 USD - $175,000
 - Security Researcher - Rapid Response at Censys: 125,000 USD - $150,000
 - Offensive Security Engineer at Censys: 205,000 USD - $250,000
 - Director of Offensive Security at Censys: 250,000 USD - $297,000
 - Manager, Rapid Response at Censys: 195,000 USD - $255,000
 
-### region-label-wider-than-location (9)
+### region-label-wider-than-location (8)
 - Founding Enterprise Account Executive at Clera: label='EMEA, Netherlands' but location='Netherlands (Remote)'
 - AI Strategist at Valtech: label='Europe, Canada, Ontario' but location='Canada - Remote'
 - Benefits Manager, North America  at Valtech: label='Europe, Canada, Ontario' but location='Canada - Remote'
 - Recruiter, GTM at Rescale: label='EMEA, United States, Japan' but location='Remote (United States)'
 - Senior Product Manager, Authentication at GitLab: label='European Union, United Kingdom' but location='Remote, United Kingdom'
 
-### eligibility-label-partly-unsupported (3)
+### eligibility-label-partly-unsupported (1)
 - Senior Exploration Geologist, Quebec (P.Geo. required) at KoBold Metals: not found in evidence: ['Botswana', 'Democratic Republic of the Congo', 'Finland', 'Namibia', 'Sweden']
-- Behavioral Threat Assessment Manager, Australia (Remote) at Concentric: not found in evidence: ['Singapore']
-- Strategic Account Executive (French Speaking) at n8n: not found in evidence: ['France']
 
 ## Shape of the feed
 
 ```
 count: 1992
-bySource: {'Lever': 296, 'Greenhouse': 888, 'Ashby': 722, 'Recruitee': 86}
-pctEligibilityUnclear: 19.4
+bySource: {'Ashby': 723, 'Greenhouse': 888, 'Lever': 298, 'Recruitee': 83}
+pctEligibilityUnclear: 19.1
 pctRemoteUnclear: 0.0
 pctWorldwide: 1.2
-pctEarlyCareer: 13.0
-pctSeniorPlus: 36.7
+pctEarlyCareer: 12.7
+pctSeniorPlus: 36.8
 ```
