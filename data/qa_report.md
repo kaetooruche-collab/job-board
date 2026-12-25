@@ -1,8 +1,8 @@
-# Quality report, 2026-12-24T22:47+00:00
+# Quality report, 2026-12-25T05:51+00:00
 
 - Published: **1992**
 - Held back by a quality rule (not published): **8**
-- Warnings (published, but look): **76**
+- Warnings (published, but look): **78**
 
 ## Held back
 
@@ -31,7 +31,7 @@
 - Account Executive at Boomi : label='Singapore (Singapore), Malaysia' but the job's locations are ['Singapore'] (only ['Singapore'])
 - Senior Account Executive - Public Sector, Nordics  at Cohere: label='Nordics, Stockholm, Sweden' but the job's locations are ['Stockholm'] (only ['Sweden'])
 
-### pay-in-posting-but-card-says-not-stated (30)
+### pay-in-posting-but-card-says-not-stated (32)
 - Senior Networking Systems Engineer- Scanning at Censys: 145,000 USD - $175,000
 - Security Researcher - Rapid Response at Censys: 125,000 USD - $150,000
 - Offensive Security Engineer at Censys: 205,000 USD - $250,000
@@ -54,8 +54,8 @@
 
 ```
 count: 1992
-bySource: {'Lever': 283, 'Greenhouse': 890, 'Ashby': 731, 'Recruitee': 88}
-pctEligibilityUnclear: 19.6
+bySource: {'Lever': 285, 'Greenhouse': 890, 'Ashby': 729, 'Recruitee': 88}
+pctEligibilityUnclear: 19.4
 pctRemoteUnclear: 0.0
 pctWorldwide: 1.3
 pctEarlyCareer: 13.0
