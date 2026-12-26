@@ -72,6 +72,72 @@
   "source": "Greenhouse"
  },
  {
+  "title": "Senior IT Manager",
+  "company": "AcuityMD",
+  "url": "https://job-boards.greenhouse.io/acuitymd/jobs/6285275004",
+  "location": "Boston",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 4.0,
+   "office": 2.0
+  },
+  "evidence": [
+   {
+    "signal": "description",
+    "text": "This is a full-time role with the expectation to be in office 3-5 days a week based on business needs.",
+    "effect": "on_site"
+   },
+   {
+    "signal": "description",
+    "text": "Has supported a remote workforce at a company at Series D or earlier",
+    "effect": "remote (weak)"
+   },
+   {
+    "signal": "description",
+    "text": "Remote work : AcuityMD is committed to supporting full-remote flexibility for employees in the US.",
+    "effect": "remote"
+   },
+   {
+    "signal": "description (occasional attendance)",
+    "text": "Optional Team Retreats: We meet in-person multiple times per year for co-working and social gatherings.",
+    "effect": "occasional"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review.",
+   "Occasional office or in-person attendance is mentioned; confirm how often.",
+   "The location field names a place but does not say the role is remote there; confirm whether applicants elsewhere are accepted."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Senior Manager - Software Engineering",
+  "company": "3Cloud",
+  "url": "https://job-boards.greenhouse.io/3cloud/jobs/8972374002?gh_jid=8972374002",
+  "location": "Remote - US",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.0,
+   "office": 3.0
+  },
+  "evidence": [
+   {
+    "signal": "location field",
+    "text": "Remote - US",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "Oversee multiple hybrid pods by aligning architecture and quality expectations, addressing cross-team blockers early, and enabling autonomy through working agreements.",
+    "effect": "hybrid"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review."
+  ],
+  "source": "Greenhouse"
+ },
+ {
   "title": "Partner Marketing Lead, Degree",
   "company": "2U",
   "url": "https://job-boards.greenhouse.io/2u/jobs/8988453002",
@@ -138,68 +204,163 @@
   "source": "Greenhouse"
  },
  {
-  "title": "Senior IT Manager",
-  "company": "AcuityMD",
-  "url": "https://job-boards.greenhouse.io/acuitymd/jobs/6285275004",
-  "location": "Boston",
+  "title": "Affirm Bank Enterprise Risk Management Manager",
+  "company": "Affirm",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8234753003",
+  "location": "Remote US",
   "reason": "contradictory remote/office information",
   "scores": {
-   "remote": 4.0,
+   "remote": 7.5,
    "office": 2.0
   },
   "evidence": [
    {
-    "signal": "description",
-    "text": "This is a full-time role with the expectation to be in office 3-5 days a week based on business needs.",
-    "effect": "on_site"
+    "signal": "location field",
+    "text": "Remote US",
+    "effect": "remote"
    },
    {
     "signal": "description",
-    "text": "Has supported a remote workforce at a company at Series D or earlier",
+    "text": "#LI-Remote",
     "effect": "remote (weak)"
    },
    {
     "signal": "description",
-    "text": "Remote work : AcuityMD is committed to supporting full-remote flexibility for employees in the US.",
+    "text": "Remote-first with flexibility built in",
     "effect": "remote"
    },
    {
-    "signal": "description (occasional attendance)",
-    "text": "Optional Team Retreats: We meet in-person multiple times per year for co-working and social gatherings.",
-    "effect": "occasional"
+    "signal": "description",
+    "text": "Affirm is proud to be a remote-first company.",
+    "effect": "remote"
    }
   ],
   "unresolved": [
+   "Mentions in-person onboarding or training; confirm how long and whether the ongoing role is remote.",
    "The listing contradicts itself about remote versus office work; needs review.",
    "Occasional office or in-person attendance is mentioned; confirm how often.",
-   "The location field names a place but does not say the role is remote there; confirm whether applicants elsewhere are accepted."
+   "The location field lists Remote US, but the listing does not confirm the role is remote there."
   ],
   "source": "Greenhouse"
  },
  {
-  "title": "Senior Manager - Software Engineering",
-  "company": "3Cloud",
-  "url": "https://job-boards.greenhouse.io/3cloud/jobs/8972374002?gh_jid=8972374002",
-  "location": "Remote - US",
+  "title": "BSA Compliance Manager - Affirm Bank",
+  "company": "Affirm",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8219408003",
+  "location": "Remote US",
   "reason": "contradictory remote/office information",
   "scores": {
-   "remote": 3.0,
+   "remote": 8.0,
    "office": 3.0
   },
   "evidence": [
    {
     "signal": "location field",
-    "text": "Remote - US",
+    "text": "Remote US",
     "effect": "remote"
    },
    {
     "signal": "description",
-    "text": "Oversee multiple hybrid pods by aligning architecture and quality expectations, addressing cross-team blockers early, and enabling autonomy through working agreements.",
-    "effect": "hybrid"
+    "text": "#LI-Remote",
+    "effect": "remote (weak)"
+   },
+   {
+    "signal": "description",
+    "text": "Affirm is proud to be a remote-first company!",
+    "effect": "remote"
+   },
+   {
+    "signal": "description (company-level wording, not counted)",
+    "text": "Affirmers in proximal roles have the flexibility to work remotely, but will occasionally be required to work out of their assigned Affirm office.",
+    "effect": "unclear"
    }
   ],
   "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review."
+   "Mentions in-person onboarding or training; confirm how long and whether the ongoing role is remote.",
+   "The listing contradicts itself about remote versus office work; needs review.",
+   "The listing only mentions remote work in general company terms; it does not confirm this role.",
+   "Occasional office or in-person attendance is mentioned; confirm how often.",
+   "The location field lists Remote US, but the listing does not confirm the role is remote there."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Loan Funding & Servicing Operations Lead",
+  "company": "Affirm",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8237191003",
+  "location": "Remote US",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 8.0,
+   "office": 4.0
+  },
+  "evidence": [
+   {
+    "signal": "location field",
+    "text": "Remote US",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "#LI-Remote",
+    "effect": "remote (weak)"
+   },
+   {
+    "signal": "description",
+    "text": "Affirm is proud to be a remote-first company!",
+    "effect": "remote"
+   },
+   {
+    "signal": "description (company-level wording, not counted)",
+    "text": "Affirmers in proximal roles have the flexibility to work remotely, but will occasionally be required to work out of their assigned Affirm office.",
+    "effect": "unclear"
+   }
+  ],
+  "unresolved": [
+   "Mentions in-person onboarding or training; confirm how long and whether the ongoing role is remote.",
+   "The listing contradicts itself about remote versus office work; needs review.",
+   "The listing only mentions remote work in general company terms; it does not confirm this role.",
+   "Occasional office or in-person attendance is mentioned; confirm how often.",
+   "The location field lists Remote US, but the listing does not confirm the role is remote there."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Technical Account Manager I",
+  "company": "Affirm",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8227155003",
+  "location": "Remote Canada",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 9.0,
+   "office": 2.0
+  },
+  "evidence": [
+   {
+    "signal": "location field",
+    "text": "Remote Canada",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "Remote Canada.",
+    "effect": "remote (weak)"
+   },
+   {
+    "signal": "description",
+    "text": "This remote role is open only to candidates residing in Alberta, British Columbia, Manitoba, New Brunswick, Newfoundland and Labrador, Nova Scotia, Ontario, Prince Edwar…",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "Remote-first with flexibility built in",
+    "effect": "remote"
+   }
+  ],
+  "unresolved": [
+   "Mentions in-person onboarding or training; confirm how long and whether the ongoing role is remote.",
+   "The listing contradicts itself about remote versus office work; needs review.",
+   "Occasional office or in-person attendance is mentioned; confirm how often."
   ],
   "source": "Greenhouse"
  },
@@ -437,167 +598,6 @@
   "source": "Greenhouse"
  },
  {
-  "title": "Affirm Bank Enterprise Risk Management Manager",
-  "company": "Affirm",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8234753003",
-  "location": "Remote US",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 7.5,
-   "office": 2.0
-  },
-  "evidence": [
-   {
-    "signal": "location field",
-    "text": "Remote US",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "#LI-Remote",
-    "effect": "remote (weak)"
-   },
-   {
-    "signal": "description",
-    "text": "Remote-first with flexibility built in",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "Affirm is proud to be a remote-first company.",
-    "effect": "remote"
-   }
-  ],
-  "unresolved": [
-   "Mentions in-person onboarding or training; confirm how long and whether the ongoing role is remote.",
-   "The listing contradicts itself about remote versus office work; needs review.",
-   "Occasional office or in-person attendance is mentioned; confirm how often.",
-   "The location field lists Remote US, but the listing does not confirm the role is remote there."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "BSA Compliance Manager - Affirm Bank",
-  "company": "Affirm",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8219408003",
-  "location": "Remote US",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 8.0,
-   "office": 3.0
-  },
-  "evidence": [
-   {
-    "signal": "location field",
-    "text": "Remote US",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "#LI-Remote",
-    "effect": "remote (weak)"
-   },
-   {
-    "signal": "description",
-    "text": "Affirm is proud to be a remote-first company!",
-    "effect": "remote"
-   },
-   {
-    "signal": "description (company-level wording, not counted)",
-    "text": "Affirmers in proximal roles have the flexibility to work remotely, but will occasionally be required to work out of their assigned Affirm office.",
-    "effect": "unclear"
-   }
-  ],
-  "unresolved": [
-   "Mentions in-person onboarding or training; confirm how long and whether the ongoing role is remote.",
-   "The listing contradicts itself about remote versus office work; needs review.",
-   "The listing only mentions remote work in general company terms; it does not confirm this role.",
-   "Occasional office or in-person attendance is mentioned; confirm how often.",
-   "The location field lists Remote US, but the listing does not confirm the role is remote there."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Loan Funding & Servicing Operations Lead",
-  "company": "Affirm",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8237191003",
-  "location": "Remote US",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 8.0,
-   "office": 4.0
-  },
-  "evidence": [
-   {
-    "signal": "location field",
-    "text": "Remote US",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "#LI-Remote",
-    "effect": "remote (weak)"
-   },
-   {
-    "signal": "description",
-    "text": "Affirm is proud to be a remote-first company!",
-    "effect": "remote"
-   },
-   {
-    "signal": "description (company-level wording, not counted)",
-    "text": "Affirmers in proximal roles have the flexibility to work remotely, but will occasionally be required to work out of their assigned Affirm office.",
-    "effect": "unclear"
-   }
-  ],
-  "unresolved": [
-   "Mentions in-person onboarding or training; confirm how long and whether the ongoing role is remote.",
-   "The listing contradicts itself about remote versus office work; needs review.",
-   "The listing only mentions remote work in general company terms; it does not confirm this role.",
-   "Occasional office or in-person attendance is mentioned; confirm how often.",
-   "The location field lists Remote US, but the listing does not confirm the role is remote there."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Technical Account Manager I",
-  "company": "Affirm",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8227155003",
-  "location": "Remote Canada",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 9.0,
-   "office": 2.0
-  },
-  "evidence": [
-   {
-    "signal": "location field",
-    "text": "Remote Canada",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "Remote Canada.",
-    "effect": "remote (weak)"
-   },
-   {
-    "signal": "description",
-    "text": "This remote role is open only to candidates residing in Alberta, British Columbia, Manitoba, New Brunswick, Newfoundland and Labrador, Nova Scotia, Ontario, Prince Edwar…",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "Remote-first with flexibility built in",
-    "effect": "remote"
-   }
-  ],
-  "unresolved": [
-   "Mentions in-person onboarding or training; confirm how long and whether the ongoing role is remote.",
-   "The listing contradicts itself about remote versus office work; needs review.",
-   "Occasional office or in-person attendance is mentioned; confirm how often."
-  ],
-  "source": "Greenhouse"
- },
- {
   "title": "Head of Compliance & MLRO (UAE)",
   "company": "Alpaca ",
   "url": "https://job-boards.greenhouse.io/alpaca/jobs/6292914004",
@@ -711,6 +711,87 @@
     "signal": "description",
     "text": "Serve as our boots on the ground and physical presence within each client (floor walks, lunch and learns, etc.)",
     "effect": "on_site"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Sr. Corporate Communications Specialist",
+  "company": "Anaplan",
+  "url": "https://job-boards.greenhouse.io/anaplan/jobs/8967689002",
+  "location": "Bangalore, India",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.0,
+   "office": 3.0
+  },
+  "evidence": [
+   {
+    "signal": "description",
+    "text": "2 days a week- Hybrid role from Gurugram/Mumbai/Bangalore office on 9:00am- 5:00pm IST shift time",
+    "effect": "hybrid"
+   },
+   {
+    "signal": "description",
+    "text": "3 days a week- Remote role from Gurugram/Mumbai/Bangalore on 2:00 PM",
+    "effect": "remote"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Sr. Corporate Communications Specialist",
+  "company": "Anaplan",
+  "url": "https://job-boards.greenhouse.io/anaplan/jobs/8967688002",
+  "location": "Gurugram, India",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.0,
+   "office": 3.0
+  },
+  "evidence": [
+   {
+    "signal": "description",
+    "text": "2 days a week- Hybrid role from Gurugram/Mumbai/Bangalore office on 9:00am- 5:00pm IST shift time",
+    "effect": "hybrid"
+   },
+   {
+    "signal": "description",
+    "text": "3 days a week- Remote role from Gurugram/Mumbai/Bangalore on 2:00 PM",
+    "effect": "remote"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Sr. Corporate Communications Specialist",
+  "company": "Anaplan",
+  "url": "https://job-boards.greenhouse.io/anaplan/jobs/8967684002",
+  "location": "Mumbai, India",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.0,
+   "office": 3.0
+  },
+  "evidence": [
+   {
+    "signal": "description",
+    "text": "2 days a week- Hybrid role from Gurugram/Mumbai/Bangalore office on 9:00am- 5:00pm IST shift time",
+    "effect": "hybrid"
+   },
+   {
+    "signal": "description",
+    "text": "3 days a week- Remote role from Gurugram/Mumbai/Bangalore on 2:00 PM",
+    "effect": "remote"
    }
   ],
   "unresolved": [
@@ -888,87 +969,6 @@
   "unresolved": [
    "The listing contradicts itself about remote versus office work; needs review.",
    "The location field names a place but does not say the role is remote there; confirm whether applicants elsewhere are accepted."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Sr. Corporate Communications Specialist",
-  "company": "Anaplan",
-  "url": "https://job-boards.greenhouse.io/anaplan/jobs/8967689002",
-  "location": "Bangalore, India",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 3.0,
-   "office": 3.0
-  },
-  "evidence": [
-   {
-    "signal": "description",
-    "text": "2 days a week- Hybrid role from Gurugram/Mumbai/Bangalore office on 9:00am- 5:00pm IST shift time",
-    "effect": "hybrid"
-   },
-   {
-    "signal": "description",
-    "text": "3 days a week- Remote role from Gurugram/Mumbai/Bangalore on 2:00 PM",
-    "effect": "remote"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Sr. Corporate Communications Specialist",
-  "company": "Anaplan",
-  "url": "https://job-boards.greenhouse.io/anaplan/jobs/8967688002",
-  "location": "Gurugram, India",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 3.0,
-   "office": 3.0
-  },
-  "evidence": [
-   {
-    "signal": "description",
-    "text": "2 days a week- Hybrid role from Gurugram/Mumbai/Bangalore office on 9:00am- 5:00pm IST shift time",
-    "effect": "hybrid"
-   },
-   {
-    "signal": "description",
-    "text": "3 days a week- Remote role from Gurugram/Mumbai/Bangalore on 2:00 PM",
-    "effect": "remote"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Sr. Corporate Communications Specialist",
-  "company": "Anaplan",
-  "url": "https://job-boards.greenhouse.io/anaplan/jobs/8967684002",
-  "location": "Mumbai, India",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 3.0,
-   "office": 3.0
-  },
-  "evidence": [
-   {
-    "signal": "description",
-    "text": "2 days a week- Hybrid role from Gurugram/Mumbai/Bangalore office on 9:00am- 5:00pm IST shift time",
-    "effect": "hybrid"
-   },
-   {
-    "signal": "description",
-    "text": "3 days a week- Remote role from Gurugram/Mumbai/Bangalore on 2:00 PM",
-    "effect": "remote"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review."
   ],
   "source": "Greenhouse"
  },
@@ -4386,6 +4386,43 @@
   "source": "Greenhouse"
  },
  {
+  "title": "Senior Manager, Learning Programs & Training Delivery",
+  "company": "Chime",
+  "url": "https://boards.greenhouse.io/chime/jobs/8975337002?gh_jid=8975337002",
+  "location": "Remote, USA",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.5,
+   "office": 6.0
+  },
+  "evidence": [
+   {
+    "signal": "location field",
+    "text": "Remote, USA",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "#LI-Remote #LI-AM1",
+    "effect": "remote (weak)"
+   },
+   {
+    "signal": "description",
+    "text": "🏢 Our in-office work policy is designed to keep you connected",
+    "effect": "on_site"
+   },
+   {
+    "signal": "description",
+    "text": "with four days a week in the office and Fridays from home for those near one of our offices, plus team and company-wide events depending on location.",
+    "effect": "hybrid"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review."
+  ],
+  "source": "Greenhouse"
+ },
+ {
   "title": "Director, Technical Success",
   "company": "CircleCI",
   "url": "https://job-boards.greenhouse.io/circleci/jobs/8959150002",
@@ -4441,82 +4478,6 @@
    {
     "signal": "description",
     "text": "Hybrid work model based on performance and career progression",
-    "effect": "hybrid"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Field Marketing Manager",
-  "company": "Cision",
-  "url": "https://job-boards.eu.greenhouse.io/cision/jobs/5016490101",
-  "location": "Remote - USA",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 3.5,
-   "office": 3.0
-  },
-  "evidence": [
-   {
-    "signal": "location field",
-    "text": "Remote - USA",
-    "effect": "remote"
-   },
-   {
-    "signal": "description (occasional attendance)",
-    "text": "It also requires effective communication in person and through digital channels, occasional movement within the workspace, and handling of light materials (typically und…",
-    "effect": "occasional"
-   },
-   {
-    "signal": "description",
-    "text": "It may be performed in an office, remote, or hybrid work environment, depending on business needs and applicable work arrangements.",
-    "effect": "hybrid"
-   },
-   {
-    "signal": "description",
-    "text": "Remote USA Pay Range",
-    "effect": "remote (weak)"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review.",
-   "Occasional office or in-person attendance is mentioned; confirm how often.",
-   "The location field lists Remote - USA, but the listing does not confirm the role is remote there."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Senior Manager, Learning Programs & Training Delivery",
-  "company": "Chime",
-  "url": "https://boards.greenhouse.io/chime/jobs/8975337002?gh_jid=8975337002",
-  "location": "Remote, USA",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 3.5,
-   "office": 6.0
-  },
-  "evidence": [
-   {
-    "signal": "location field",
-    "text": "Remote, USA",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "#LI-Remote #LI-AM1",
-    "effect": "remote (weak)"
-   },
-   {
-    "signal": "description",
-    "text": "🏢 Our in-office work policy is designed to keep you connected",
-    "effect": "on_site"
-   },
-   {
-    "signal": "description",
-    "text": "with four days a week in the office and Fridays from home for those near one of our offices, plus team and company-wide events depending on location.",
     "effect": "hybrid"
    }
   ],
@@ -4629,6 +4590,44 @@
   "source": "Greenhouse"
  },
  {
+  "title": "Associate Systems Administrator, Remote Field Services - Greenfield",
+  "company": "Carvana",
+  "url": "https://job-boards.greenhouse.io/carvana/jobs/8510270",
+  "location": "Indianapolis, IN",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 2.5,
+   "office": 4.0
+  },
+  "evidence": [
+   {
+    "signal": "title",
+    "text": "Associate Systems Administrator, Remote Field Services - Greenfield",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "THIS IS A 100% ON-SITE POSITION (Monday through Friday)",
+    "effect": "on_site"
+   },
+   {
+    "signal": "description",
+    "text": "Travel up to 60% to help set up and support new and existing remote Carvana Locations to include (desktop, server, network, security surveillance, and AV).",
+    "effect": "remote (weak)"
+   },
+   {
+    "signal": "description",
+    "text": "Coordinate with 3rd party vendors, IT providers and other business units for any specific requirements or on-site installation or upgrade.",
+    "effect": "on_site"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review.",
+   "The location field names a place but does not say the role is remote there; confirm whether applicants elsewhere are accepted."
+  ],
+  "source": "Greenhouse"
+ },
+ {
   "title": "Strategic Team Lead, Forward-Deployed Product Management",
   "company": "Cresta",
   "url": "https://job-boards.greenhouse.io/cresta/jobs/5512468008",
@@ -4663,109 +4662,106 @@
   "source": "Greenhouse"
  },
  {
-  "title": "Director, Revenue Marketing",
-  "company": "Descript",
-  "url": "https://boards.greenhouse.io/descript/jobs/8225681003?gh_jid=8225681003",
-  "location": "San Francisco, CA or Remote, US ",
+  "title": "Principal Forward Deployed Engineer",
+  "company": "Cloudflare",
+  "url": "https://boards.greenhouse.io/cloudflare/jobs/8476821?gh_jid=8476821",
+  "location": "Distributed; Hybrid",
   "reason": "contradictory remote/office information",
   "scores": {
-   "remote": 5.0,
-   "office": 6.0
+   "remote": 3.0,
+   "office": 4.0
   },
   "evidence": [
    {
     "signal": "location field",
-    "text": "San Francisco, CA or Remote, US",
-    "effect": "remote"
+    "text": "Distributed; Hybrid",
+    "effect": "hybrid"
    },
-   {
-    "signal": "description",
-    "text": "We use the zip code of an employee's remote work location to determine which pay range we use.",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "We're hiring for a mix of remote roles and hybrid roles.",
-    "effect": "remote (weak)"
-   },
-   {
-    "signal": "description",
-    "text": "For those who are remote, we have a handful of opportunities throughout the year for in person collaboration.",
-    "effect": "on_site"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Senior Campaign Marketing Manager",
-  "company": "Descript",
-  "url": "https://boards.greenhouse.io/descript/jobs/8210978003?gh_jid=8210978003",
-  "location": "San Francisco, CA or Remote, US ",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 5.0,
-   "office": 6.0
-  },
-  "evidence": [
    {
     "signal": "location field",
-    "text": "San Francisco, CA or Remote, US",
+    "text": "Distributed; Hybrid",
     "effect": "remote"
    },
    {
     "signal": "description",
-    "text": "We use the zip code of an employee's remote work location to determine which pay range we use.",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "We're hiring for a mix of remote roles and hybrid roles.",
-    "effect": "remote (weak)"
-   },
-   {
-    "signal": "description",
-    "text": "For those who are remote, we have a handful of opportunities throughout the year for in person collaboration.",
+    "text": "Commuter Spending Accounts",
     "effect": "on_site"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "QA Automation Engineer, Oracle ERP",
-  "company": "Discord",
-  "url": "https://job-boards.greenhouse.io/discord/jobs/8987422002",
-  "location": "San Francisco Bay Area or Remote (U.S.)",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 3.5,
-   "office": 2.5
-  },
-  "evidence": [
-   {
-    "signal": "location field",
-    "text": "San Francisco Bay Area or Remote (U.S.)",
-    "effect": "remote"
    },
    {
-    "signal": "description",
-    "text": "This position is US-based and can be remote but if you live in the Bay Area, you're welcome to work from our beautiful SF office.",
-    "effect": "remote (weak)"
-   },
-   {
-    "signal": "description",
-    "text": "This position is US-based and can be remote but if you live in the Bay Area, you're welcome to work from our beautiful SF office.",
-    "effect": "on_site"
+    "signal": "description (occasional attendance)",
+    "text": "Please note that applicants who progress to the offer stage of the interview process may be asked to attend an in-person interview within one of the Cloudflare Offices o…",
+    "effect": "occasional"
    }
   ],
   "unresolved": [
    "The listing contradicts itself about remote versus office work; needs review.",
-   "The location field lists San Francisco Bay Area or Remote (U.S.), but the listing does not confirm the role is remote there."
+   "The listing does not state where applicants must live or be authorised to work."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Senior Customer Engineer SLED (Chicago or St Louis)",
+  "company": "Cloudflare",
+  "url": "https://boards.greenhouse.io/cloudflare/jobs/8495498?gh_jid=8495498",
+  "location": "Hybrid",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.0,
+   "office": 4.0
+  },
+  "evidence": [
+   {
+    "signal": "location field",
+    "text": "Hybrid",
+    "effect": "hybrid"
+   },
+   {
+    "signal": "description",
+    "text": "This is a work-from-home 100% remote role",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "Commuter Spending Accounts",
+    "effect": "on_site"
+   },
+   {
+    "signal": "description (occasional attendance)",
+    "text": "Please note that applicants who progress to the offer stage of the interview process may be asked to attend an in-person interview within one of the Cloudflare Offices o…",
+    "effect": "occasional"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review.",
+   "The listing does not state where applicants must live or be authorised to work."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Staff Cloud DevOps Engineer",
+  "company": "DonorsChoose",
+  "url": "https://job-boards.greenhouse.io/donorschoose/jobs/8971709002",
+  "location": "Remote",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.0,
+   "office": 3.0
+  },
+  "evidence": [
+   {
+    "signal": "location field",
+    "text": "Remote",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "In this role, you'll have the option to work a flexible hybrid schedule in our NYC office, or to work fully remotely from CA, CO, CT, DC, FL, GA, IL, IN, MA, MD, MI, MN,…",
+    "effect": "hybrid"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review.",
+   "The listing does not state where applicants must live or be authorised to work."
   ],
   "source": "Greenhouse"
  }
