@@ -1,8 +1,8 @@
-# Quality report, 2026-12-26T21:43+00:00
+# Quality report, 2026-12-27T05:35+00:00
 
 - Published: **1992**
 - Held back by a quality rule (not published): **8**
-- Warnings (published, but look): **71**
+- Warnings (published, but look): **67**
 
 ## Held back
 
@@ -24,19 +24,19 @@
 
 ## Warnings
 
-### pay-in-posting-but-card-says-not-stated (31)
-- Senior Networking Systems Engineer- Scanning at Censys: 145,000 USD - $175,000
-- Security Researcher - Rapid Response at Censys: 125,000 USD - $150,000
-- Offensive Security Engineer at Censys: 205,000 USD - $250,000
-- Director of Offensive Security at Censys: 250,000 USD - $297,000
-- Manager, Rapid Response at Censys: 195,000 USD - $255,000
-
 ### eligibility-label-wider-than-job-locations (31)
 - Analyst - Sales Support at Veeva: label='European Union, Spain, Barcelona' but the job's locations are ['Spain - Barcelona'] (only ['Spain'])
 - Analyst - Sales Support at Veeva: label='European Union, Hungary, Budapest' but the job's locations are ['Hungary - Budapest'] (only ['Hungary'])
 - Analyst - Sales Support at Veeva: label='European Union, United Kingdom, London' but the job's locations are ['United Kingdom - London'] (only ['United Kingdom'])
 - Account Executive at Boomi : label='Singapore (Singapore), Malaysia' but the job's locations are ['Singapore'] (only ['Singapore'])
 - Senior Account Executive - Public Sector, Nordics  at Cohere: label='Nordics, Stockholm, Sweden' but the job's locations are ['Stockholm'] (only ['Sweden'])
+
+### pay-in-posting-but-card-says-not-stated (27)
+- Senior Networking Systems Engineer- Scanning at Censys: 145,000 USD - $175,000
+- Security Researcher - Rapid Response at Censys: 125,000 USD - $150,000
+- Offensive Security Engineer at Censys: 205,000 USD - $250,000
+- Director of Offensive Security at Censys: 250,000 USD - $297,000
+- Manager, Rapid Response at Censys: 195,000 USD - $255,000
 
 ### region-label-wider-than-location (8)
 - Founding Enterprise Account Executive at Clera: label='EMEA, Netherlands' but location='Netherlands (Remote)'
