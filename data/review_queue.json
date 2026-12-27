@@ -18,6 +18,15 @@
   "source": "Ashby"
  },
  {
+  "title": "Software Engineer, Back-End (Open Application)",
+  "company": "Superhuman",
+  "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/79600330-b831-4874-b2ae-dcb3ded59bef",
+  "location": "Remote - Ukraine; Hub - Kyiv",
+  "reason": "quality check: not-a-job-posting",
+  "detail": "Software Engineer, Back-End (Open Application)",
+  "source": "Ashby"
+ },
+ {
   "title": "Visual and Motion Designer",
   "company": "MetaMask",
   "url": "https://job-boards.greenhouse.io/consensys/jobs/8500138",
@@ -61,15 +70,6 @@
   "reason": "quality check: salary-looks-estimated",
   "detail": "$8 per hour • Plus overtime; about $1,000 to $1,400 per month on average",
   "source": "Ashby"
- },
- {
-  "title": "Staff Product Manager, Core UX",
-  "company": "MetaMask",
-  "url": "https://job-boards.greenhouse.io/consensys/jobs/8399928",
-  "location": "United States - Remote, EMEA - Remote",
-  "reason": "quality check: eligibility-contradicts-exclusion",
-  "detail": "label lists ['France', 'Germany', 'Italy'] but note says cannot hire there: The posting says it cannot hire in: France, Italy, Germany.",
-  "source": "Greenhouse"
  },
  {
   "title": "Partner Marketing Lead, Degree",
@@ -138,6 +138,33 @@
   "source": "Greenhouse"
  },
  {
+  "title": "Senior Manager - Software Engineering",
+  "company": "3Cloud",
+  "url": "https://job-boards.greenhouse.io/3cloud/jobs/8972374002?gh_jid=8972374002",
+  "location": "Remote - US",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.0,
+   "office": 3.0
+  },
+  "evidence": [
+   {
+    "signal": "location field",
+    "text": "Remote - US",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "Oversee multiple hybrid pods by aligning architecture and quality expectations, addressing cross-team blockers early, and enabling autonomy through working agreements.",
+    "effect": "hybrid"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review."
+  ],
+  "source": "Greenhouse"
+ },
+ {
   "title": "Senior IT Manager",
   "company": "AcuityMD",
   "url": "https://job-boards.greenhouse.io/acuitymd/jobs/6285275004",
@@ -173,266 +200,6 @@
    "The listing contradicts itself about remote versus office work; needs review.",
    "Occasional office or in-person attendance is mentioned; confirm how often.",
    "The location field names a place but does not say the role is remote there; confirm whether applicants elsewhere are accepted."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Senior Manager - Software Engineering",
-  "company": "3Cloud",
-  "url": "https://job-boards.greenhouse.io/3cloud/jobs/8972374002?gh_jid=8972374002",
-  "location": "Remote - US",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 3.0,
-   "office": 3.0
-  },
-  "evidence": [
-   {
-    "signal": "location field",
-    "text": "Remote - US",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "Oversee multiple hybrid pods by aligning architecture and quality expectations, addressing cross-team blockers early, and enabling autonomy through working agreements.",
-    "effect": "hybrid"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "AMER: Senior Analyst Relations Manager",
-  "company": "Algolia",
-  "url": "https://job-boards.greenhouse.io/algolia/jobs/6288671004",
-  "location": "Remote - United States",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 4.5,
-   "office": 3.8
-  },
-  "evidence": [
-   {
-    "signal": "location field",
-    "text": "Remote - United States",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "Location: US ET Remote (but ideally based in Boston or NYC)",
-    "effect": "remote (weak)"
-   },
-   {
-    "signal": "description (company-level wording)",
-    "text": "We have a global presence with offices in Paris, NYC, London, Sydney and Bucharest, however we also offer many of our team members the option to work remotely either as …",
-    "effect": "unclear"
-   },
-   {
-    "signal": "description",
-    "text": "Positions listed as \"Remote\" are only available for remote work within the specified country.",
-    "effect": "remote"
-   }
-  ],
-  "unresolved": [
-   "The listing mentions hybrid arrangements in general terms; confirm what applies to this role.",
-   "The listing contradicts itself about remote versus office work; needs review."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Enterprise Account Executive, DACH",
-  "company": "Algolia",
-  "url": "https://job-boards.greenhouse.io/algolia/jobs/6275590004",
-  "location": "Remote - Germany",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 4.5,
-   "office": 3.8
-  },
-  "evidence": [
-   {
-    "signal": "location field",
-    "text": "Remote - Germany",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "#LI-Remote",
-    "effect": "remote (weak)"
-   },
-   {
-    "signal": "description (company-level wording)",
-    "text": "We have a global presence with offices in Paris, NYC, London, Sydney and Bucharest, however we also offer many of our team members the option to work remotely either as …",
-    "effect": "unclear"
-   },
-   {
-    "signal": "description",
-    "text": "Positions listed as \"Remote\" are only available for remote work within the specified country.",
-    "effect": "remote"
-   }
-  ],
-  "unresolved": [
-   "The listing mentions hybrid arrangements in general terms; confirm what applies to this role.",
-   "The listing contradicts itself about remote versus office work; needs review.",
-   "The location field lists Remote - Germany, but the listing does not confirm the role is remote there."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Enterprise Account Executive, DACH",
-  "company": "Algolia",
-  "url": "https://job-boards.greenhouse.io/algolia/jobs/6288719004",
-  "location": "Remote - United Kingdom",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 4.5,
-   "office": 3.8
-  },
-  "evidence": [
-   {
-    "signal": "location field",
-    "text": "Remote - United Kingdom",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "#LI-Remote",
-    "effect": "remote (weak)"
-   },
-   {
-    "signal": "description (company-level wording)",
-    "text": "We have a global presence with offices in Paris, NYC, London, Sydney and Bucharest, however we also offer many of our team members the option to work remotely either as …",
-    "effect": "unclear"
-   },
-   {
-    "signal": "description",
-    "text": "Positions listed as \"Remote\" are only available for remote work within the specified country.",
-    "effect": "remote"
-   }
-  ],
-  "unresolved": [
-   "The listing mentions hybrid arrangements in general terms; confirm what applies to this role.",
-   "The listing contradicts itself about remote versus office work; needs review.",
-   "The location field lists Remote - United Kingdom, but the listing does not confirm the role is remote there."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Enterprise Account Executive, DACH",
-  "company": "Algolia",
-  "url": "https://job-boards.greenhouse.io/algolia/jobs/6288718004",
-  "location": "Remote - France",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 4.5,
-   "office": 3.8
-  },
-  "evidence": [
-   {
-    "signal": "location field",
-    "text": "Remote - France",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "#LI-Remote",
-    "effect": "remote (weak)"
-   },
-   {
-    "signal": "description (company-level wording)",
-    "text": "We have a global presence with offices in Paris, NYC, London, Sydney and Bucharest, however we also offer many of our team members the option to work remotely either as …",
-    "effect": "unclear"
-   },
-   {
-    "signal": "description",
-    "text": "Positions listed as \"Remote\" are only available for remote work within the specified country.",
-    "effect": "remote"
-   }
-  ],
-  "unresolved": [
-   "The listing mentions hybrid arrangements in general terms; confirm what applies to this role.",
-   "The listing contradicts itself about remote versus office work; needs review.",
-   "The location field lists Remote - France, but the listing does not confirm the role is remote there."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Solutions Architect",
-  "company": "Algolia",
-  "url": "https://job-boards.greenhouse.io/algolia/jobs/6279733004",
-  "location": "Remote - France",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 4.0,
-   "office": 3.8
-  },
-  "evidence": [
-   {
-    "signal": "location field",
-    "text": "Remote - France",
-    "effect": "remote"
-   },
-   {
-    "signal": "description (company-level wording)",
-    "text": "We have a global presence with offices in Paris, NYC, London, Sydney and Bucharest, however we also offer many of our team members the option to work remotely either as …",
-    "effect": "unclear"
-   },
-   {
-    "signal": "description",
-    "text": "Positions listed as \"Remote\" are only available for remote work within the specified country.",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "depending on the role it may be available with either a hybrid-remote or in-office schedule.",
-    "effect": "hybrid"
-   }
-  ],
-  "unresolved": [
-   "The listing mentions hybrid arrangements in general terms; confirm what applies to this role.",
-   "The listing contradicts itself about remote versus office work; needs review.",
-   "The location field lists Remote - France, but the listing does not confirm the role is remote there."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "VP, Performance Marketing",
-  "company": "Algolia",
-  "url": "https://job-boards.greenhouse.io/algolia/jobs/6301905004",
-  "location": "Remote - United States",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 4.0,
-   "office": 3.8
-  },
-  "evidence": [
-   {
-    "signal": "location field",
-    "text": "Remote - United States",
-    "effect": "remote"
-   },
-   {
-    "signal": "description (company-level wording)",
-    "text": "We have a global presence with offices in Paris, NYC, London, Sydney and Bucharest, however we also offer many of our team members the option to work remotely either as …",
-    "effect": "unclear"
-   },
-   {
-    "signal": "description",
-    "text": "Positions listed as \"Remote\" are only available for remote work within the specified country.",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "depending on the role it may be available with either a hybrid-remote or in-office schedule.",
-    "effect": "hybrid"
-   }
-  ],
-  "unresolved": [
-   "The listing mentions hybrid arrangements in general terms; confirm what applies to this role.",
-   "The listing contradicts itself about remote versus office work; needs review.",
-   "The location field lists Remote - United States, but the listing does not confirm the role is remote there."
   ],
   "source": "Greenhouse"
  },
@@ -748,8 +515,8 @@
  {
   "title": "Sr. Corporate Communications Specialist",
   "company": "Anaplan",
-  "url": "https://job-boards.greenhouse.io/anaplan/jobs/8967684002",
-  "location": "Mumbai, India",
+  "url": "https://job-boards.greenhouse.io/anaplan/jobs/8967688002",
+  "location": "Gurugram, India",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.0,
@@ -775,8 +542,8 @@
  {
   "title": "Sr. Corporate Communications Specialist",
   "company": "Anaplan",
-  "url": "https://job-boards.greenhouse.io/anaplan/jobs/8967688002",
-  "location": "Gurugram, India",
+  "url": "https://job-boards.greenhouse.io/anaplan/jobs/8967684002",
+  "location": "Mumbai, India",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.0,
@@ -796,6 +563,71 @@
   ],
   "unresolved": [
    "The listing contradicts itself about remote versus office work; needs review."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Account Director",
+  "company": "AssemblyAI",
+  "url": "https://job-boards.greenhouse.io/assemblyai/jobs/4761940005",
+  "location": "San Francisco, New York City, London",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.0,
+   "office": 4.0
+  },
+  "evidence": [
+   {
+    "signal": "description",
+    "text": "Must be based in San Francisco, New York City, or London with an expectation of 3 days a week in-office attendance",
+    "effect": "hybrid"
+   },
+   {
+    "signal": "description",
+    "text": "Benefits also include flexible time off, paid parental leave, life and AD&D insurance, short- and long-term disability, an employee assistance program, a 401(k), pre-tax…",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "Benefits also include flexible time off, paid parental leave, life and AD&D insurance, short- and long-term disability, an employee assistance program, a 401(k), pre-tax…",
+    "effect": "on_site"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Commercial Counsel",
+  "company": "AssemblyAI",
+  "url": "https://job-boards.greenhouse.io/assemblyai/jobs/4764412005",
+  "location": "New York City",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.0,
+   "office": 4.0
+  },
+  "evidence": [
+   {
+    "signal": "description",
+    "text": "This role is hybrid, based out of our NYC office (2 days per week).",
+    "effect": "hybrid"
+   },
+   {
+    "signal": "description",
+    "text": "Benefits also include flexible time off, paid parental leave, life and AD&D insurance, short- and long-term disability, an employee assistance program, a 401(k), pre-tax…",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "Benefits also include flexible time off, paid parental leave, life and AD&D insurance, short- and long-term disability, an employee assistance program, a 401(k), pre-tax…",
+    "effect": "on_site"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review.",
+   "The location field names a place but does not say the role is remote there; confirm whether applicants elsewhere are accepted."
   ],
   "source": "Greenhouse"
  },
@@ -876,103 +708,6 @@
   "source": "Greenhouse"
  },
  {
-  "title": "Account Director",
-  "company": "AssemblyAI",
-  "url": "https://job-boards.greenhouse.io/assemblyai/jobs/4761940005",
-  "location": "San Francisco, New York City, London",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 3.0,
-   "office": 4.0
-  },
-  "evidence": [
-   {
-    "signal": "description",
-    "text": "Must be based in San Francisco, New York City, or London with an expectation of 3 days a week in-office attendance",
-    "effect": "hybrid"
-   },
-   {
-    "signal": "description",
-    "text": "Benefits also include flexible time off, paid parental leave, life and AD&D insurance, short- and long-term disability, an employee assistance program, a 401(k), pre-tax…",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "Benefits also include flexible time off, paid parental leave, life and AD&D insurance, short- and long-term disability, an employee assistance program, a 401(k), pre-tax…",
-    "effect": "on_site"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Commercial Counsel",
-  "company": "AssemblyAI",
-  "url": "https://job-boards.greenhouse.io/assemblyai/jobs/4764412005",
-  "location": "New York City",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 3.0,
-   "office": 4.0
-  },
-  "evidence": [
-   {
-    "signal": "description",
-    "text": "This role is hybrid, based out of our NYC office (2 days per week).",
-    "effect": "hybrid"
-   },
-   {
-    "signal": "description",
-    "text": "Benefits also include flexible time off, paid parental leave, life and AD&D insurance, short- and long-term disability, an employee assistance program, a 401(k), pre-tax…",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "Benefits also include flexible time off, paid parental leave, life and AD&D insurance, short- and long-term disability, an employee assistance program, a 401(k), pre-tax…",
-    "effect": "on_site"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review.",
-   "The location field names a place but does not say the role is remote there; confirm whether applicants elsewhere are accepted."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Manufacturing Operations Manager- Modular Data Centers",
-  "company": "Armada",
-  "url": "https://job-boards.greenhouse.io/armada/jobs/5491595008",
-  "location": "Ireland (Remote)",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 6.0,
-   "office": 4.0
-  },
-  "evidence": [
-   {
-    "signal": "location field",
-    "text": "Ireland (Remote)",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "This role is remote-based in Dublin, Ireland.",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "#LI-Hybrid",
-    "effect": "hybrid"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review."
-  ],
-  "source": "Greenhouse"
- },
- {
   "title": "Event Manager, Axios Local Connect",
   "company": "Axios",
   "url": "https://job-boards.greenhouse.io/axios/jobs/8439107",
@@ -1008,43 +743,6 @@
    "The listing contradicts itself about remote versus office work; needs review.",
    "Occasional office or in-person attendance is mentioned; confirm how often.",
    "The listing does not state where applicants must live or be authorised to work."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Head of Global Campaigns",
-  "company": "Asana",
-  "url": "https://job-boards.greenhouse.io/asana/jobs/8447897",
-  "location": "Remote",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 6.5,
-   "office": 9.0
-  },
-  "evidence": [
-   {
-    "signal": "location field",
-    "text": "Remote",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "This role can be fully remote depending on which US state you live in.",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "In-office culinary options to cater to your dietary preferences",
-    "effect": "on_site"
-   },
-   {
-    "signal": "description",
-    "text": "To protect candidates from identity fraud, finalists for remote roles may be asked to verify their identity using a method designated by Asana.",
-    "effect": "remote (weak)"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review."
   ],
   "source": "Greenhouse"
  },
@@ -1086,29 +784,29 @@
   "source": "Greenhouse"
  },
  {
-  "title": "Staff Product Researcher, Strategy & Insights",
-  "company": "Calendly",
-  "url": "https://job-boards.greenhouse.io/calendly/jobs/8987108002",
-  "location": "Remote - US",
+  "title": "Manufacturing Operations Manager- Modular Data Centers",
+  "company": "Armada",
+  "url": "https://job-boards.greenhouse.io/armada/jobs/5491595008",
+  "location": "Ireland (Remote)",
   "reason": "contradictory remote/office information",
   "scores": {
-   "remote": 3.0,
-   "office": 4.5
+   "remote": 6.0,
+   "office": 4.0
   },
   "evidence": [
    {
     "signal": "location field",
-    "text": "Remote - US",
+    "text": "Ireland (Remote)",
     "effect": "remote"
    },
    {
     "signal": "description",
-    "text": "Willingness to travel to San Francisco multiple times per year for in-person collaboration and team meetings.",
-    "effect": "on_site"
+    "text": "This role is remote-based in Dublin, Ireland.",
+    "effect": "remote"
    },
    {
     "signal": "description",
-    "text": "Calendly uses the zip code of an employee's remote work location, or the onsite building location if hybrid, to determine which metropolitan pay range we use.",
+    "text": "#LI-Hybrid",
     "effect": "hybrid"
    }
   ],
@@ -1120,8 +818,8 @@
  {
   "title": "Account Executive, Mid Market",
   "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8983539002",
-  "location": "San Francisco, California, United States",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8987132002",
+  "location": "New York, New York, United States",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.5,
@@ -1145,7 +843,8 @@
    }
   ],
   "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review."
+   "The listing contradicts itself about remote versus office work; needs review.",
+   "The location field names a place but does not say the role is remote there; confirm whether applicants elsewhere are accepted."
   ],
   "source": "Greenhouse"
  },
@@ -1184,8 +883,8 @@
  {
   "title": "Account Executive, Mid Market",
   "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8987132002",
-  "location": "New York, New York, United States",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8983539002",
+  "location": "San Francisco, California, United States",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.5,
@@ -1209,8 +908,7 @@
    }
   ],
   "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review.",
-   "The location field names a place but does not say the role is remote there; confirm whether applicants elsewhere are accepted."
+   "The listing contradicts itself about remote versus office work; needs review."
   ],
   "source": "Greenhouse"
  },
@@ -1281,8 +979,8 @@
  {
   "title": "Banking Specialist",
   "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8968987002",
-  "location": "New York, New York, United States",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8968986002",
+  "location": "San Francisco, California, United States",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.5,
@@ -1313,8 +1011,8 @@
  {
   "title": "Banking Specialist",
   "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8968986002",
-  "location": "San Francisco, California, United States",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8968987002",
+  "location": "New York, New York, United States",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.5,
@@ -1473,38 +1171,6 @@
  {
   "title": "Commissions Analyst",
   "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8983321002",
-  "location": "New York, New York, United States",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 3.5,
-   "office": 3.0
-  },
-  "evidence": [
-   {
-    "signal": "description (mixed office and remote wording)",
-    "text": "We are a hybrid environment that combines the energy and connections of being in the office with the benefits and flexibility of working from home.",
-    "effect": "remote (weak)"
-   },
-   {
-    "signal": "description",
-    "text": "We currently require a minimum of two coordinated days in the office per week, Wednesday and Thursday.",
-    "effect": "hybrid"
-   },
-   {
-    "signal": "description",
-    "text": "As a perk, we also have up to four weeks per year of fully remote work!",
-    "effect": "remote"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Commissions Analyst",
-  "company": "Brex",
   "url": "https://job-boards.greenhouse.io/brex/jobs/8983403002",
   "location": "Vancouver, British Columbia, Canada",
   "reason": "contradictory remote/office information",
@@ -1599,10 +1265,42 @@
   "source": "Greenhouse"
  },
  {
+  "title": "Commissions Analyst",
+  "company": "Brex",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8983321002",
+  "location": "New York, New York, United States",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.5,
+   "office": 3.0
+  },
+  "evidence": [
+   {
+    "signal": "description (mixed office and remote wording)",
+    "text": "We are a hybrid environment that combines the energy and connections of being in the office with the benefits and flexibility of working from home.",
+    "effect": "remote (weak)"
+   },
+   {
+    "signal": "description",
+    "text": "We currently require a minimum of two coordinated days in the office per week, Wednesday and Thursday.",
+    "effect": "hybrid"
+   },
+   {
+    "signal": "description",
+    "text": "As a perk, we also have up to four weeks per year of fully remote work!",
+    "effect": "remote"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review."
+  ],
+  "source": "Greenhouse"
+ },
+ {
   "title": "Director, Fraud Risk & Operations",
   "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8981484002",
-  "location": "Seattle, Washington, United States",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8981468002",
+  "location": "San Francisco, California, United States",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.5,
@@ -1667,8 +1365,8 @@
  {
   "title": "Director, Fraud Risk & Operations",
   "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8981468002",
-  "location": "San Francisco, California, United States",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8981484002",
+  "location": "Seattle, Washington, United States",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.5,
@@ -1797,8 +1495,8 @@
  {
   "title": "Director, Web",
   "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8904377002",
-  "location": "San Francisco, California, United States",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8974425002",
+  "location": "New York, New York, United States",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.5,
@@ -1830,8 +1528,8 @@
  {
   "title": "Director, Web",
   "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8974425002",
-  "location": "New York, New York, United States",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8904377002",
+  "location": "San Francisco, California, United States",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.5,
@@ -1851,6 +1549,71 @@
    {
     "signal": "description",
     "text": "As a perk, we also offer up to four weeks per year of fully remote work.",
+    "effect": "remote"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review.",
+   "The location field names a place but does not say the role is remote there; confirm whether applicants elsewhere are accepted."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Enterprise Account Executive II",
+  "company": "Brex",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8979098002",
+  "location": "Vancouver, British Columbia, Canada",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.5,
+   "office": 3.0
+  },
+  "evidence": [
+   {
+    "signal": "description (mixed office and remote wording)",
+    "text": "We are a hybrid environment that combines the energy and connections of being in the office with the benefits and flexibility of working from home.",
+    "effect": "remote (weak)"
+   },
+   {
+    "signal": "description",
+    "text": "We currently require a minimum of three coordinated days in the office per week, Monday, Wednesday and Thursday.",
+    "effect": "hybrid"
+   },
+   {
+    "signal": "description",
+    "text": "As a perk, we also have up to four weeks per year of fully remote work!",
+    "effect": "remote"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Enterprise Account Executive II",
+  "company": "Brex",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8979094002",
+  "location": "San Francisco, California, United States",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.5,
+   "office": 3.0
+  },
+  "evidence": [
+   {
+    "signal": "description (mixed office and remote wording)",
+    "text": "We are a hybrid environment that combines the energy and connections of being in the office with the benefits and flexibility of working from home.",
+    "effect": "remote (weak)"
+   },
+   {
+    "signal": "description",
+    "text": "We currently require a minimum of three coordinated days in the office per week, Monday, Wednesday and Thursday.",
+    "effect": "hybrid"
+   },
+   {
+    "signal": "description",
+    "text": "As a perk, we also have up to four weeks per year of fully remote work!",
     "effect": "remote"
    }
   ],
@@ -1896,71 +1659,6 @@
  {
   "title": "Enterprise Account Executive II",
   "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8979094002",
-  "location": "San Francisco, California, United States",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 3.5,
-   "office": 3.0
-  },
-  "evidence": [
-   {
-    "signal": "description (mixed office and remote wording)",
-    "text": "We are a hybrid environment that combines the energy and connections of being in the office with the benefits and flexibility of working from home.",
-    "effect": "remote (weak)"
-   },
-   {
-    "signal": "description",
-    "text": "We currently require a minimum of three coordinated days in the office per week, Monday, Wednesday and Thursday.",
-    "effect": "hybrid"
-   },
-   {
-    "signal": "description",
-    "text": "As a perk, we also have up to four weeks per year of fully remote work!",
-    "effect": "remote"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review.",
-   "The location field names a place but does not say the role is remote there; confirm whether applicants elsewhere are accepted."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Enterprise Account Executive II",
-  "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8979098002",
-  "location": "Vancouver, British Columbia, Canada",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 3.5,
-   "office": 3.0
-  },
-  "evidence": [
-   {
-    "signal": "description (mixed office and remote wording)",
-    "text": "We are a hybrid environment that combines the energy and connections of being in the office with the benefits and flexibility of working from home.",
-    "effect": "remote (weak)"
-   },
-   {
-    "signal": "description",
-    "text": "We currently require a minimum of three coordinated days in the office per week, Monday, Wednesday and Thursday.",
-    "effect": "hybrid"
-   },
-   {
-    "signal": "description",
-    "text": "As a perk, we also have up to four weeks per year of fully remote work!",
-    "effect": "remote"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Enterprise Account Executive II",
-  "company": "Brex",
   "url": "https://job-boards.greenhouse.io/brex/jobs/8979100002",
   "location": "Seattle, Washington, United States",
   "reason": "contradictory remote/office information",
@@ -1988,70 +1686,6 @@
   "unresolved": [
    "The listing contradicts itself about remote versus office work; needs review.",
    "The location field names a place but does not say the role is remote there; confirm whether applicants elsewhere are accepted."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Enterprise Customer Success Manager",
-  "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8993718002",
-  "location": "San Francisco, California, United States",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 3.5,
-   "office": 3.0
-  },
-  "evidence": [
-   {
-    "signal": "description (mixed office and remote wording)",
-    "text": "We are a hybrid environment that combines the energy and connections of being in the office with the benefits and flexibility of working from home.",
-    "effect": "remote (weak)"
-   },
-   {
-    "signal": "description",
-    "text": "We currently require a minimum of three coordinated days in the office per week, Monday, Wednesday and Thursday.",
-    "effect": "hybrid"
-   },
-   {
-    "signal": "description",
-    "text": "As a perk, we also have up to four weeks per year of fully remote work!",
-    "effect": "remote"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Enterprise Customer Success Manager",
-  "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8993783002",
-  "location": "Seattle, Washington, United States",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 3.5,
-   "office": 3.0
-  },
-  "evidence": [
-   {
-    "signal": "description (mixed office and remote wording)",
-    "text": "We are a hybrid environment that combines the energy and connections of being in the office with the benefits and flexibility of working from home.",
-    "effect": "remote (weak)"
-   },
-   {
-    "signal": "description",
-    "text": "We currently require a minimum of three coordinated days in the office per week, Monday, Wednesday and Thursday.",
-    "effect": "hybrid"
-   },
-   {
-    "signal": "description",
-    "text": "As a perk, we also have up to four weeks per year of fully remote work!",
-    "effect": "remote"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review."
   ],
   "source": "Greenhouse"
  },
@@ -2092,8 +1726,72 @@
  {
   "title": "Enterprise Customer Success Manager",
   "company": "Brex",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8993718002",
+  "location": "San Francisco, California, United States",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.5,
+   "office": 3.0
+  },
+  "evidence": [
+   {
+    "signal": "description (mixed office and remote wording)",
+    "text": "We are a hybrid environment that combines the energy and connections of being in the office with the benefits and flexibility of working from home.",
+    "effect": "remote (weak)"
+   },
+   {
+    "signal": "description",
+    "text": "We currently require a minimum of three coordinated days in the office per week, Monday, Wednesday and Thursday.",
+    "effect": "hybrid"
+   },
+   {
+    "signal": "description",
+    "text": "As a perk, we also have up to four weeks per year of fully remote work!",
+    "effect": "remote"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Enterprise Customer Success Manager",
+  "company": "Brex",
   "url": "https://job-boards.greenhouse.io/brex/jobs/8993763002",
   "location": "New York, New York, United States",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.5,
+   "office": 3.0
+  },
+  "evidence": [
+   {
+    "signal": "description (mixed office and remote wording)",
+    "text": "We are a hybrid environment that combines the energy and connections of being in the office with the benefits and flexibility of working from home.",
+    "effect": "remote (weak)"
+   },
+   {
+    "signal": "description",
+    "text": "We currently require a minimum of three coordinated days in the office per week, Monday, Wednesday and Thursday.",
+    "effect": "hybrid"
+   },
+   {
+    "signal": "description",
+    "text": "As a perk, we also have up to four weeks per year of fully remote work!",
+    "effect": "remote"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Enterprise Customer Success Manager",
+  "company": "Brex",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8993783002",
+  "location": "Seattle, Washington, United States",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.5,
@@ -2188,38 +1886,6 @@
  {
   "title": "Finance Manager, Commissions",
   "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8973041002",
-  "location": "New York, New York, United States",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 3.5,
-   "office": 3.0
-  },
-  "evidence": [
-   {
-    "signal": "description (mixed office and remote wording)",
-    "text": "We are a hybrid environment that combines the energy and connections of being in the office with the benefits and flexibility of working from home.",
-    "effect": "remote (weak)"
-   },
-   {
-    "signal": "description",
-    "text": "We currently require a minimum of three coordinated days in the office per week, Monday, Wednesday and Thursday.",
-    "effect": "hybrid"
-   },
-   {
-    "signal": "description",
-    "text": "As a perk, we also have up to four weeks per year of fully remote work!",
-    "effect": "remote"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Finance Manager, Commissions",
-  "company": "Brex",
   "url": "https://job-boards.greenhouse.io/brex/jobs/8973058002",
   "location": "Seattle, Washington, United States",
   "reason": "contradictory remote/office information",
@@ -2282,9 +1948,9 @@
   "source": "Greenhouse"
  },
  {
-  "title": "GRC Engineer II",
+  "title": "Finance Manager, Commissions",
   "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8978901002",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8973041002",
   "location": "New York, New York, United States",
   "reason": "contradictory remote/office information",
   "scores": {
@@ -2316,8 +1982,8 @@
  {
   "title": "GRC Engineer II",
   "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8980161002",
-  "location": "Seattle, Washington, United States",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8980165002",
+  "location": "Vancouver, British Columbia, Canada",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.5,
@@ -2380,8 +2046,8 @@
  {
   "title": "GRC Engineer II",
   "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8980165002",
-  "location": "Vancouver, British Columbia, Canada",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8980161002",
+  "location": "Seattle, Washington, United States",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.5,
@@ -2410,42 +2076,10 @@
   "source": "Greenhouse"
  },
  {
-  "title": "GTM Systems Lead",
+  "title": "GRC Engineer II",
   "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8972920002",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8978901002",
   "location": "New York, New York, United States",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 3.5,
-   "office": 3.0
-  },
-  "evidence": [
-   {
-    "signal": "description (mixed office and remote wording)",
-    "text": "We are a hybrid environment that combines the energy and connections of being in the office with the benefits and flexibility of working from home.",
-    "effect": "remote (weak)"
-   },
-   {
-    "signal": "description",
-    "text": "We currently require a minimum of three coordinated days in the office per week, Monday, Wednesday and Thursday.",
-    "effect": "hybrid"
-   },
-   {
-    "signal": "description",
-    "text": "As a perk, we also have up to four weeks per year of fully remote work!",
-    "effect": "remote"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "GTM Systems Lead",
-  "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8971763002",
-  "location": "San Francisco, California, United States",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.5,
@@ -2538,10 +2172,74 @@
   "source": "Greenhouse"
  },
  {
+  "title": "GTM Systems Lead",
+  "company": "Brex",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8971763002",
+  "location": "San Francisco, California, United States",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.5,
+   "office": 3.0
+  },
+  "evidence": [
+   {
+    "signal": "description (mixed office and remote wording)",
+    "text": "We are a hybrid environment that combines the energy and connections of being in the office with the benefits and flexibility of working from home.",
+    "effect": "remote (weak)"
+   },
+   {
+    "signal": "description",
+    "text": "We currently require a minimum of three coordinated days in the office per week, Monday, Wednesday and Thursday.",
+    "effect": "hybrid"
+   },
+   {
+    "signal": "description",
+    "text": "As a perk, we also have up to four weeks per year of fully remote work!",
+    "effect": "remote"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "GTM Systems Lead",
+  "company": "Brex",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8972920002",
+  "location": "New York, New York, United States",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.5,
+   "office": 3.0
+  },
+  "evidence": [
+   {
+    "signal": "description (mixed office and remote wording)",
+    "text": "We are a hybrid environment that combines the energy and connections of being in the office with the benefits and flexibility of working from home.",
+    "effect": "remote (weak)"
+   },
+   {
+    "signal": "description",
+    "text": "We currently require a minimum of three coordinated days in the office per week, Monday, Wednesday and Thursday.",
+    "effect": "hybrid"
+   },
+   {
+    "signal": "description",
+    "text": "As a perk, we also have up to four weeks per year of fully remote work!",
+    "effect": "remote"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review."
+  ],
+  "source": "Greenhouse"
+ },
+ {
   "title": "International Counsel",
   "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8977322002",
-  "location": "New York, New York, United States",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8977362002",
+  "location": "San Francisco, California, United States",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.5,
@@ -2604,8 +2302,8 @@
  {
   "title": "International Counsel",
   "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8977362002",
-  "location": "San Francisco, California, United States",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8977322002",
+  "location": "New York, New York, United States",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.5,
@@ -2668,8 +2366,8 @@
  {
   "title": "Lifecycle Marketing Manager, Retention and Integrated Campaigns",
   "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8965506002",
-  "location": "San Francisco, California, United States",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8965545002",
+  "location": "New York, New York, United States",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.5,
@@ -2700,8 +2398,8 @@
  {
   "title": "Lifecycle Marketing Manager, Retention and Integrated Campaigns",
   "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8965545002",
-  "location": "New York, New York, United States",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8965506002",
+  "location": "San Francisco, California, United States",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.5,
@@ -2796,8 +2494,8 @@
  {
   "title": "Mid-Market Customer Success Manager",
   "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8963126002",
-  "location": "San Francisco, California, United States",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8963128002",
+  "location": "Seattle, Washington, United States",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.5,
@@ -2870,8 +2568,8 @@
  {
   "title": "Mid-Market Customer Success Manager",
   "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8963128002",
-  "location": "Seattle, Washington, United States",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8963126002",
+  "location": "San Francisco, California, United States",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.5,
@@ -2939,8 +2637,8 @@
  {
   "title": "Privacy Program Manager",
   "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8997957002",
-  "location": "San Francisco, California, United States",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8997326002",
+  "location": "New York, New York, United States",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.5,
@@ -3003,8 +2701,8 @@
  {
   "title": "Privacy Program Manager",
   "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8997326002",
-  "location": "New York, New York, United States",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8997957002",
+  "location": "San Francisco, California, United States",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.5,
@@ -3035,8 +2733,8 @@
  {
   "title": "Product Counsel, Spend Software",
   "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8996111002",
-  "location": "New York, New York, United States",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8995875002",
+  "location": "San Francisco, California, United States",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.5,
@@ -3099,8 +2797,8 @@
  {
   "title": "Product Counsel, Spend Software",
   "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8995875002",
-  "location": "San Francisco, California, United States",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8996111002",
+  "location": "New York, New York, United States",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.5,
@@ -3227,8 +2925,8 @@
  {
   "title": "Senior Manager, Enterprise Customer Success",
   "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8999727002",
-  "location": "Vancouver, British Columbia, Canada",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8999721002",
+  "location": "New York, New York, United States",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.5,
@@ -3252,7 +2950,9 @@
    }
   ],
   "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review."
+   "The listing contradicts itself about remote versus office work; needs review.",
+   "The location field and the description disagree about where applicants can be; check the employer's wording.",
+   "Eligibility wording conflicts inside the listing."
   ],
   "source": "Greenhouse"
  },
@@ -3291,8 +2991,8 @@
  {
   "title": "Senior Manager, Enterprise Customer Success",
   "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8999721002",
-  "location": "New York, New York, United States",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8999726002",
+  "location": "Seattle, Washington, United States",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.5,
@@ -3316,17 +3016,15 @@
    }
   ],
   "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review.",
-   "The location field and the description disagree about where applicants can be; check the employer's wording.",
-   "Eligibility wording conflicts inside the listing."
+   "The listing contradicts itself about remote versus office work; needs review."
   ],
   "source": "Greenhouse"
  },
  {
   "title": "Senior Manager, Enterprise Customer Success",
   "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8999726002",
-  "location": "Seattle, Washington, United States",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8999727002",
+  "location": "Vancouver, British Columbia, Canada",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.5,
@@ -3485,8 +3183,8 @@
  {
   "title": "Senior Revenue Operations Analyst- Strategy & Planning",
   "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8996086002",
-  "location": "San Francisco, California, United States",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8996095002",
+  "location": "Seattle, Washington, United States",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.5,
@@ -3549,8 +3247,8 @@
  {
   "title": "Senior Revenue Operations Analyst- Strategy & Planning",
   "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8996095002",
-  "location": "Seattle, Washington, United States",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8996086002",
+  "location": "San Francisco, California, United States",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.5,
@@ -3570,6 +3268,38 @@
    {
     "signal": "description",
     "text": "As a perk, we also have up to four weeks per year of fully remote work.",
+    "effect": "remote"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Senior Software Engineer, Cloud Infrastructure",
+  "company": "Brex",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8983606002",
+  "location": "Seattle, Washington, United States",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.5,
+   "office": 3.0
+  },
+  "evidence": [
+   {
+    "signal": "description (mixed office and remote wording)",
+    "text": "We are a hybrid environment that combines the energy and connections of being in the office with the benefits and flexibility of working from home.",
+    "effect": "remote (weak)"
+   },
+   {
+    "signal": "description",
+    "text": "We currently require a minimum of three coordinated days in the office per week, Monday, Wednesday and Thursday.",
+    "effect": "hybrid"
+   },
+   {
+    "signal": "description",
+    "text": "As a perk, we also have up to four weeks per year of fully remote work!",
     "effect": "remote"
    }
   ],
@@ -3643,10 +3373,42 @@
   "source": "Greenhouse"
  },
  {
-  "title": "Senior Software Engineer, Cloud Infrastructure",
+  "title": "Senior Solutions Architect",
   "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8983606002",
-  "location": "Seattle, Washington, United States",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8971423002",
+  "location": "Vancouver, British Columbia, Canada",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.5,
+   "office": 3.0
+  },
+  "evidence": [
+   {
+    "signal": "description (mixed office and remote wording)",
+    "text": "We are a hybrid environment that combines the energy and connections of being in the office with the benefits and flexibility of working from home.",
+    "effect": "remote (weak)"
+   },
+   {
+    "signal": "description",
+    "text": "We currently require a minimum of three coordinated days in the office per week, Monday, Wednesday and Thursday.",
+    "effect": "hybrid"
+   },
+   {
+    "signal": "description",
+    "text": "As a perk, we also have up to four weeks per year of fully remote work!",
+    "effect": "remote"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Senior Solutions Architect",
+  "company": "Brex",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8971403002",
+  "location": "New York, New York, United States",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.5,
@@ -3739,106 +3501,10 @@
   "source": "Greenhouse"
  },
  {
-  "title": "Senior Solutions Architect",
-  "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8971403002",
-  "location": "New York, New York, United States",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 3.5,
-   "office": 3.0
-  },
-  "evidence": [
-   {
-    "signal": "description (mixed office and remote wording)",
-    "text": "We are a hybrid environment that combines the energy and connections of being in the office with the benefits and flexibility of working from home.",
-    "effect": "remote (weak)"
-   },
-   {
-    "signal": "description",
-    "text": "We currently require a minimum of three coordinated days in the office per week, Monday, Wednesday and Thursday.",
-    "effect": "hybrid"
-   },
-   {
-    "signal": "description",
-    "text": "As a perk, we also have up to four weeks per year of fully remote work!",
-    "effect": "remote"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Senior Solutions Architect",
-  "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8971423002",
-  "location": "Vancouver, British Columbia, Canada",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 3.5,
-   "office": 3.0
-  },
-  "evidence": [
-   {
-    "signal": "description (mixed office and remote wording)",
-    "text": "We are a hybrid environment that combines the energy and connections of being in the office with the benefits and flexibility of working from home.",
-    "effect": "remote (weak)"
-   },
-   {
-    "signal": "description",
-    "text": "We currently require a minimum of three coordinated days in the office per week, Monday, Wednesday and Thursday.",
-    "effect": "hybrid"
-   },
-   {
-    "signal": "description",
-    "text": "As a perk, we also have up to four weeks per year of fully remote work!",
-    "effect": "remote"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review."
-  ],
-  "source": "Greenhouse"
- },
- {
   "title": "Senior Solutions Consultant",
   "company": "Brex",
   "url": "https://job-boards.greenhouse.io/brex/jobs/8974944002",
   "location": "New York, New York, United States",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 3.5,
-   "office": 3.0
-  },
-  "evidence": [
-   {
-    "signal": "description (mixed office and remote wording)",
-    "text": "We are a hybrid environment that combines the energy and connections of being in the office with the benefits and flexibility of working from home.",
-    "effect": "remote (weak)"
-   },
-   {
-    "signal": "description",
-    "text": "We currently require a minimum of three coordinated days in the office per week, Monday, Wednesday and Thursday.",
-    "effect": "hybrid"
-   },
-   {
-    "signal": "description",
-    "text": "As a perk, we also have up to four weeks per year of fully remote work!",
-    "effect": "remote"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Senior Solutions Consultant",
-  "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8974950002",
-  "location": "Vancouver, British Columbia, Canada",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.5,
@@ -3931,10 +3597,42 @@
   "source": "Greenhouse"
  },
  {
+  "title": "Senior Solutions Consultant",
+  "company": "Brex",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8974950002",
+  "location": "Vancouver, British Columbia, Canada",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.5,
+   "office": 3.0
+  },
+  "evidence": [
+   {
+    "signal": "description (mixed office and remote wording)",
+    "text": "We are a hybrid environment that combines the energy and connections of being in the office with the benefits and flexibility of working from home.",
+    "effect": "remote (weak)"
+   },
+   {
+    "signal": "description",
+    "text": "We currently require a minimum of three coordinated days in the office per week, Monday, Wednesday and Thursday.",
+    "effect": "hybrid"
+   },
+   {
+    "signal": "description",
+    "text": "As a perk, we also have up to four weeks per year of fully remote work!",
+    "effect": "remote"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review."
+  ],
+  "source": "Greenhouse"
+ },
+ {
   "title": "Solutions Consultant, Banking",
   "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8968888002",
-  "location": "Vancouver, British Columbia, Canada",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8968805002",
+  "location": "Seattle, Washington, United States",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.5,
@@ -3997,8 +3695,8 @@
  {
   "title": "Solutions Consultant, Banking",
   "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8968796002",
-  "location": "San Francisco, California, United States",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8968888002",
+  "location": "Vancouver, British Columbia, Canada",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.5,
@@ -4029,8 +3727,8 @@
  {
   "title": "Solutions Consultant, Banking",
   "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8968805002",
-  "location": "Seattle, Washington, United States",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8968796002",
+  "location": "San Francisco, California, United States",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.5,
@@ -4157,38 +3855,6 @@
  {
   "title": "Staff Product Manager, Growth (Onboarding & Credit)",
   "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8980176002",
-  "location": "New York, New York, United States",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 3.5,
-   "office": 3.0
-  },
-  "evidence": [
-   {
-    "signal": "description (mixed office and remote wording)",
-    "text": "We are a hybrid environment that combines the energy and connections of being in the office with the benefits and flexibility of working from home.",
-    "effect": "remote (weak)"
-   },
-   {
-    "signal": "description",
-    "text": "We currently require a minimum of three coordinated days in the office per week, Monday, Wednesday and Thursday.",
-    "effect": "hybrid"
-   },
-   {
-    "signal": "description",
-    "text": "As a perk, we also have up to four weeks per year of fully remote work!",
-    "effect": "remote"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Staff Product Manager, Growth (Onboarding & Credit)",
-  "company": "Brex",
   "url": "https://job-boards.greenhouse.io/brex/jobs/8980173002",
   "location": "San Francisco, California, United States",
   "reason": "contradictory remote/office information",
@@ -4251,10 +3917,42 @@
   "source": "Greenhouse"
  },
  {
+  "title": "Staff Product Manager, Growth (Onboarding & Credit)",
+  "company": "Brex",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8980176002",
+  "location": "New York, New York, United States",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.5,
+   "office": 3.0
+  },
+  "evidence": [
+   {
+    "signal": "description (mixed office and remote wording)",
+    "text": "We are a hybrid environment that combines the energy and connections of being in the office with the benefits and flexibility of working from home.",
+    "effect": "remote (weak)"
+   },
+   {
+    "signal": "description",
+    "text": "We currently require a minimum of three coordinated days in the office per week, Monday, Wednesday and Thursday.",
+    "effect": "hybrid"
+   },
+   {
+    "signal": "description",
+    "text": "As a perk, we also have up to four weeks per year of fully remote work!",
+    "effect": "remote"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review."
+  ],
+  "source": "Greenhouse"
+ },
+ {
   "title": "Talent Brand Manager",
   "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8970830002",
-  "location": "New York, New York, United States",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8965434002",
+  "location": "San Francisco, California, United States",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.5,
@@ -4285,8 +3983,8 @@
  {
   "title": "Talent Brand Manager",
   "company": "Brex",
-  "url": "https://job-boards.greenhouse.io/brex/jobs/8965434002",
-  "location": "San Francisco, California, United States",
+  "url": "https://job-boards.greenhouse.io/brex/jobs/8970830002",
+  "location": "New York, New York, United States",
   "reason": "contradictory remote/office information",
   "scores": {
    "remote": 3.5,
@@ -4423,43 +4121,6 @@
   "source": "Greenhouse"
  },
  {
-  "title": "Senior Manager, Learning Programs & Training Delivery",
-  "company": "Chime",
-  "url": "https://boards.greenhouse.io/chime/jobs/8975337002?gh_jid=8975337002",
-  "location": "Remote, USA",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 3.5,
-   "office": 6.0
-  },
-  "evidence": [
-   {
-    "signal": "location field",
-    "text": "Remote, USA",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "#LI-Remote #LI-AM1",
-    "effect": "remote (weak)"
-   },
-   {
-    "signal": "description",
-    "text": "🏢 Our in-office work policy is designed to keep you connected",
-    "effect": "on_site"
-   },
-   {
-    "signal": "description",
-    "text": "with four days a week in the office and Fridays from home for those near one of our offices, plus team and company-wide events depending on location.",
-    "effect": "hybrid"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review."
-  ],
-  "source": "Greenhouse"
- },
- {
   "title": "Bilingual Customer Content Specialist",
   "company": "Cision",
   "url": "https://job-boards.eu.greenhouse.io/cision/jobs/5082076101",
@@ -4479,6 +4140,38 @@
     "signal": "description",
     "text": "Hybrid work model based on performance and career progression",
     "effect": "hybrid"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Sr. Manager, NERC & Regulatory Compliance",
+  "company": "Clēnera, LLC",
+  "url": "https://job-boards.greenhouse.io/clenera/jobs/5315033007",
+  "location": "Boise, Idaho, United States; Remote",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.0,
+   "office": 3.0
+  },
+  "evidence": [
+   {
+    "signal": "location field",
+    "text": "Boise, Idaho, United States; Remote",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "Strong preference for this role to be based in Boise, so priority will be given to those candidates in the Boise area or willing to relocate to the Boise area.",
+    "effect": "on_site"
+   },
+   {
+    "signal": "description",
+    "text": "Relocation Packages Negotiable",
+    "effect": "on_site"
    }
   ],
   "unresolved": [
@@ -4520,38 +4213,6 @@
   ],
   "unresolved": [
    "Applicants must live near an office; confirm whether office attendance is expected.",
-   "The listing contradicts itself about remote versus office work; needs review."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Sr. Manager, NERC & Regulatory Compliance",
-  "company": "Clēnera, LLC",
-  "url": "https://job-boards.greenhouse.io/clenera/jobs/5315033007",
-  "location": "Boise, Idaho, United States; Remote",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 3.0,
-   "office": 3.0
-  },
-  "evidence": [
-   {
-    "signal": "location field",
-    "text": "Boise, Idaho, United States; Remote",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "Strong preference for this role to be based in Boise, so priority will be given to those candidates in the Boise area or willing to relocate to the Boise area.",
-    "effect": "on_site"
-   },
-   {
-    "signal": "description",
-    "text": "Relocation Packages Negotiable",
-    "effect": "on_site"
-   }
-  ],
-  "unresolved": [
    "The listing contradicts itself about remote versus office work; needs review."
   ],
   "source": "Greenhouse"
@@ -4624,80 +4285,6 @@
   "source": "Greenhouse"
  },
  {
-  "title": "Director, Revenue Marketing",
-  "company": "Descript",
-  "url": "https://boards.greenhouse.io/descript/jobs/8225681003?gh_jid=8225681003",
-  "location": "San Francisco, CA or Remote, US ",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 5.0,
-   "office": 6.0
-  },
-  "evidence": [
-   {
-    "signal": "location field",
-    "text": "San Francisco, CA or Remote, US",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "We use the zip code of an employee's remote work location to determine which pay range we use.",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "We're hiring for a mix of remote roles and hybrid roles.",
-    "effect": "remote (weak)"
-   },
-   {
-    "signal": "description",
-    "text": "For those who are remote, we have a handful of opportunities throughout the year for in person collaboration.",
-    "effect": "on_site"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Senior Campaign Marketing Manager",
-  "company": "Descript",
-  "url": "https://boards.greenhouse.io/descript/jobs/8210978003?gh_jid=8210978003",
-  "location": "San Francisco, CA or Remote, US ",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 5.0,
-   "office": 6.0
-  },
-  "evidence": [
-   {
-    "signal": "location field",
-    "text": "San Francisco, CA or Remote, US",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "We use the zip code of an employee's remote work location to determine which pay range we use.",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "We're hiring for a mix of remote roles and hybrid roles.",
-    "effect": "remote (weak)"
-   },
-   {
-    "signal": "description",
-    "text": "For those who are remote, we have a handful of opportunities throughout the year for in person collaboration.",
-    "effect": "on_site"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review."
-  ],
-  "source": "Greenhouse"
- },
- {
   "title": "QA Automation Engineer, Oracle ERP",
   "company": "Discord",
   "url": "https://job-boards.greenhouse.io/discord/jobs/8987422002",
@@ -4727,6 +4314,168 @@
   "unresolved": [
    "The listing contradicts itself about remote versus office work; needs review.",
    "The location field lists San Francisco Bay Area or Remote (U.S.), but the listing does not confirm the role is remote there."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Group Director, Paid Social (Client Partnership)",
+  "company": "DEPT®",
+  "url": "https://job-boards.greenhouse.io/dept/jobs/8464714",
+  "location": "US - Remote",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.5,
+   "office": 4.0
+  },
+  "evidence": [
+   {
+    "signal": "location field",
+    "text": "US - Remote",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "#LI-Hybrid #LI-Remote",
+    "effect": "hybrid"
+   },
+   {
+    "signal": "description",
+    "text": "US Remote Range",
+    "effect": "remote (weak)"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Senior Manager, Paid Social",
+  "company": "DEPT®",
+  "url": "https://job-boards.greenhouse.io/dept/jobs/8508279",
+  "location": "US (Remote)",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.5,
+   "office": 4.0
+  },
+  "evidence": [
+   {
+    "signal": "location field",
+    "text": "US (Remote)",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "#LI-Hybrid #LI-Remote",
+    "effect": "hybrid"
+   },
+   {
+    "signal": "description",
+    "text": "US Remote Range",
+    "effect": "remote (weak)"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Manager I, Engineering - Error Tracking",
+  "company": "Datadog",
+  "url": "https://job-boards.greenhouse.io/datadog/jobs/8497765",
+  "location": "Madrid, Spain; Paris, France",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.0,
+   "office": 4.0
+  },
+  "evidence": [
+   {
+    "signal": "description",
+    "text": "As Engineering Manager, you'll lead a distributed team of engineers and partner with Product to shape a developer-facing product used by customers to investigate and res…",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "Lead, support, and grow a distributed team of engineers, including senior engineers, through coaching, feedback, and hiring.",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "#LI-Hybrid",
+    "effect": "hybrid"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review.",
+   "The location field names a place but does not say the role is remote there; confirm whether applicants elsewhere are accepted."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Senior Sales Engineer - SoCal",
+  "company": "Datadog",
+  "url": "https://job-boards.greenhouse.io/datadog/jobs/8417709",
+  "location": "California, USA, Remote",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.0,
+   "office": 4.0
+  },
+  "evidence": [
+   {
+    "signal": "location field",
+    "text": "California, USA, Remote",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "#LI-Hybrid",
+    "effect": "hybrid"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Associate Systems Administrator, Remote Field Services - Greenfield",
+  "company": "Carvana",
+  "url": "https://job-boards.greenhouse.io/carvana/jobs/8510270",
+  "location": "Indianapolis, IN",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 2.5,
+   "office": 4.0
+  },
+  "evidence": [
+   {
+    "signal": "title",
+    "text": "Associate Systems Administrator, Remote Field Services - Greenfield",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "THIS IS A 100% ON-SITE POSITION (Monday through Friday)",
+    "effect": "on_site"
+   },
+   {
+    "signal": "description",
+    "text": "Travel up to 60% to help set up and support new and existing remote Carvana Locations to include (desktop, server, network, security surveillance, and AV).",
+    "effect": "remote (weak)"
+   },
+   {
+    "signal": "description",
+    "text": "Coordinate with 3rd party vendors, IT providers and other business units for any specific requirements or on-site installation or upgrade.",
+    "effect": "on_site"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review.",
+   "The location field names a place but does not say the role is remote there; confirm whether applicants elsewhere are accepted."
   ],
   "source": "Greenhouse"
  },
@@ -4765,6 +4514,207 @@
   "unresolved": [
    "The listing contradicts itself about remote versus office work; needs review.",
    "The listing does not state where applicants must live or be authorised to work."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Senior Customer Engineer SLED (Chicago or St Louis)",
+  "company": "Cloudflare",
+  "url": "https://boards.greenhouse.io/cloudflare/jobs/8495498?gh_jid=8495498",
+  "location": "Hybrid",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.0,
+   "office": 4.0
+  },
+  "evidence": [
+   {
+    "signal": "location field",
+    "text": "Hybrid",
+    "effect": "hybrid"
+   },
+   {
+    "signal": "description",
+    "text": "This is a work-from-home 100% remote role",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "Commuter Spending Accounts",
+    "effect": "on_site"
+   },
+   {
+    "signal": "description (occasional attendance)",
+    "text": "Please note that applicants who progress to the offer stage of the interview process may be asked to attend an in-person interview within one of the Cloudflare Offices o…",
+    "effect": "occasional"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review.",
+   "The listing does not state where applicants must live or be authorised to work."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Actuarial Data Scientist – Insurance Analytics",
+  "company": "EPIC Brokers",
+  "url": "https://job-boards.greenhouse.io/edgewoodpartnersinsurancecenter/jobs/8957643002",
+  "location": "Remote US Based",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.5,
+   "office": 3.0
+  },
+  "evidence": [
+   {
+    "signal": "location field",
+    "text": "Remote US Based",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "LOCATION: This role can be fully remote, or hybrid in one of our EPIC offices.",
+    "effect": "hybrid"
+   },
+   {
+    "signal": "description",
+    "text": "#LI-Remote",
+    "effect": "remote (weak)"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review.",
+   "The location field lists Remote US Based, but the listing does not confirm the role is remote there."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Commercial Insurance Account Manager - Real Estate",
+  "company": "EPIC Brokers",
+  "url": "https://job-boards.greenhouse.io/edgewoodpartnersinsurancecenter/jobs/8996676002",
+  "location": "8101 East Prentice Avenue Suite 410,  Greenwood Village, CO 80111",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.0,
+   "office": 2.0
+  },
+  "evidence": [
+   {
+    "signal": "description",
+    "text": "LOCATION: Primarily in-office: This role must work in our Greenwood Village, CO office .",
+    "effect": "on_site"
+   },
+   {
+    "signal": "description",
+    "text": "Candidates can work from home up to five days every month, with the entire month of August being flexible.",
+    "effect": "remote"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review.",
+   "The location field names a place but does not say the role is remote there; confirm whether applicants elsewhere are accepted."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Insurance Account Support (Entry-Level)",
+  "company": "EPIC Brokers",
+  "url": "https://job-boards.greenhouse.io/edgewoodpartnersinsurancecenter/jobs/8996677002",
+  "location": "8101 East Prentice Avenue Suite 410,  Greenwood Village, CO 80111",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.0,
+   "office": 2.0
+  },
+  "evidence": [
+   {
+    "signal": "description",
+    "text": "LOCATION: Primarily in-office: This role must work in our Greenwood Village, CO office .",
+    "effect": "on_site"
+   },
+   {
+    "signal": "description",
+    "text": "Candidates can work from home up to five days every month, with the entire month of August being flexible.",
+    "effect": "remote"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review.",
+   "The location field names a place but does not say the role is remote there; confirm whether applicants elsewhere are accepted."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Workplace Experience Manager",
+  "company": "Elastic",
+  "url": "https://job-boards.greenhouse.io/elastic/jobs/8435426",
+  "location": "Barcelona, Spain",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 2.3,
+   "office": 2.0
+  },
+  "evidence": [
+   {
+    "signal": "description",
+    "text": "Preferred location in Barcelona with 3+ days a week in office.",
+    "effect": "on_site"
+   },
+   {
+    "signal": "description (occasional attendance)",
+    "text": "Support management of Desana, Offsites, New Hire communications and office/facility management best practices across the region.",
+    "effect": "occasional"
+   },
+   {
+    "signal": "description",
+    "text": "As a distributed company, diversity drives our identity.",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "Ability to craft your calendar with flexible locations and schedules for many roles",
+    "effect": "remote (weak)"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review.",
+   "Occasional office or in-person attendance is mentioned; confirm how often.",
+   "The location field and the description disagree about where applicants can be; check the employer's wording.",
+   "The posting says it cannot hire in: Belarus, Cuba, Iran, South Korea, Syria, Russia and others.",
+   "Eligibility wording conflicts inside the listing."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Strategic Account Development Executive - Platform Innovation",
+  "company": "DoorDash USA",
+  "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8465245",
+  "location": "Chicago, IL; New York, NY; San Diego, CA; Los Angeles, CA; San Francisco, CA; Sacramento, CA",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.0,
+   "office": 4.0
+  },
+  "evidence": [
+   {
+    "signal": "description",
+    "text": "This role is hybrid field and remote, spending a minimum of 3 days per week in territory engaging directly with restaurant owners, operators, and executive decision-make…",
+    "effect": "hybrid"
+   },
+   {
+    "signal": "description",
+    "text": "Travel across your region (up to 60%), while we offer flexible hours and options to work from home.",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "That's why we offer a comprehensive benefits package to all regular employees, which includes a 401(k) plan with employer matching, 16 weeks of paid parental leave, well…",
+    "effect": "on_site"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review.",
+   "The location field names a place but does not say the role is remote there; confirm whether applicants elsewhere are accepted."
   ],
   "source": "Greenhouse"
  }

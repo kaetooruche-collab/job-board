@@ -1,23 +1,23 @@
-# Quality report, 2026-12-27T05:35+00:00
+# Quality report, 2026-12-27T13:04+00:00
 
 - Published: **1992**
 - Held back by a quality rule (not published): **8**
-- Warnings (published, but look): **67**
+- Warnings (published, but look): **69**
 
 ## Held back
 
-### eligibility-contradicts-exclusion (4)
+### eligibility-contradicts-exclusion (3)
 - Visual and Motion Designer at MetaMask: label lists ['France', 'Germany', 'Italy'] but note says cannot hire there: The posting says it cannot hire in: France, Italy, Germany.
 - Engineering Manager, Rewards at MetaMask: label lists ['France', 'Germany', 'Italy'] but note says cannot hire there: The posting says it cannot hire in: France, Italy, Germany.
 - Product Designer, Money at MetaMask: label lists ['France', 'Germany', 'Italy'] but note says cannot hire there: The posting says it cannot hire in: France, Italy, Germany.
-- Staff Product Manager, Core UX at MetaMask: label lists ['France', 'Germany', 'Italy'] but note says cannot hire there: The posting says it cannot hire in: France, Italy, Germany.
+
+### not-a-job-posting (2)
+- Lab Talent Pool at Clera: Lab Talent Pool
+- Software Engineer, Back-End (Open Application) at Superhuman: Software Engineer, Back-End (Open Application)
 
 ### salary-looks-estimated (2)
 - Merchant Support Specialist at Kafene: $9 per hour • About $1,560 per month for a 40-hour week
 - Customer Service Agent (Bilingual in Spanish and English) at Kafene: $8 per hour • Plus overtime; about $1,000 to $1,400 per month on average
-
-### not-a-job-posting (1)
-- Lab Talent Pool at Clera: Lab Talent Pool
 
 ### eligibility-label-unsupported (1)
 - Senior Director, Emergency Cash Fundraising and GTM at GiveDirectly: label=['Cameroon', 'Canada', 'Colombia', 'Germany', 'Ghana', 'Kenya', 'Malawi', 'Mozambique', 'Nigeria', 'Poland', 'Portugal', 'Rwanda', 'South Africa', 'Spain', 'Turkey', 'Uganda', 'United Kingdom', 'United States'] but nothing in the location or evidence names them
@@ -31,7 +31,7 @@
 - Account Executive at Boomi : label='Singapore (Singapore), Malaysia' but the job's locations are ['Singapore'] (only ['Singapore'])
 - Senior Account Executive - Public Sector, Nordics  at Cohere: label='Nordics, Stockholm, Sweden' but the job's locations are ['Stockholm'] (only ['Sweden'])
 
-### pay-in-posting-but-card-says-not-stated (27)
+### pay-in-posting-but-card-says-not-stated (29)
 - Senior Networking Systems Engineer- Scanning at Censys: 145,000 USD - $175,000
 - Security Researcher - Rapid Response at Censys: 125,000 USD - $150,000
 - Offensive Security Engineer at Censys: 205,000 USD - $250,000
@@ -52,10 +52,10 @@
 
 ```
 count: 1992
-bySource: {'Ashby': 713, 'Lever': 296, 'Greenhouse': 900, 'Recruitee': 83}
-pctEligibilityUnclear: 18.8
+bySource: {'Ashby': 729, 'Lever': 298, 'Greenhouse': 884, 'Recruitee': 81}
+pctEligibilityUnclear: 20.9
 pctRemoteUnclear: 0.0
-pctWorldwide: 1.2
-pctEarlyCareer: 12.0
-pctSeniorPlus: 37.6
+pctWorldwide: 1.3
+pctEarlyCareer: 14.0
+pctSeniorPlus: 35.9
 ```
