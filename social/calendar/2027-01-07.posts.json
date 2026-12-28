@@ -1,0 +1,268 @@
+{
+ "week": "2027-01-07",
+ "title": "Week of Thursday 7 January 2027",
+ "status": "DRAFT 28 Dec 2026. Four posts at 15:00 UTC (Thu, Sat, Mon, Wed; no Fri or Sun), each aimed at the free CV check (KT's 18 Dec strategy). Live-card posts (w54-p1, w54-p3) are re-measured, re-picked and re-opened on their own post day. Needs KT's yes (service wording).",
+ "measured_on": "2026-12-28",
+ "test": "Board proof (India country cards Thu, entry-level cards Mon) vs no board proof (data entry example Sat, cover-letter tip Wed), all ending on the free check; judged on free-check page visits by utm_source and keyword comments. Goal metric: free CV check requests.",
+ "posts": [
+  {
+   "pillar": "service",
+   "series": "service",
+   "platforms": [
+    "tiktok",
+    "facebook"
+   ],
+   "time_utc": "15:00",
+   "funnel": "conversion",
+   "measured_on": "2026-12-28",
+   "numbers_source": "free-check page (https://yirehcareers.vercel.app/free-check), as used in the 24 Dec and 31 Dec files; claims limited to: three things we'd fix first; free, one per person; about 10 a week, reply within 2 working days, if full we'll say so; CV by email not WhatsApp or DM; deleted within 30 days if no order. To be re-read on the post day.",
+   "featured_jobs": [],
+   "id": "w54-p1",
+   "date": "2027-01-07",
+   "day": "Thu",
+   "format": "carousel",
+   "title": "Country card post (India) ending on the free CV check",
+   "hook": "Applying from India? Start here",
+   "variable": "Board proof (country cards) vs no board proof (Sat and Wed): does a post built on live cards bring more free-check visits by utm_source?",
+   "visuals": "Navy carousel: cover with the live count, three live cards for India, call to action. Cover and cards carry the render-day date; re-pick, re-render and re-open on 7 Jan. Prefer a junior or broadly relevant card (28 Dec pool had 'Customer Support Representative I', j2892a4f12f). Fallback country if the pool has fewer than 3 qualifying roles on the day: Spain.",
+   "goal_metric": "free CV check requests (free-check page visits by utm_source, then form submissions)",
+   "number_dated_on_screen": true,
+   "render": {
+    "theme": "navy",
+    "foot": "",
+    "slides": [
+     {
+      "t": "cover",
+      "kicker": "Remote jobs, from the board",
+      "title": "Applying from India? Start here",
+      "sub": "{country_count} open there. Swipe for three."
+     },
+     {
+      "t": "jobs",
+      "count": 3
+     },
+     {
+      "t": "cta",
+      "kicker": "Before you apply",
+      "title": "Want your CV checked?",
+      "sub": "The three things we'd fix first. Link in bio.",
+      "no_url": true
+     }
+    ]
+   },
+   "caption": "Applying from India? Start here: remote jobs open to applicants there.\n\nThree roles from the live board, each with where it hires from and when it was posted. We opened each one today.\n\nBefore you apply, want us to look at your CV? Free CV check: https://yirehcareers.vercel.app/free-check?utm_source=facebook&utm_campaign=w54-p1. One per person, CV by email, never by DM.\n\nCheck each employer's rules before you apply.\n\n#remotejobs #remotework #jobsearch",
+   "captions": {
+    "tiktok": "Applying from India? Remote jobs open to applicants there, from the board. Free CV check: link in bio. #remotejobs #indiajobs #jobsearch"
+   },
+   "copy_edits": [
+    {
+     "on": "2026-12-28",
+     "what": "First draft for the 7 Jan week: country carousel on a country not used since 10 Dec (India had 66 live roles on 28 Dec; 10 pass country_pool). Evidence: board-card content beat generic clips (667 and 758 views vs 231). Terms only from /free-check as used 24 and 31 Dec; no results or testimonials invented."
+    },
+    {
+     "on": "2026-12-28",
+     "what": "Hook changed from 'Remote jobs open in India' (86% like the 4 Jan Poland hook) to a question hook."
+    }
+   ],
+   "country": "India",
+   "live_fact": true,
+   "notes": "Live-card post: featured_jobs left empty on purpose. measured_on 2026-12-28 is the draft date; numbers are re-measured, a role is re-picked from the live feed (tools/feed.py country_pool / wide), verified with tools/verify_source.py and re-opened with verify-open.js, and the render and measured_on updated, on the post day."
+  },
+  {
+   "pillar": "service",
+   "series": "service",
+   "platforms": [
+    "tiktok",
+    "facebook"
+   ],
+   "time_utc": "15:00",
+   "funnel": "conversion",
+   "measured_on": "2026-12-28",
+   "numbers_source": "free-check page (https://yirehcareers.vercel.app/free-check), as used in the 24 Dec and 31 Dec files; claims limited to: three things we'd fix first; free, one per person; about 10 a week, reply within 2 working days, if full we'll say so; CV by email not WhatsApp or DM; deleted within 30 days if no order. To be re-read on the post day.",
+   "featured_jobs": [],
+   "id": "w54-p2",
+   "date": "2027-01-09",
+   "day": "Sat",
+   "format": "carousel",
+   "title": "Service: data entry CV line, before and after (example)",
+   "hook": "Say it better than 'did data entry'",
+   "variable": "No board proof; example line on a new role type (data entry) with the comment-keyword CTA vs link-in-bio CTAs on the other posts.",
+   "visuals": "Light carousel: cover, before line, after line (labelled as our example), comment-CV call to action.",
+   "goal_metric": "free CV check requests (free-check page visits by utm_source, then form submissions) and comments with the keyword CV",
+   "number_dated_on_screen": false,
+   "render": {
+    "date_line": "Yireh Careers",
+    "theme": "light",
+    "foot": "",
+    "slides": [
+     {
+      "t": "cover",
+      "kicker": "Example line, not a client",
+      "title": "“Did data entry.” Say it better.",
+      "sub": "Same job, two ways."
+     },
+     {
+      "t": "tip",
+      "n": "Before",
+      "title": "Did data entry.",
+      "body": "Vague. It could be anyone."
+     },
+     {
+      "t": "tip",
+      "n": "After",
+      "title": "Entered and checked customer records daily and fixed duplicates in the shared sheet.",
+      "body": "It says what you did and how it was checked."
+     },
+     {
+      "t": "cta",
+      "kicker": "Want us to look at yours?",
+      "title": "Comment CV",
+      "sub": "We'll reply with the link. One per person.",
+      "no_url": true
+     }
+    ]
+   },
+   "caption": "“Did data entry.” Say it better.\n\nThis is an example line we wrote to show the idea, not a client's CV. Say what you did and where, as long as it's true.\n\nWant us to look at yours? Comment CV and we'll reply with the link to the free CV check. Your CV goes by email, never by DM. One per person.\n\n#cvtips #cvwriting #jobsearch #remotejobs",
+   "captions": {
+    "tiktok": "“Did data entry.” Say it better. An example we wrote, not a client. Comment CV for the free CV check link. #cvtips #cvwriting #jobsearch"
+   },
+   "copy_edits": [
+    {
+     "on": "2026-12-28",
+     "what": "First draft for the 7 Jan week: new role type (data entry) after customer support and virtual assistant; the example line has no invented figures. Terms only from /free-check as used 24 and 31 Dec; no results or testimonials invented."
+    }
+   ],
+   "notes": "KT must reply to every 'CV' comment the same day (Sat 9 Jan) with the free-check link; agents never reply."
+  },
+  {
+   "pillar": "service",
+   "series": "service",
+   "platforms": [
+    "tiktok",
+    "facebook"
+   ],
+   "time_utc": "15:00",
+   "funnel": "conversion",
+   "measured_on": "2026-12-28",
+   "numbers_source": "free-check page (https://yirehcareers.vercel.app/free-check), as used in the 24 Dec and 31 Dec files; claims limited to: three things we'd fix first; free, one per person; about 10 a week, reply within 2 working days, if full we'll say so; CV by email not WhatsApp or DM; deleted within 30 days if no order. To be re-read on the post day.",
+   "featured_jobs": [],
+   "id": "w54-p3",
+   "date": "2027-01-11",
+   "day": "Mon",
+   "format": "carousel",
+   "title": "Entry-level and junior board roles ending on the free CV check",
+   "hook": "Entry-level and junior remote jobs",
+   "variable": "Board proof by level (entry-level and junior roles) vs board proof by country on Thursday; both end on the free check.",
+   "visuals": "Navy carousel: cover with the render-day date, three live junior or entry cards, call to action. Pool on 28 Dec was thin (4 featurable junior roles via feed.wide()); re-pick on 11 Jan, keep only roles that pass tools/verify_source.py and verify-open.js, and use roles whose posting really asks for little experience. Label doubts: the board's 'junior' is mechanical (1-2 years asked), so the caption tells readers to check what each role asks for. If fewer than 3 pass, swap to a 'wide' worldwide card post and say so in copy_edits.",
+   "goal_metric": "free CV check requests (free-check page visits by utm_source, then form submissions)",
+   "number_dated_on_screen": true,
+   "render": {
+    "theme": "navy",
+    "foot": "",
+    "slides": [
+     {
+      "t": "cover",
+      "kicker": "From the board",
+      "title": "Entry-level and junior remote jobs",
+      "sub": "Three from the live board. Swipe."
+     },
+     {
+      "t": "jobs",
+      "count": 3
+     },
+     {
+      "t": "cta",
+      "kicker": "Before you apply",
+      "title": "Want your CV checked?",
+      "sub": "The three things we'd fix first. Link in bio.",
+      "no_url": true
+     }
+    ]
+   },
+   "caption": "Entry-level and junior remote jobs.\n\nThree entry-level and junior roles from the board, each opened today. Read what each one asks for before you apply.\n\nWant us to look at your CV first? Free CV check: https://yirehcareers.vercel.app/free-check?utm_source=facebook&utm_campaign=w54-p3. One per person, CV by email, never by DM.\n\n#entrylevel #remotejobs #jobsearch",
+   "captions": {
+    "tiktok": "Entry-level and junior remote roles from the board. Check what each asks for. Free CV check: link in bio. #entrylevel #remotejobs #jobsearch"
+   },
+   "copy_edits": [
+    {
+     "on": "2026-12-28",
+     "what": "First draft for the 7 Jan week: second board-proof post, by experience level, not country; wording 'entry-level and junior' per the board copy rule, no claim that a role suits a background. Terms only from /free-check as used 24 and 31 Dec; no results or testimonials invented."
+    }
+   ],
+   "live_fact": true,
+   "notes": "Live-card post: featured_jobs left empty on purpose. measured_on 2026-12-28 is the draft date; numbers are re-measured, a role is re-picked from the live feed (tools/feed.py country_pool / wide), verified with tools/verify_source.py and re-opened with verify-open.js, and the render and measured_on updated, on the post day."
+  },
+  {
+   "pillar": "service",
+   "series": "service",
+   "platforms": [
+    "tiktok",
+    "facebook"
+   ],
+   "time_utc": "15:00",
+   "funnel": "conversion",
+   "measured_on": "2026-12-28",
+   "numbers_source": "free-check page (https://yirehcareers.vercel.app/free-check), as used in the 24 Dec and 31 Dec files; claims limited to: three things we'd fix first; free, one per person; about 10 a week, reply within 2 working days, if full we'll say so; CV by email not WhatsApp or DM; deleted within 30 days if no order. To be re-read on the post day.",
+   "featured_jobs": [],
+   "id": "w54-p4",
+   "date": "2027-01-13",
+   "day": "Wed",
+   "format": "carousel",
+   "title": "Tip: your cover letter's first line",
+   "hook": "Stop starting with ‘I am writing to apply’",
+   "variable": "Tip post (no board proof) ending on the free check vs board-proof posts; judged on saves, shares and free-check visits.",
+   "visuals": "Navy carousel: cover, three tips, call to action. No URL box.",
+   "goal_metric": "free CV check requests (free-check page visits by utm_source); saves and shares as secondary",
+   "number_dated_on_screen": false,
+   "render": {
+    "date_line": "Yireh Careers",
+    "theme": "navy",
+    "foot": "",
+    "slides": [
+     {
+      "t": "cover",
+      "kicker": "Cover letters",
+      "title": "Stop starting with ‘I am writing to apply’",
+      "sub": "Three first-line fixes."
+     },
+     {
+      "t": "tip",
+      "n": "1",
+      "title": "Name the role",
+      "body": "Say which job you're applying for, in the first sentence."
+     },
+     {
+      "t": "tip",
+      "n": "2",
+      "title": "Give one proof",
+      "body": "One thing you've done that fits the posting, where it's true."
+     },
+     {
+      "t": "tip",
+      "n": "3",
+      "title": "Skip ‘I am writing to apply’",
+      "body": "The reader knows. Then go straight to why you fit."
+     },
+     {
+      "t": "cta",
+      "kicker": "Free CV check",
+      "title": "Get yours: link in bio",
+      "sub": "The three things we'd fix first.",
+      "no_url": true
+     }
+    ]
+   },
+   "caption": "Stop starting with ‘I am writing to apply’.\n\nName the role. Give one proof that fits the posting, where it's true. Skip ‘I am writing to apply’: the reader already knows.\n\nWant your CV looked at too? Free CV check: link in bio. The three things we'd fix first. One per person, CV by email, never by DM.\n\nWe take about 10 a week and reply within 2 working days. If we're full, we'll say so. If you don't order anything, we delete your CV within 30 days.\n\n#coverletter #cvtips #jobsearch #remotejobs",
+   "captions": {
+    "tiktok": "Three first-line fixes for your cover letter. Then a free CV check: link in bio. One per person, CV by email. #coverletter #cvtips #jobsearch"
+   },
+   "copy_edits": [
+    {
+     "on": "2026-12-28",
+     "what": "First draft for the 7 Jan week: cover-letter angle, new this month; no safety repeat (task-scam 23 Dec, 'a real job won't ask you to pay' 6 Jan). Terms only from /free-check as used 24 and 31 Dec; no results or testimonials invented."
+    }
+   ]
+  }
+ ],
+ "skipped_posts": []
+}
