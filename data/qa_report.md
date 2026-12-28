@@ -1,8 +1,8 @@
-# Quality report, 2026-12-27T22:09+00:00
+# Quality report, 2026-12-28T06:11+00:00
 
 - Published: **1992**
 - Held back by a quality rule (not published): **8**
-- Warnings (published, but look): **69**
+- Warnings (published, but look): **70**
 
 ## Held back
 
@@ -45,17 +45,18 @@
 - Recruiter, GTM at Rescale: label='EMEA, United States, Japan' but location='Remote (United States)'
 - Senior Product Manager, Authentication at GitLab: label='European Union, United Kingdom' but location='Remote, United Kingdom'
 
-### eligibility-label-partly-unsupported (1)
+### eligibility-label-partly-unsupported (2)
+- Implementation Specialist, Professional Services at Commvault: not found in evidence: ['New Zealand']
 - Senior Exploration Geologist, Quebec (P.Geo. required) at KoBold Metals: not found in evidence: ['Botswana', 'Democratic Republic of the Congo', 'Finland', 'Namibia', 'Sweden']
 
 ## Shape of the feed
 
 ```
 count: 1992
-bySource: {'Ashby': 725, 'Lever': 298, 'Greenhouse': 888, 'Recruitee': 81}
+bySource: {'Greenhouse': 888, 'Ashby': 724, 'Lever': 299, 'Recruitee': 81}
 pctEligibilityUnclear: 20.8
 pctRemoteUnclear: 0.0
 pctWorldwide: 1.3
-pctEarlyCareer: 13.9
-pctSeniorPlus: 36.1
+pctEarlyCareer: 13.8
+pctSeniorPlus: 36.0
 ```
