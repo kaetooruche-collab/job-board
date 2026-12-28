@@ -824,6 +824,10 @@ def assess_eligibility(title, location, description, remote_evidence=False, remo
             if desc_c < field_c:
                 restricted_places = desc_only
             worldwide_from = []
+    # "Reside in mainland China" leaves out Hong Kong, Macau and Taiwan even when the location list names them (RWS, 28 Dec 2026)
+    if re.search(r"\bmainland\s+China\b", text, re.I):
+        restricted_places = [p for p in restricted_places if p["name"] not in ("Hong Kong", "Macau", "Taiwan")
+                             and p["raw"].strip().lower() not in ("hong kong", "macau", "macao", "taiwan")]
     countries, regions = g.expand(restricted_places)
     explicit = []
     for p in restricted_places:
@@ -950,6 +954,11 @@ EXPLICIT_EARLY_RE = re.compile(r"\b(?:intern(?:ship)?|junior|jr\.?|entry[- ]leve
 TITLE_LEVEL_NUM_RE = re.compile(r"\b(?:II|III|IV)\b|\b(?:engineer|analyst|specialist|scientist|developer|associate|representative|consultant)\s+[2-5]\b|\bSDE[- ]?[2-5]\b", re.I)
 
 
+FELLOW_TITLE_RE = re.compile(r"\bfellow(?:ship)?\b", re.I)
+FELLOW_SENIOR_RE = re.compile(r"\b(?:senior|sr\.?|staff|principal|distinguished|chief|lead|head|director|research|technology|engineering)\b", re.I)
+FELLOW_TEXT_RE = re.compile(r"\b(?:law students?|students?|recent graduates?|undergraduate|graduate students?|\d+[- ]weeks?)\b", re.I)
+
+
 def assess_experience(title, description):
     t = title or ""
     text = clean_text(description)
@@ -979,6 +988,10 @@ def assess_experience(title, description):
     basis = None
     if INTERN_TITLE.search(t):
         level, basis = "internship", "title"
+    elif FELLOW_TITLE_RE.search(t) and not FELLOW_SENIOR_RE.search(t) and FELLOW_TEXT_RE.search(text):
+        # a 12-week legal fellowship for law students is not a senior role: the word "fellow" in the senior-title list is for
+        # "Distinguished Fellow" and the like (Wikimedia Legal Fellow, Monday audit 28 Dec 2026)
+        level, basis = "internship", "title (fellowship for students)"
     elif LEADERSHIP_TITLE.search(t) and not re.search(r"\b(?:sales|customer success|account|community|product|project|program|content|social media|marketing|office|case|payroll|finance|operations|support) manager\b", t, re.I):
         level, basis = "leadership", "title"
     elif MANAGER_TITLE.search(t) and people_mgmt:
@@ -1057,7 +1070,9 @@ def assess_employment_type(title, declared, description):
         out.append("Part-time")
     if re.search(r"\btemporary\b|\bseasonal\b", blob):
         out.append("Temporary")
-    if re.search(r"\bfull[- ]time\b", blob) or not out:
+    # "2 years of full-time professional translation experience" describes the candidate, not the job (Lilt, 28 Dec 2026)
+    blob_ft = re.sub(r"\bfull[- ]time\s+(?:[\w-]+\s+){0,3}experience\b", " ", blob)
+    if re.search(r"\bfull[- ]time\b", blob_ft) or not out:
         out.insert(0, "Full-time")
     return list(dict.fromkeys(out))
 
