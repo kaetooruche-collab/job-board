@@ -60,13 +60,13 @@
 | 2026-12-23 | w51-p6 | scheduled | carousel | tiktok facebook | A job that pays you to click and then asks for a deposit is  | yes | tiktok: -; facebook: - |
 | 2026-12-24 | w52-p1 | scheduled | video | tiktok facebook | Remote jobs. See where each one hires from. | yes | tiktok: -; facebook: - |
 | 2026-12-26 | w52-p2 | scheduled | carousel | tiktok facebook | Applying, but no replies? | yes | tiktok: -; facebook: - |
-| 2026-12-28 | w52-p3 | ready | carousel | tiktok facebook | Your CV: 3 checks first | yes |  |
+| 2026-12-28 | w52-p3 | scheduled | carousel | tiktok facebook | Your CV: 3 checks first | yes | tiktok: -; facebook: - |
 | 2026-12-30 | w52-p4 | ready | carousel | tiktok facebook | Customer support CV line | yes |  |
 | 2026-12-31 | w53-p1 | ready | carousel | tiktok facebook | Make your CV easy to read | yes |  |
 | 2027-01-02 | w53-p2 | ready | carousel | tiktok facebook | Virtual assistant CV line | yes |  |
 | 2027-01-04 | w53-p3 | ready | carousel | tiktok facebook | Remote jobs open in Poland | yes |  |
 | 2027-01-06 | w53-p4 | ready | carousel | tiktok facebook | A real job doesn't ask you to pay | yes |  |
-| 2027-01-07 | w54-p1 | ready | carousel | tiktok facebook | Applying from India? Start here |  |  |
-| 2027-01-09 | w54-p2 | ready | carousel | tiktok facebook | Say it better than 'did data entry' |  |  |
-| 2027-01-11 | w54-p3 | ready | carousel | tiktok facebook | Entry-level and junior remote jobs |  |  |
-| 2027-01-13 | w54-p4 | ready | carousel | tiktok facebook | Stop starting with ‘I am writing to apply’ |  |  |
+| 2027-01-07 | w54-p1 | ready | carousel | tiktok facebook | Applying from India? Start here | yes |  |
+| 2027-01-09 | w54-p2 | ready | carousel | tiktok facebook | Say it better than 'did data entry' | yes |  |
+| 2027-01-11 | w54-p3 | ready | carousel | tiktok facebook | Entry-level and junior remote jobs | yes |  |
+| 2027-01-13 | w54-p4 | ready | carousel | tiktok facebook | Stop starting with ‘I am writing to apply’ | yes |  |
