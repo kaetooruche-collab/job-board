@@ -1,10 +1,16 @@
-# Quality report, 2026-12-28T16:29+00:00
+# Quality report, 2026-12-29T01:47+00:00
 
-- Published: **1993**
-- Held back by a quality rule (not published): **7**
-- Warnings (published, but look): **71**
+- Published: **1989**
+- Held back by a quality rule (not published): **11**
+- Warnings (published, but look): **70**
 
 ## Held back
+
+### says-not-remote-but-published-as-remote (4)
+- Senior Model-Based Systems Engineer at STR: gement  Decision making support to human analysts/planners  This position is based in one of our offices but will take advantage of STR's flexible, hybrid environme
+- Senior Model-Based Systems Engineer at STR: gement  Decision making support to human analysts/planners  This position is based in one of our offices but will take advantage of STR's flexible, hybrid environme
+- Senior Model-Based Systems Engineer at STR: gement  Decision making support to human analysts/planners  This position is based in one of our offices but will take advantage of STR's flexible, hybrid environme
+- Senior Model-Based Systems Engineer at STR: gement  Decision making support to human analysts/planners  This position is based in one of our offices but will take advantage of STR's flexible, hybrid environme
 
 ### eligibility-contradicts-exclusion (3)
 - Visual and Motion Designer at MetaMask: label lists ['France', 'Germany', 'Italy'] but note says cannot hire there: The posting says it cannot hire in: France, Italy, Germany.
@@ -30,12 +36,12 @@
 - Analyst - Sales Support at Veeva: label='European Union, United Kingdom, London' but the job's locations are ['United Kingdom - London'] (only ['United Kingdom'])
 - Account Executive at Boomi : label='Singapore (Singapore), Malaysia' but the job's locations are ['Singapore'] (only ['Singapore'])
 
-### pay-in-posting-but-card-says-not-stated (29)
+### pay-in-posting-but-card-says-not-stated (28)
 - Senior Networking Systems Engineer- Scanning at Censys: 145,000 USD - $175,000
 - Security Researcher - Rapid Response at Censys: 125,000 USD - $150,000
 - Offensive Security Engineer at Censys: 205,000 USD - $250,000
-- Director of Offensive Security at Censys: 250,000 USD - $297,000
-- Manager, Rapid Response at Censys: 195,000 USD - $255,000
+- Staff Distributed Systems Engineer at Censys: 190,000 USD - $250,000
+-  Data Engineer at Resend: $160,000 - $200,000
 
 ### region-label-wider-than-location (8)
 - Founding Enterprise Account Executive at Clera: label='EMEA, Netherlands' but location='Netherlands (Remote)'
@@ -51,11 +57,11 @@
 ## Shape of the feed
 
 ```
-count: 1993
-bySource: {'Ashby': 719, 'Greenhouse': 885, 'Lever': 309, 'Recruitee': 80}
-pctEligibilityUnclear: 20.5
+count: 1989
+bySource: {'Greenhouse': 879, 'Lever': 317, 'Ashby': 713, 'Recruitee': 80}
+pctEligibilityUnclear: 20.9
 pctRemoteUnclear: 0.0
 pctWorldwide: 1.3
-pctEarlyCareer: 13.9
-pctSeniorPlus: 36.1
+pctEarlyCareer: 14.2
+pctSeniorPlus: 35.9
 ```
