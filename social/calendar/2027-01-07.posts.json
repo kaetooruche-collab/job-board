@@ -22,8 +22,8 @@
    "day": "Thu",
    "format": "carousel",
    "title": "Country card post (India) ending on the free CV check",
-   "hook": "Applying from India? Start here",
-   "variable": "Board proof (country cards) vs no board proof (Sat and Wed): does a post built on live cards bring more free-check visits by utm_source?",
+   "hook": "{country_count} remote jobs open in India",
+   "variable": "Number-plus-payoff cover ('N remote jobs open in India. Here are 3.') vs label covers in earlier weeks; judged on 2-second hold and average watch, then free-check visits.",
    "visuals": "Navy carousel: cover with the live count, three live cards for India, call to action. Cover and cards carry the render-day date; re-pick, re-render and re-open on 7 Jan. Prefer a junior or broadly relevant card (28 Dec pool had 'Customer Support Representative I', j2892a4f12f). Fallback country if the pool has fewer than 3 qualifying roles on the day: Spain.",
    "goal_metric": "free CV check requests (free-check page visits by utm_source, then form submissions)",
    "number_dated_on_screen": true,
@@ -34,8 +34,8 @@
      {
       "t": "cover",
       "kicker": "Remote jobs, from the board",
-      "title": "Applying from India? Start here",
-      "sub": "{country_count} open there. Swipe for three."
+      "title": "{country_count} remote jobs open in India. Here are 3.",
+      "sub": "Each one opened today."
      },
      {
       "t": "jobs",
@@ -62,6 +62,10 @@
     {
      "on": "2026-12-28",
      "what": "Hook changed from 'Remote jobs open in India' (86% like the 4 Jan Poland hook) to a question hook."
+    },
+    {
+     "on": "2026-12-29",
+     "what": "Cover changed to a number-plus-payoff hook at KT's yes (29 Dec 2026), to test the first-seconds hypothesis. The number is re-measured from the live feed on the post day; if the figure cannot be verified that day, fall back to the previous cover."
     }
    ],
    "country": "India",
@@ -151,8 +155,8 @@
    "day": "Mon",
    "format": "carousel",
    "title": "Entry-level and junior board roles ending on the free CV check",
-   "hook": "Entry-level and junior remote jobs",
-   "variable": "Board proof by level (entry-level and junior roles) vs board proof by country on Thursday; both end on the free check.",
+   "hook": "3 remote jobs that ask for little experience",
+   "variable": "Number-plus-payoff cover vs label covers; judged on 2-second hold and average watch.",
    "visuals": "Navy carousel: cover with the render-day date, three live junior or entry cards, call to action. Pool on 28 Dec was thin (4 featurable junior roles via feed.wide()); re-pick on 11 Jan, keep only roles that pass tools/verify_source.py and verify-open.js, and use roles whose posting really asks for little experience. Label doubts: the board's 'junior' is mechanical (1-2 years asked), so the caption tells readers to check what each role asks for. If fewer than 3 pass, swap to a 'wide' worldwide card post and say so in copy_edits.",
    "goal_metric": "free CV check requests (free-check page visits by utm_source, then form submissions)",
    "number_dated_on_screen": true,
@@ -163,8 +167,8 @@
      {
       "t": "cover",
       "kicker": "From the board",
-      "title": "Entry-level and junior remote jobs",
-      "sub": "Three from the live board. Swipe."
+      "title": "3 remote jobs that ask for little experience",
+      "sub": "Each one opened today."
      },
      {
       "t": "jobs",
@@ -187,6 +191,10 @@
     {
      "on": "2026-12-28",
      "what": "First draft for the 7 Jan week: second board-proof post, by experience level, not country; wording 'entry-level and junior' per the board copy rule, no claim that a role suits a background. Terms only from /free-check as used 24 and 31 Dec; no results or testimonials invented."
+    },
+    {
+     "on": "2026-12-29",
+     "what": "Cover changed to a number-plus-payoff hook at KT's yes (29 Dec 2026). The number is the cards shown, so it stays true; day-of rule: all three must ask for little experience in the posting text, otherwise swap to a general board post."
     }
    ],
    "live_fact": true,

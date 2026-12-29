@@ -66,7 +66,7 @@
 | 2027-01-02 | w53-p2 | ready | carousel | tiktok facebook | Virtual assistant CV line | yes |  |
 | 2027-01-04 | w53-p3 | ready | carousel | tiktok facebook | Remote jobs open in Poland | yes |  |
 | 2027-01-06 | w53-p4 | ready | carousel | tiktok facebook | A real job doesn't ask you to pay | yes |  |
-| 2027-01-07 | w54-p1 | ready | carousel | tiktok facebook | Applying from India? Start here | yes |  |
+| 2027-01-07 | w54-p1 | ready | carousel | tiktok facebook | {country_count} remote jobs open in India | yes |  |
 | 2027-01-09 | w54-p2 | ready | carousel | tiktok facebook | Say it better than 'did data entry' | yes |  |
-| 2027-01-11 | w54-p3 | ready | carousel | tiktok facebook | Entry-level and junior remote jobs | yes |  |
+| 2027-01-11 | w54-p3 | ready | carousel | tiktok facebook | 3 remote jobs that ask for little experience | yes |  |
 | 2027-01-13 | w54-p4 | ready | carousel | tiktok facebook | Stop starting with ‘I am writing to apply’ | yes |  |
