@@ -1,65 +1,65 @@
 {
- "generatedAt": "2026-12-29T01:47:55.614400+00:00",
+ "generatedAt": "2026-12-29T14:55:13.722952+00:00",
  "activeListings": 1989,
- "rawCandidates": 63765,
- "sentToReview": 708,
+ "rawCandidates": 63841,
+ "sentToReview": 711,
  "brokenLinksDropped": 14,
  "percentConfirmedRemote": 100.0,
- "percentWithStatedEligibility": 79.1,
+ "percentWithStatedEligibility": 78.8,
  "byArrangement": {
-  "remote_geo_restricted": 1548,
-  "fully_remote": 441
+  "remote_geo_restricted": 1542,
+  "fully_remote": 447
  },
  "byEligibilityType": {
-  "countries": 1465,
-  "region": 72,
-  "unclear": 416,
+  "countries": 1458,
+  "unclear": 422,
+  "region": 73,
   "worldwide": 25,
   "timezone": 11
  },
  "byLevel": {
-  "mid": 672,
-  "internship": 36,
-  "junior": 229,
-  "senior": 531,
-  "unspecified": 320,
+  "mid": 680,
+  "junior": 232,
+  "senior": 523,
   "leadership": 183,
+  "unspecified": 317,
+  "internship": 36,
   "entry": 18
  },
  "byCategory": {
-  "Software & Engineering": 472,
-  "Sales": 381,
-  "Healthcare & Life Sciences": 95,
-  "Marketing & Communications": 167,
-  "Business & Analysis": 67,
-  "IT & Security": 63,
-  "Data & Analytics": 128,
-  "Customer Service & Support": 98,
+  "Software & Engineering": 475,
+  "Translation & Interpretation": 18,
+  "Trust, Safety & Moderation": 4,
+  "Customer Service & Support": 97,
+  "Marketing & Communications": 165,
   "Finance & Accounting": 118,
+  "Legal & Compliance": 56,
+  "Human Resources & Recruiting": 50,
+  "IT & Security": 63,
+  "Administration & Operations": 43,
+  "Product & Project": 60,
+  "Sales": 380,
+  "Healthcare & Life Sciences": 99,
+  "Business & Analysis": 66,
+  "Data & Analytics": 125,
   "Design & Creative": 72,
-  "Writing & Editing": 11,
+  "Writing & Editing": 10,
   "Other": 36,
-  "Translation & Interpretation": 17,
-  "Administration & Operations": 42,
-  "Product & Project": 59,
-  "Human Resources & Recruiting": 51,
-  "Legal & Compliance": 57,
-  "Research": 24,
+  "Research": 23,
   "Supply Chain & Procurement": 12,
-  "Education & Language": 17,
-  "Trust, Safety & Moderation": 2
+  "Education & Language": 17
  },
  "bySource": {
-  "Greenhouse": 879,
-  "Lever": 317,
-  "Ashby": 713,
-  "Recruitee": 80
+  "Greenhouse": 874,
+  "Recruitee": 82,
+  "Lever": 320,
+  "Ashby": 713
  },
- "uniqueCompanies": 420,
+ "uniqueCompanies": 419,
  "note": "Search-to-apply click-through and user engagement come from GoatCounter, not this file.",
  "linkCheck": {
   "verifiedBy": "employer feed",
-  "inFeed": 3229,
+  "inFeed": 3239,
   "checked": 60,
   "alive": 60,
   "dead": 0,
@@ -75,8 +75,10 @@
   "newHeldUntilChecked": 0,
   "droppedDead": 14,
   "droppedUnverifiable": 0,
-  "firstPassUnknown": 0,
-  "recoveredOnRetry": 0,
-  "unknownReasons": {}
+  "firstPassUnknown": 1,
+  "recoveredOnRetry": 1,
+  "unknownReasons": {
+   "http-504": 1
+  }
  }
 }

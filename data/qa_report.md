@@ -1,8 +1,8 @@
-# Quality report, 2026-12-29T01:47+00:00
+# Quality report, 2026-12-29T14:55+00:00
 
 - Published: **1989**
 - Held back by a quality rule (not published): **11**
-- Warnings (published, but look): **70**
+- Warnings (published, but look): **71**
 
 ## Held back
 
@@ -29,12 +29,12 @@
 
 ## Warnings
 
-### eligibility-label-wider-than-job-locations (32)
+### eligibility-label-wider-than-job-locations (33)
+- Head of Demand Generation at n8n: label='Europe, Germany, Netherlands, Portugal +5 more' but the job's locations are ['Germany', 'Netherlands', 'Portugal', 'Poland'] (only ['Denmark', 'Germany', 'Netherlands', 'Poland', 'Portugal', 'Spain', 'United Kingdom', 'United States'])
 - Senior Customer Success Manager - French speaking (Remote) at n8n: label='Germany, Norway, Estonia +23 more' but the job's locations are ['Germany', 'Bosnia', 'Norway', 'Estonia'] (only ['Albania', 'Austria', 'Belgium', 'Bulgaria', 'Croatia', 'Czech Republic', 'Denmark', 'Estonia', 'Finland', 'Germany', 'Greece', 'Hungary', 'Ireland', 'Kosovo', 'Latvia', 'Lithuania', 'Netherlands', 'Norway', 'Poland', 'Portugal', 'Serbia', 'Slovakia', 'Slovenia', 'Spain', 'United Kingdom'])
 - Analyst - Sales Support at Veeva: label='European Union, Spain, Barcelona' but the job's locations are ['Spain - Barcelona'] (only ['Spain'])
 - Analyst - Sales Support at Veeva: label='European Union, Hungary, Budapest' but the job's locations are ['Hungary - Budapest'] (only ['Hungary'])
 - Analyst - Sales Support at Veeva: label='European Union, United Kingdom, London' but the job's locations are ['United Kingdom - London'] (only ['United Kingdom'])
-- Account Executive at Boomi : label='Singapore (Singapore), Malaysia' but the job's locations are ['Singapore'] (only ['Singapore'])
 
 ### pay-in-posting-but-card-says-not-stated (28)
 - Senior Networking Systems Engineer- Scanning at Censys: 145,000 USD - $175,000
@@ -58,10 +58,10 @@
 
 ```
 count: 1989
-bySource: {'Greenhouse': 879, 'Lever': 317, 'Ashby': 713, 'Recruitee': 80}
-pctEligibilityUnclear: 20.9
+bySource: {'Greenhouse': 874, 'Recruitee': 82, 'Lever': 320, 'Ashby': 713}
+pctEligibilityUnclear: 21.2
 pctRemoteUnclear: 0.0
 pctWorldwide: 1.3
-pctEarlyCareer: 14.2
-pctSeniorPlus: 35.9
+pctEarlyCareer: 14.4
+pctSeniorPlus: 35.5
 ```
