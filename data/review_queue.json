@@ -231,34 +231,6 @@
   "source": "Greenhouse"
  },
  {
-  "title": "Head of Compliance & MLRO (UAE)",
-  "company": "Alpaca ",
-  "url": "https://job-boards.greenhouse.io/alpaca/jobs/6292914004",
-  "location": "Remote",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 3.0,
-   "office": 2.0
-  },
-  "evidence": [
-   {
-    "signal": "location field",
-    "text": "Remote",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "act as Alpaca's single point of contact for onsite reviews and enforcement queries.",
-    "effect": "on_site"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review.",
-   "The location field lists Remote, but the listing does not confirm the role is remote there."
-  ],
-  "source": "Greenhouse"
- },
- {
   "title": "Affirm Bank Enterprise Risk Management Manager",
   "company": "Affirm",
   "url": "https://job-boards.greenhouse.io/affirm/jobs/8234753003",
@@ -420,6 +392,94 @@
   "source": "Greenhouse"
  },
  {
+  "title": "Head of Compliance & MLRO (UAE)",
+  "company": "Alpaca ",
+  "url": "https://job-boards.greenhouse.io/alpaca/jobs/6292914004",
+  "location": "Remote",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.0,
+   "office": 2.0
+  },
+  "evidence": [
+   {
+    "signal": "location field",
+    "text": "Remote",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "act as Alpaca's single point of contact for onsite reviews and enforcement queries.",
+    "effect": "on_site"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review.",
+   "The location field lists Remote, but the listing does not confirm the role is remote there."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Account Director, Corporate (Energy and Industrials)",
+  "company": "AlphaSense",
+  "url": "https://job-boards.greenhouse.io/alphasense/jobs/8980795002",
+  "location": "Remote - United States",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.0,
+   "office": 2.0
+  },
+  "evidence": [
+   {
+    "signal": "location field",
+    "text": "Remote - United States",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "Serve as our boots on the ground and physical presence within each client (floor walks, lunch and learns, etc.)",
+    "effect": "on_site"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review.",
+   "The location field lists Remote - United States, but the listing does not confirm the role is remote there."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Account Manager, Life Sciences",
+  "company": "AlphaSense",
+  "url": "https://job-boards.greenhouse.io/alphasense/jobs/8885511002",
+  "location": "Remote - United States",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.5,
+   "office": 2.0
+  },
+  "evidence": [
+   {
+    "signal": "location field",
+    "text": "Remote - United States",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "Location: US Remote",
+    "effect": "remote (weak)"
+   },
+   {
+    "signal": "description",
+    "text": "Serve as our boots on the ground and physical presence within each client (floor walks, lunch and learns, etc.)",
+    "effect": "on_site"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review."
+  ],
+  "source": "Greenhouse"
+ },
+ {
   "title": "Oracle HCM Senior Consultant",
   "company": "ApexIT",
   "url": "https://job-boards.greenhouse.io/apexit/jobs/4300177009",
@@ -492,6 +552,71 @@
   "unresolved": [
    "The listing contradicts itself about remote versus office work; needs review.",
    "The location field lists US - Remote, but the listing does not confirm the role is remote there."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Account Director",
+  "company": "AssemblyAI",
+  "url": "https://job-boards.greenhouse.io/assemblyai/jobs/4761940005",
+  "location": "San Francisco, New York City, London",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.0,
+   "office": 4.0
+  },
+  "evidence": [
+   {
+    "signal": "description",
+    "text": "Must be based in San Francisco, New York City, or London with an expectation of 3 days a week in-office attendance",
+    "effect": "hybrid"
+   },
+   {
+    "signal": "description",
+    "text": "Benefits also include flexible time off, paid parental leave, life and AD&D insurance, short- and long-term disability, an employee assistance program, a 401(k), pre-tax…",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "Benefits also include flexible time off, paid parental leave, life and AD&D insurance, short- and long-term disability, an employee assistance program, a 401(k), pre-tax…",
+    "effect": "on_site"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Commercial Counsel",
+  "company": "AssemblyAI",
+  "url": "https://job-boards.greenhouse.io/assemblyai/jobs/4764412005",
+  "location": "New York City",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.0,
+   "office": 4.0
+  },
+  "evidence": [
+   {
+    "signal": "description",
+    "text": "This role is hybrid, based out of our NYC office (2 days per week).",
+    "effect": "hybrid"
+   },
+   {
+    "signal": "description",
+    "text": "Benefits also include flexible time off, paid parental leave, life and AD&D insurance, short- and long-term disability, an employee assistance program, a 401(k), pre-tax…",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "Benefits also include flexible time off, paid parental leave, life and AD&D insurance, short- and long-term disability, an employee assistance program, a 401(k), pre-tax…",
+    "effect": "on_site"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review.",
+   "The location field names a place but does not say the role is remote there; confirm whether applicants elsewhere are accepted."
   ],
   "source": "Greenhouse"
  },
@@ -577,131 +702,6 @@
   "source": "Greenhouse"
  },
  {
-  "title": "Account Director",
-  "company": "AssemblyAI",
-  "url": "https://job-boards.greenhouse.io/assemblyai/jobs/4761940005",
-  "location": "San Francisco, New York City, London",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 3.0,
-   "office": 4.0
-  },
-  "evidence": [
-   {
-    "signal": "description",
-    "text": "Must be based in San Francisco, New York City, or London with an expectation of 3 days a week in-office attendance",
-    "effect": "hybrid"
-   },
-   {
-    "signal": "description",
-    "text": "Benefits also include flexible time off, paid parental leave, life and AD&D insurance, short- and long-term disability, an employee assistance program, a 401(k), pre-tax…",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "Benefits also include flexible time off, paid parental leave, life and AD&D insurance, short- and long-term disability, an employee assistance program, a 401(k), pre-tax…",
-    "effect": "on_site"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Commercial Counsel",
-  "company": "AssemblyAI",
-  "url": "https://job-boards.greenhouse.io/assemblyai/jobs/4764412005",
-  "location": "New York City",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 3.0,
-   "office": 4.0
-  },
-  "evidence": [
-   {
-    "signal": "description",
-    "text": "This role is hybrid, based out of our NYC office (2 days per week).",
-    "effect": "hybrid"
-   },
-   {
-    "signal": "description",
-    "text": "Benefits also include flexible time off, paid parental leave, life and AD&D insurance, short- and long-term disability, an employee assistance program, a 401(k), pre-tax…",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "Benefits also include flexible time off, paid parental leave, life and AD&D insurance, short- and long-term disability, an employee assistance program, a 401(k), pre-tax…",
-    "effect": "on_site"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review.",
-   "The location field names a place but does not say the role is remote there; confirm whether applicants elsewhere are accepted."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Account Director, Corporate (Energy and Industrials)",
-  "company": "AlphaSense",
-  "url": "https://job-boards.greenhouse.io/alphasense/jobs/8980795002",
-  "location": "Remote - United States",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 3.0,
-   "office": 2.0
-  },
-  "evidence": [
-   {
-    "signal": "location field",
-    "text": "Remote - United States",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "Serve as our boots on the ground and physical presence within each client (floor walks, lunch and learns, etc.)",
-    "effect": "on_site"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review.",
-   "The location field lists Remote - United States, but the listing does not confirm the role is remote there."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Account Manager, Life Sciences",
-  "company": "AlphaSense",
-  "url": "https://job-boards.greenhouse.io/alphasense/jobs/8885511002",
-  "location": "Remote - United States",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 3.5,
-   "office": 2.0
-  },
-  "evidence": [
-   {
-    "signal": "location field",
-    "text": "Remote - United States",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "Location: US Remote",
-    "effect": "remote (weak)"
-   },
-   {
-    "signal": "description",
-    "text": "Serve as our boots on the ground and physical presence within each client (floor walks, lunch and learns, etc.)",
-    "effect": "on_site"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review."
-  ],
-  "source": "Greenhouse"
- },
- {
   "title": "Manufacturing Operations Manager- Modular Data Centers",
   "company": "Armada",
   "url": "https://job-boards.greenhouse.io/armada/jobs/5491595008",
@@ -726,43 +726,6 @@
     "signal": "description",
     "text": "#LI-Hybrid",
     "effect": "hybrid"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Senior Executive Assistant to Chairman/CEO",
-  "company": "Bertram Capital Management",
-  "url": "https://job-boards.greenhouse.io/bertramcapitalmanagement/jobs/8992927002",
-  "location": "Naples, Florida ",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 6.0,
-   "office": 4.5
-  },
-  "evidence": [
-   {
-    "signal": "description",
-    "text": "Location: Remote, based in South Florida (Naples preferred)",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "This is a remote role, but the successful candidate must be based in South Florida or be willing to relocate.",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "This is a remote role, but the successful candidate must be based in South Florida or be willing to relocate.",
-    "effect": "on_site"
-   },
-   {
-    "signal": "description",
-    "text": "Send timely reminders for in-person meetings, high-priority calls and urgent deadlines.",
-    "effect": "on_site"
    }
   ],
   "unresolved": [
@@ -810,94 +773,34 @@
   "source": "Greenhouse"
  },
  {
-  "title": "Bilingual Customer Content Specialist",
-  "company": "Cision",
-  "url": "https://job-boards.eu.greenhouse.io/cision/jobs/5082076101",
-  "location": "Remote - Canada",
+  "title": "Senior Executive Assistant to Chairman/CEO",
+  "company": "Bertram Capital Management",
+  "url": "https://job-boards.greenhouse.io/bertramcapitalmanagement/jobs/8992927002",
+  "location": "Naples, Florida ",
   "reason": "contradictory remote/office information",
   "scores": {
-   "remote": 3.0,
-   "office": 3.0
+   "remote": 6.0,
+   "office": 4.5
   },
   "evidence": [
    {
-    "signal": "location field",
-    "text": "Remote - Canada",
+    "signal": "description",
+    "text": "Location: Remote, based in South Florida (Naples preferred)",
     "effect": "remote"
    },
    {
     "signal": "description",
-    "text": "Hybrid work model based on performance and career progression",
-    "effect": "hybrid"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Development & Strategic Growth Fellow",
-  "company": "Climate Corps",
-  "url": "https://job-boards.greenhouse.io/cc/jobs/5507738008",
-  "location": "2705 E Burnside St, Portland, OR 97214 (Remote, Local Area Only)",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 4.0,
-   "office": 4.0
-  },
-  "evidence": [
-   {
-    "signal": "location field",
-    "text": "2705 E Burnside St, Portland, OR 97214 (Remote, Local Area Only)",
+    "text": "This is a remote role, but the successful candidate must be based in South Florida or be willing to relocate.",
     "effect": "remote"
    },
    {
     "signal": "description",
-    "text": "Location Type: Primarily Remote",
-    "effect": "remote (weak)"
-   },
-   {
-    "signal": "description (mixed office and remote wording)",
-    "text": "This is a primarily remote position with the expectation of onsite work 2-3 days per month.",
-    "effect": "remote (weak)"
-   },
-   {
-    "signal": "description",
-    "text": "This is a primarily remote position with the expectation of onsite work 2-3 days per month.",
-    "effect": "on_site"
-   }
-  ],
-  "unresolved": [
-   "Applicants must live near an office; confirm whether office attendance is expected.",
-   "The listing contradicts itself about remote versus office work; needs review."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "Sr. Manager, NERC & Regulatory Compliance",
-  "company": "Clēnera, LLC",
-  "url": "https://job-boards.greenhouse.io/clenera/jobs/5315033007",
-  "location": "Boise, Idaho, United States; Remote",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 3.0,
-   "office": 3.0
-  },
-  "evidence": [
-   {
-    "signal": "location field",
-    "text": "Boise, Idaho, United States; Remote",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "Strong preference for this role to be based in Boise, so priority will be given to those candidates in the Boise area or willing to relocate to the Boise area.",
+    "text": "This is a remote role, but the successful candidate must be based in South Florida or be willing to relocate.",
     "effect": "on_site"
    },
    {
     "signal": "description",
-    "text": "Relocation Packages Negotiable",
+    "text": "Send timely reminders for in-person meetings, high-priority calls and urgent deadlines.",
     "effect": "on_site"
    }
   ],
@@ -4175,6 +4078,33 @@
   "source": "Greenhouse"
  },
  {
+  "title": "Bilingual Customer Content Specialist",
+  "company": "Cision",
+  "url": "https://job-boards.eu.greenhouse.io/cision/jobs/5082076101",
+  "location": "Remote - Canada",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.0,
+   "office": 3.0
+  },
+  "evidence": [
+   {
+    "signal": "location field",
+    "text": "Remote - Canada",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "Hybrid work model based on performance and career progression",
+    "effect": "hybrid"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review."
+  ],
+  "source": "Greenhouse"
+ },
+ {
   "title": "Director, Technical Success",
   "company": "CircleCI",
   "url": "https://job-boards.greenhouse.io/circleci/jobs/8959150002",
@@ -4207,6 +4137,76 @@
    }
   ],
   "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Sr. Manager, NERC & Regulatory Compliance",
+  "company": "Clēnera, LLC",
+  "url": "https://job-boards.greenhouse.io/clenera/jobs/5315033007",
+  "location": "Boise, Idaho, United States; Remote",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.0,
+   "office": 3.0
+  },
+  "evidence": [
+   {
+    "signal": "location field",
+    "text": "Boise, Idaho, United States; Remote",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "Strong preference for this role to be based in Boise, so priority will be given to those candidates in the Boise area or willing to relocate to the Boise area.",
+    "effect": "on_site"
+   },
+   {
+    "signal": "description",
+    "text": "Relocation Packages Negotiable",
+    "effect": "on_site"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Development & Strategic Growth Fellow",
+  "company": "Climate Corps",
+  "url": "https://job-boards.greenhouse.io/cc/jobs/5507738008",
+  "location": "2705 E Burnside St, Portland, OR 97214 (Remote, Local Area Only)",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 4.0,
+   "office": 4.0
+  },
+  "evidence": [
+   {
+    "signal": "location field",
+    "text": "2705 E Burnside St, Portland, OR 97214 (Remote, Local Area Only)",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "Location Type: Primarily Remote",
+    "effect": "remote (weak)"
+   },
+   {
+    "signal": "description (mixed office and remote wording)",
+    "text": "This is a primarily remote position with the expectation of onsite work 2-3 days per month.",
+    "effect": "remote (weak)"
+   },
+   {
+    "signal": "description",
+    "text": "This is a primarily remote position with the expectation of onsite work 2-3 days per month.",
+    "effect": "on_site"
+   }
+  ],
+  "unresolved": [
+   "Applicants must live near an office; confirm whether office attendance is expected.",
    "The listing contradicts itself about remote versus office work; needs review."
   ],
   "source": "Greenhouse"
@@ -4279,77 +4279,6 @@
   "source": "Greenhouse"
  },
  {
-  "title": "Associate Systems Administrator, Remote Field Services - Greenfield",
-  "company": "Carvana",
-  "url": "https://job-boards.greenhouse.io/carvana/jobs/8510270",
-  "location": "Indianapolis, IN",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 2.5,
-   "office": 4.0
-  },
-  "evidence": [
-   {
-    "signal": "title",
-    "text": "Associate Systems Administrator, Remote Field Services - Greenfield",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "THIS IS A 100% ON-SITE POSITION (Monday through Friday)",
-    "effect": "on_site"
-   },
-   {
-    "signal": "description",
-    "text": "Travel up to 60% to help set up and support new and existing remote Carvana Locations to include (desktop, server, network, security surveillance, and AV).",
-    "effect": "remote (weak)"
-   },
-   {
-    "signal": "description",
-    "text": "Coordinate with 3rd party vendors, IT providers and other business units for any specific requirements or on-site installation or upgrade.",
-    "effect": "on_site"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review.",
-   "The location field names a place but does not say the role is remote there; confirm whether applicants elsewhere are accepted."
-  ],
-  "source": "Greenhouse"
- },
- {
-  "title": "QA Automation Engineer, Oracle ERP",
-  "company": "Discord",
-  "url": "https://job-boards.greenhouse.io/discord/jobs/8987422002",
-  "location": "San Francisco Bay Area or Remote (U.S.)",
-  "reason": "contradictory remote/office information",
-  "scores": {
-   "remote": 3.5,
-   "office": 2.5
-  },
-  "evidence": [
-   {
-    "signal": "location field",
-    "text": "San Francisco Bay Area or Remote (U.S.)",
-    "effect": "remote"
-   },
-   {
-    "signal": "description",
-    "text": "This position is US-based and can be remote but if you live in the Bay Area, you're welcome to work from our beautiful SF office.",
-    "effect": "remote (weak)"
-   },
-   {
-    "signal": "description",
-    "text": "This position is US-based and can be remote but if you live in the Bay Area, you're welcome to work from our beautiful SF office.",
-    "effect": "on_site"
-   }
-  ],
-  "unresolved": [
-   "The listing contradicts itself about remote versus office work; needs review.",
-   "The location field lists San Francisco Bay Area or Remote (U.S.), but the listing does not confirm the role is remote there."
-  ],
-  "source": "Greenhouse"
- },
- {
   "title": "Group Director, Paid Social (Client Partnership)",
   "company": "DEPT®",
   "url": "https://job-boards.greenhouse.io/dept/jobs/8464714",
@@ -4410,6 +4339,39 @@
   ],
   "unresolved": [
    "The listing contradicts itself about remote versus office work; needs review."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "QA Automation Engineer, Oracle ERP",
+  "company": "Discord",
+  "url": "https://job-boards.greenhouse.io/discord/jobs/8987422002",
+  "location": "San Francisco Bay Area or Remote (U.S.)",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 3.5,
+   "office": 2.5
+  },
+  "evidence": [
+   {
+    "signal": "location field",
+    "text": "San Francisco Bay Area or Remote (U.S.)",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "This position is US-based and can be remote but if you live in the Bay Area, you're welcome to work from our beautiful SF office.",
+    "effect": "remote (weak)"
+   },
+   {
+    "signal": "description",
+    "text": "This position is US-based and can be remote but if you live in the Bay Area, you're welcome to work from our beautiful SF office.",
+    "effect": "on_site"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review.",
+   "The location field lists San Francisco Bay Area or Remote (U.S.), but the listing does not confirm the role is remote there."
   ],
   "source": "Greenhouse"
  },
@@ -4630,6 +4592,44 @@
     "signal": "description",
     "text": "Candidates can work from home up to five days every month, with the entire month of August being flexible.",
     "effect": "remote"
+   }
+  ],
+  "unresolved": [
+   "The listing contradicts itself about remote versus office work; needs review.",
+   "The location field names a place but does not say the role is remote there; confirm whether applicants elsewhere are accepted."
+  ],
+  "source": "Greenhouse"
+ },
+ {
+  "title": "Associate Systems Administrator, Remote Field Services - Greenfield",
+  "company": "Carvana",
+  "url": "https://job-boards.greenhouse.io/carvana/jobs/8510270",
+  "location": "Indianapolis, IN",
+  "reason": "contradictory remote/office information",
+  "scores": {
+   "remote": 2.5,
+   "office": 4.0
+  },
+  "evidence": [
+   {
+    "signal": "title",
+    "text": "Associate Systems Administrator, Remote Field Services - Greenfield",
+    "effect": "remote"
+   },
+   {
+    "signal": "description",
+    "text": "THIS IS A 100% ON-SITE POSITION (Monday through Friday)",
+    "effect": "on_site"
+   },
+   {
+    "signal": "description",
+    "text": "Travel up to 60% to help set up and support new and existing remote Carvana Locations to include (desktop, server, network, security surveillance, and AV).",
+    "effect": "remote (weak)"
+   },
+   {
+    "signal": "description",
+    "text": "Coordinate with 3rd party vendors, IT providers and other business units for any specific requirements or on-site installation or upgrade.",
+    "effect": "on_site"
    }
   ],
   "unresolved": [
