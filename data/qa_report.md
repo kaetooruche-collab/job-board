@@ -1,7 +1,7 @@
-# Quality report, 2026-12-30T14:10+00:00
+# Quality report, 2026-12-30T23:32+00:00
 
-- Published: **1989**
-- Held back by a quality rule (not published): **11**
+- Published: **1991**
+- Held back by a quality rule (not published): **9**
 - Warnings (published, but look): **71**
 
 ## Held back
@@ -12,14 +12,12 @@
 - Senior Model-Based Systems Engineer at STR: gement  Decision making support to human analysts/planners  This position is based in one of our offices but will take advantage of STR's flexible, hybrid environme
 - Senior Model-Based Systems Engineer at STR: gement  Decision making support to human analysts/planners  This position is based in one of our offices but will take advantage of STR's flexible, hybrid environme
 
-### eligibility-contradicts-exclusion (3)
+### eligibility-contradicts-exclusion (2)
 - Visual and Motion Designer at MetaMask: label lists ['France', 'Germany', 'Italy'] but note says cannot hire there: The posting says it cannot hire in: France, Italy, Germany.
 - Engineering Manager, Rewards at MetaMask: label lists ['France', 'Germany', 'Italy'] but note says cannot hire there: The posting says it cannot hire in: France, Italy, Germany.
-- Product Designer, Money at MetaMask: label lists ['France', 'Germany', 'Italy'] but note says cannot hire there: The posting says it cannot hire in: France, Italy, Germany.
 
-### salary-looks-estimated (2)
+### salary-looks-estimated (1)
 - Merchant Support Specialist at Kafene: $9 per hour • About $1,560 per month for a 40-hour week
-- Customer Service Agent (Bilingual in Spanish and English) at Kafene: $8 per hour • Plus overtime; about $1,000 to $1,400 per month on average
 
 ### not-a-job-posting (1)
 - Software Engineer, Back-End (Open Application) at Superhuman: Software Engineer, Back-End (Open Application)
@@ -37,11 +35,11 @@
 - Analyst - Sales Support at Veeva: label='European Union, United Kingdom, London' but the job's locations are ['United Kingdom - London'] (only ['United Kingdom'])
 
 ### pay-in-posting-but-card-says-not-stated (28)
+- Backend Engineer, Trust and Safety at Resend: $165,000 - $220,000
+- Backend Engineer, Trust and Safety at Resend: $165,000 - $220,000
 - Senior Networking Systems Engineer- Scanning at Censys: 145,000 USD - $175,000
 - Security Researcher - Rapid Response at Censys: 125,000 USD - $150,000
 - Offensive Security Engineer at Censys: 205,000 USD - $250,000
-- Staff Distributed Systems Engineer at Censys: 190,000 USD - $250,000
--  Data Engineer at Resend: $160,000 - $200,000
 
 ### region-label-wider-than-location (8)
 - Founding Enterprise Account Executive at Clera: label='EMEA, Netherlands' but location='Netherlands (Remote)'
@@ -57,11 +55,11 @@
 ## Shape of the feed
 
 ```
-count: 1989
-bySource: {'Ashby': 707, 'Lever': 326, 'Greenhouse': 878, 'Recruitee': 78}
-pctEligibilityUnclear: 20.5
+count: 1991
+bySource: {'Greenhouse': 867, 'Ashby': 727, 'Lever': 318, 'Recruitee': 79}
+pctEligibilityUnclear: 20.7
 pctRemoteUnclear: 0.0
 pctWorldwide: 1.3
 pctEarlyCareer: 14.9
-pctSeniorPlus: 35.6
+pctSeniorPlus: 35.5
 ```
