@@ -1,8 +1,8 @@
-# Quality report, 2026-12-30T23:32+00:00
+# Quality report, 2026-12-31T06:08+00:00
 
 - Published: **1991**
 - Held back by a quality rule (not published): **9**
-- Warnings (published, but look): **71**
+- Warnings (published, but look): **70**
 
 ## Held back
 
@@ -27,7 +27,7 @@
 
 ## Warnings
 
-### eligibility-label-wider-than-job-locations (33)
+### eligibility-label-wider-than-job-locations (32)
 - Head of Demand Generation at n8n: label='Europe, Germany, Netherlands, Portugal +5 more' but the job's locations are ['Germany', 'Netherlands', 'Portugal', 'Poland'] (only ['Denmark', 'Germany', 'Netherlands', 'Poland', 'Portugal', 'Spain', 'United Kingdom', 'United States'])
 - Senior Customer Success Manager - French speaking (Remote) at n8n: label='Germany, Norway, Estonia +23 more' but the job's locations are ['Germany', 'Bosnia', 'Norway', 'Estonia'] (only ['Albania', 'Austria', 'Belgium', 'Bulgaria', 'Croatia', 'Czech Republic', 'Denmark', 'Estonia', 'Finland', 'Germany', 'Greece', 'Hungary', 'Ireland', 'Kosovo', 'Latvia', 'Lithuania', 'Netherlands', 'Norway', 'Poland', 'Portugal', 'Serbia', 'Slovakia', 'Slovenia', 'Spain', 'United Kingdom'])
 - Analyst - Sales Support at Veeva: label='European Union, Spain, Barcelona' but the job's locations are ['Spain - Barcelona'] (only ['Spain'])
@@ -56,10 +56,10 @@
 
 ```
 count: 1991
-bySource: {'Greenhouse': 867, 'Ashby': 727, 'Lever': 318, 'Recruitee': 79}
-pctEligibilityUnclear: 20.7
+bySource: {'Greenhouse': 889, 'Ashby': 710, 'Lever': 313, 'Recruitee': 79}
+pctEligibilityUnclear: 20.5
 pctRemoteUnclear: 0.0
 pctWorldwide: 1.3
-pctEarlyCareer: 14.9
-pctSeniorPlus: 35.5
+pctEarlyCareer: 14.8
+pctSeniorPlus: 35.3
 ```
