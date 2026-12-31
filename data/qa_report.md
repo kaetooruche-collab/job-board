@@ -1,12 +1,13 @@
-# Quality report, 2026-12-31T06:08+00:00
+# Quality report, 2026-12-31T14:23+00:00
 
-- Published: **1991**
-- Held back by a quality rule (not published): **9**
-- Warnings (published, but look): **70**
+- Published: **1990**
+- Held back by a quality rule (not published): **10**
+- Warnings (published, but look): **69**
 
 ## Held back
 
-### says-not-remote-but-published-as-remote (4)
+### says-not-remote-but-published-as-remote (5)
+- Senior Technical Writer at TransPerfect: Senior Technical Writer   Department: Product Management  Location: Remote / Hybrid in San Diego, CA preferred  Duration: this will be a 6 mont
 - Senior Model-Based Systems Engineer at STR: gement  Decision making support to human analysts/planners  This position is based in one of our offices but will take advantage of STR's flexible, hybrid environme
 - Senior Model-Based Systems Engineer at STR: gement  Decision making support to human analysts/planners  This position is based in one of our offices but will take advantage of STR's flexible, hybrid environme
 - Senior Model-Based Systems Engineer at STR: gement  Decision making support to human analysts/planners  This position is based in one of our offices but will take advantage of STR's flexible, hybrid environme
@@ -27,7 +28,7 @@
 
 ## Warnings
 
-### eligibility-label-wider-than-job-locations (32)
+### eligibility-label-wider-than-job-locations (31)
 - Head of Demand Generation at n8n: label='Europe, Germany, Netherlands, Portugal +5 more' but the job's locations are ['Germany', 'Netherlands', 'Portugal', 'Poland'] (only ['Denmark', 'Germany', 'Netherlands', 'Poland', 'Portugal', 'Spain', 'United Kingdom', 'United States'])
 - Senior Customer Success Manager - French speaking (Remote) at n8n: label='Germany, Norway, Estonia +23 more' but the job's locations are ['Germany', 'Bosnia', 'Norway', 'Estonia'] (only ['Albania', 'Austria', 'Belgium', 'Bulgaria', 'Croatia', 'Czech Republic', 'Denmark', 'Estonia', 'Finland', 'Germany', 'Greece', 'Hungary', 'Ireland', 'Kosovo', 'Latvia', 'Lithuania', 'Netherlands', 'Norway', 'Poland', 'Portugal', 'Serbia', 'Slovakia', 'Slovenia', 'Spain', 'United Kingdom'])
 - Analyst - Sales Support at Veeva: label='European Union, Spain, Barcelona' but the job's locations are ['Spain - Barcelona'] (only ['Spain'])
@@ -55,11 +56,11 @@
 ## Shape of the feed
 
 ```
-count: 1991
-bySource: {'Greenhouse': 889, 'Ashby': 710, 'Lever': 313, 'Recruitee': 79}
-pctEligibilityUnclear: 20.5
+count: 1990
+bySource: {'Ashby': 714, 'Greenhouse': 884, 'Recruitee': 78, 'Lever': 314}
+pctEligibilityUnclear: 20.4
 pctRemoteUnclear: 0.0
 pctWorldwide: 1.3
-pctEarlyCareer: 14.8
+pctEarlyCareer: 14.9
 pctSeniorPlus: 35.3
 ```
