@@ -1,8 +1,8 @@
-# Quality report, 2027-01-01T06:42+00:00
+# Quality report, 2027-01-01T19:46+00:00
 
 - Published: **1990**
 - Held back by a quality rule (not published): **10**
-- Warnings (published, but look): **64**
+- Warnings (published, but look): **61**
 
 ## Held back
 
@@ -28,14 +28,14 @@
 
 ## Warnings
 
-### pay-in-posting-but-card-says-not-stated (30)
+### pay-in-posting-but-card-says-not-stated (29)
 - Accounts Receivable Manager at ŌURA: $150,000-$177,000
 - Backend Engineer, Trust and Safety at Resend: $165,000 - $220,000
 - Backend Engineer, Trust and Safety at Resend: $165,000 - $220,000
 - Senior Networking Systems Engineer- Scanning at Censys: 145,000 USD - $175,000
 - Security Researcher - Rapid Response at Censys: 125,000 USD - $150,000
 
-### eligibility-label-wider-than-job-locations (26)
+### eligibility-label-wider-than-job-locations (24)
 - Head of Demand Generation at n8n: label='Europe, Germany, Netherlands, Portugal +5 more' but the job's locations are ['Germany', 'Netherlands', 'Portugal', 'Poland'] (only ['Denmark', 'Germany', 'Netherlands', 'Poland', 'Portugal', 'Spain', 'United Kingdom', 'United States'])
 - Senior Customer Success Manager - French speaking (Remote) at n8n: label='Germany, Norway, Estonia +23 more' but the job's locations are ['Germany', 'Bosnia', 'Norway', 'Estonia'] (only ['Albania', 'Austria', 'Belgium', 'Bulgaria', 'Croatia', 'Czech Republic', 'Denmark', 'Estonia', 'Finland', 'Germany', 'Greece', 'Hungary', 'Ireland', 'Kosovo', 'Latvia', 'Lithuania', 'Netherlands', 'Norway', 'Poland', 'Portugal', 'Serbia', 'Slovakia', 'Slovenia', 'Spain', 'United Kingdom'])
 - Analyst - Sales Support at Veeva: label='European Union, Spain, Barcelona' but the job's locations are ['Spain - Barcelona'] (only ['Spain'])
@@ -57,10 +57,10 @@
 
 ```
 count: 1990
-bySource: {'Greenhouse': 895, 'Ashby': 709, 'Recruitee': 72, 'Lever': 314}
-pctEligibilityUnclear: 19.4
+bySource: {'Ashby': 704, 'Greenhouse': 908, 'Recruitee': 66, 'Lever': 312}
+pctEligibilityUnclear: 19.0
 pctRemoteUnclear: 0.0
-pctWorldwide: 0.8
-pctEarlyCareer: 14.0
-pctSeniorPlus: 36.5
+pctWorldwide: 0.7
+pctEarlyCareer: 13.7
+pctSeniorPlus: 36.6
 ```
