@@ -58,11 +58,11 @@
 | 2026-12-21 | w51-p4 | scheduled | carousel | tiktok facebook | A remote role open to applicants in the Philippines. | yes | tiktok: -; facebook: - |
 | 2026-12-22 | w51-p5 | scheduled | carousel | tiktok facebook | In Germany and want a remote job? Try these three. | yes | tiktok: -; facebook: - |
 | 2026-12-23 | w51-p6 | scheduled | carousel | tiktok facebook | A job that pays you to click and then asks for a deposit is  | yes | tiktok: -; facebook: - |
-| 2026-12-24 | w52-p1 | scheduled | video | tiktok facebook | Remote jobs. See where each one hires from. | yes | tiktok: -; facebook: - |
-| 2026-12-26 | w52-p2 | scheduled | carousel | tiktok facebook | Applying, but no replies? | yes | tiktok: -; facebook: - |
-| 2026-12-28 | w52-p3 | scheduled | carousel | tiktok facebook | Your CV: 3 checks first | yes | tiktok: -; facebook: - |
-| 2026-12-30 | w52-p4 | scheduled | carousel | tiktok facebook | Customer support CV line | yes | tiktok: -; facebook: - |
-| 2026-12-31 | w53-p1 | scheduled | carousel | tiktok facebook | Make your CV easy to read | yes | tiktok: -; facebook: - |
+| 2026-12-24 | w52-p1 | published | video | tiktok facebook | Remote jobs. See where each one hires from. | yes | tiktok: 488, avg watch 0.89s; facebook: 2 |
+| 2026-12-26 | w52-p2 | published | carousel | tiktok facebook | Applying, but no replies? | yes | tiktok: 99, avg watch 7.15s; facebook: 1 |
+| 2026-12-28 | w52-p3 | published | carousel | tiktok facebook | Your CV: 3 checks first | yes | tiktok: 368, avg watch 3.28s; facebook: 1 |
+| 2026-12-30 | w52-p4 | published | carousel | tiktok facebook | Customer support CV line | yes | tiktok: 138, avg watch 3.38s; facebook: 0 |
+| 2026-12-31 | w53-p1 | published | carousel | tiktok facebook | Make your CV easy to read | yes | tiktok: 90, avg watch 1.53s; facebook: 0 |
 | 2027-01-02 | w53-p2 | scheduled | carousel | tiktok facebook | Virtual assistant CV line | yes | tiktok: -; facebook: - |
 | 2027-01-04 | w53-p3 | ready | carousel | tiktok facebook | Remote jobs open in Poland | yes |  |
 | 2027-01-06 | w53-p4 | ready | carousel | tiktok facebook | A real job doesn't ask you to pay | yes |  |
