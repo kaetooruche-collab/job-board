@@ -1,8 +1,8 @@
-# Quality report, 2026-12-31T23:29+00:00
+# Quality report, 2027-01-01T06:42+00:00
 
 - Published: **1990**
 - Held back by a quality rule (not published): **10**
-- Warnings (published, but look): **63**
+- Warnings (published, but look): **64**
 
 ## Held back
 
@@ -28,7 +28,7 @@
 
 ## Warnings
 
-### pay-in-posting-but-card-says-not-stated (29)
+### pay-in-posting-but-card-says-not-stated (30)
 - Accounts Receivable Manager at ŌURA: $150,000-$177,000
 - Backend Engineer, Trust and Safety at Resend: $165,000 - $220,000
 - Backend Engineer, Trust and Safety at Resend: $165,000 - $220,000
@@ -47,7 +47,7 @@
 - Benefits Manager, North America  at Valtech: label='Europe, Canada, Ontario' but location='Canada - Remote'
 - Recruiter, GTM at Rescale: label='EMEA, United States, Japan' but location='Remote (United States)'
 - Senior Product Manager, Authentication at GitLab: label='European Union, United Kingdom' but location='Remote, United Kingdom'
-- Senior Software Engineer at Doximity: label='South America, United States, Canada' but location='San Francisco, CA or Remote (U.S.)'
+- Technical Support Engineer 2 at Twilio: label='EMEA, India, Bengaluru, Delhi' but location='Remote - India'
 
 ### eligibility-label-partly-unsupported (2)
 - Implementation Specialist, Professional Services at Commvault: not found in evidence: ['New Zealand']
@@ -57,10 +57,10 @@
 
 ```
 count: 1990
-bySource: {'Greenhouse': 898, 'Ashby': 710, 'Recruitee': 71, 'Lever': 311}
-pctEligibilityUnclear: 19.6
+bySource: {'Greenhouse': 895, 'Ashby': 709, 'Recruitee': 72, 'Lever': 314}
+pctEligibilityUnclear: 19.4
 pctRemoteUnclear: 0.0
 pctWorldwide: 0.8
-pctEarlyCareer: 14.3
-pctSeniorPlus: 35.3
+pctEarlyCareer: 14.0
+pctSeniorPlus: 36.5
 ```
