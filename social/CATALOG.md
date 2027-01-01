@@ -63,7 +63,7 @@
 | 2026-12-28 | w52-p3 | scheduled | carousel | tiktok facebook | Your CV: 3 checks first | yes | tiktok: -; facebook: - |
 | 2026-12-30 | w52-p4 | scheduled | carousel | tiktok facebook | Customer support CV line | yes | tiktok: -; facebook: - |
 | 2026-12-31 | w53-p1 | scheduled | carousel | tiktok facebook | Make your CV easy to read | yes | tiktok: -; facebook: - |
-| 2027-01-02 | w53-p2 | ready | carousel | tiktok facebook | Virtual assistant CV line | yes |  |
+| 2027-01-02 | w53-p2 | scheduled | carousel | tiktok facebook | Virtual assistant CV line | yes | tiktok: -; facebook: - |
 | 2027-01-04 | w53-p3 | ready | carousel | tiktok facebook | Remote jobs open in Poland | yes |  |
 | 2027-01-06 | w53-p4 | ready | carousel | tiktok facebook | A real job doesn't ask you to pay | yes |  |
 | 2027-01-07 | w54-p1 | ready | carousel | tiktok facebook | {country_count} remote jobs open in India | yes |  |
