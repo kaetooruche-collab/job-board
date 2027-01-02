@@ -25,7 +25,9 @@
   "j36046f928f": "verify_source 2 Jan 2027: card label does not match the employer's own location data",
   "j6b848017cb": "verify_source 2 Jan 2027: card label does not match the employer's own location data",
   "j349b79a1b1": "Card says Apply from United States, Canada, but the employer's location text reads 'San Francisco, Seattle, Portland, New York, or Remote (USA only)'; Canada is not stated (2 Jan 2027)",
-  "j5273944b9f": "verify_source 2 Jan 2027: card says British Columbia, Alberta, Canada but the posting's locations are places in Canada only"
+  "j5273944b9f": "verify_source 2 Jan 2027: card says British Columbia, Alberta, Canada but the posting's locations are places in Canada only",
+  "jbb2adb2b3b": "verify_source 2 Jan 2027: card says United Kingdom but the posting's locations are places in the UK only",
+  "jb6b4a97f95": "2 Jan 2027: 'Value Engineer - UK' but the employer's location reads 'Remote, Canada'"
  },
  "lifted": {
   "2026-11-26": "Wistia jf86468317e and Box j63a0b6fc93 off the board; Netlify jb19e156074 now 'Location not specified'; Canonical j724aa7d5d9 now 'United States only' (PR #82, checked on the live feed 13:32 UTC)"

@@ -157,8 +157,8 @@
    "pillar": "service",
    "format": "carousel",
    "series": "service",
-   "title": "Country card post (Canada) ending on the free CV check",
-   "hook": "{country_count} remote jobs open in Canada",
+   "title": "Country card post (UK) ending on the free CV check",
+   "hook": "{country_count} remote jobs open in the UK",
    "variable": "Country-first board proof ending on the free-check offer vs the generic offer posts; judged on free-check visits by utm_source.",
    "visuals": "Navy carousel: cover with the live count, three live cards for Poland, call to action. Cover and cards carry the render-day date ('From our live board, <date>'); re-pick, re-render and re-open on 4 Jan. Prefer a junior/entry-level card if the feed has one then (21 Dec pool had 'Junior Finance Manager', Clera, j67da4cc025).",
    "platforms": [
@@ -173,19 +173,19 @@
    "numbers_source": "free-check page (https://yirehcareers.vercel.app/free-check), re-read 21 Dec 2026: three things we'd fix first; free, one per person; about 10 a week, reply within 2 working days, if full we'll say so; CV by email not WhatsApp; deleted within 30 days if no order; role field optional; we never ask you to pay to apply",
    "featured_jobs": [
     {
-     "id": "j0c6308d837",
+     "id": "j10c9133d40",
      "checked_open_on": "2027-01-02",
-     "note": "pinned 2 Jan 2027: non-senior titles, verify_source ok; re-open on 4 Jan"
+     "note": "pinned 2 Jan 2027: junior-labelled, verify_source ok; re-open on 4 Jan"
     },
     {
-     "id": "j7b59b6992e",
+     "id": "j3a1bec885f",
      "checked_open_on": "2027-01-02",
-     "note": "pinned 2 Jan 2027: non-senior titles, verify_source ok; re-open on 4 Jan"
+     "note": "pinned 2 Jan 2027: junior-labelled, verify_source ok; re-open on 4 Jan"
     },
     {
-     "id": "ja1bfbf0891",
+     "id": "jbe2153bbb1",
      "checked_open_on": "2027-01-02",
-     "note": "2 Jan: third card is the weakest: Snowflake's locations mix office cities (Toronto, NY, Chicago) with remote ones; Monday's run must check the Canada label is remote, else swap in another non-senior verified role."
+     "note": "PLACEHOLDER 2 Jan: RWS Punjabi specialist card is a poor fit (language-specific, 'Not stated' pay, cluttered location chip). Monday's run must swap in a broadly relevant verified UK role, or else switch to a general board post. Do not ship as is."
     }
    ],
    "render": {
@@ -195,20 +195,20 @@
      {
       "t": "cover",
       "kicker": "From the board",
-      "title": "{country_count} remote jobs open in Canada. Here are 3.",
+      "title": "{country_count} remote jobs open in the UK. Here are 3.",
       "sub": "Each one opened today."
      },
      {
       "t": "job",
-      "id": "j0c6308d837"
+      "id": "j10c9133d40"
      },
      {
       "t": "job",
-      "id": "j7b59b6992e"
+      "id": "j3a1bec885f"
      },
      {
       "t": "job",
-      "id": "ja1bfbf0891"
+      "id": "jbe2153bbb1"
      },
      {
       "t": "cta",
@@ -219,9 +219,9 @@
      }
     ]
    },
-   "caption": "Remote jobs open in Canada: three from the live board.\n\nThree recent roles, each with where it hires from, the posted date and the pay if the posting states it. We opened each posting to check it's still live.\n\nBefore you apply, want us to look at your CV? Free CV check: link in bio. One per person, CV by email.\n\nCheck each employer's rules before you apply.\n\n#remotejobs #remotework #jobsearch #hiring",
+   "caption": "Remote jobs open in the UK: three from the live board.\n\nThree recent roles, each with where it hires from, the posted date and the pay if the posting states it. We opened each posting to check it's still live.\n\nBefore you apply, want us to look at your CV? Free CV check: link in bio. One per person, CV by email.\n\nCheck each employer's rules before you apply.\n\n#remotejobs #remotework #jobsearch #hiring",
    "captions": {
-    "tiktok": "Remote jobs open to applicants in Canada, from the board. Free CV check: link in bio. #remotejobs #polandjobs #jobsearch"
+    "tiktok": "Remote jobs open to applicants in the UK, from the board. Free CV check: link in bio. #remotejobs #polandjobs #jobsearch"
    },
    "copy_edits": [
     {
@@ -239,9 +239,13 @@
     {
      "on": "2027-01-02",
      "what": "Cover reworded to number-plus-payoff ('N remote jobs open in Canada. Here are 3.') because the old hook was 81% like the 15 Dec Canada post and failed the repeat-hook rule; same style KT approved on 29 Dec for the 7 Jan week. Three non-senior roles pinned by hand (auto-pick gave two senior cards)."
+    },
+    {
+     "on": "2027-01-02",
+     "what": "Country changed from Canada to the UK at KT's suggestion (2 Jan 2027): the UK pool has more entry-level cards with pay stated; Canada had only two clean cards. Hook uses the number-plus-payoff style."
     }
    ],
-   "country": "Canada",
+   "country": "United Kingdom",
    "live_fact": true
   },
   {
