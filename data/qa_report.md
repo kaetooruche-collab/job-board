@@ -1,12 +1,12 @@
-# Quality report, 2027-01-02T05:58+00:00
+# Quality report, 2027-01-02T13:32+00:00
 
-- Published: **1990**
-- Held back by a quality rule (not published): **10**
-- Warnings (published, but look): **59**
+- Published: **1989**
+- Held back by a quality rule (not published): **11**
+- Warnings (published, but look): **58**
 
 ## Held back
 
-### says-not-remote-but-published-as-remote (5)
+### says-not-remote-but-published-as-remote (6)
 - Senior Technical Writer at TransPerfect: Senior Technical Writer   Department: Product Management  Location: Remote / Hybrid in San Diego, CA preferred  Duration: this will be a 6 mont
 - Senior Model-Based Systems Engineer at STR: gement  Decision making support to human analysts/planners  This position is based in one of our offices but will take advantage of STR's flexible, hybrid environme
 - Senior Model-Based Systems Engineer at STR: gement  Decision making support to human analysts/planners  This position is based in one of our offices but will take advantage of STR's flexible, hybrid environme
@@ -28,7 +28,7 @@
 
 ## Warnings
 
-### pay-in-posting-but-card-says-not-stated (29)
+### pay-in-posting-but-card-says-not-stated (28)
 - Accounts Receivable Manager at ŌURA: $150,000-$177,000
 - Backend Engineer, Trust and Safety at Resend: $165,000 - $220,000
 - Backend Engineer, Trust and Safety at Resend: $165,000 - $220,000
@@ -56,11 +56,11 @@
 ## Shape of the feed
 
 ```
-count: 1990
-bySource: {'Greenhouse': 913, 'Ashby': 696, 'Recruitee': 66, 'Lever': 315}
-pctEligibilityUnclear: 18.5
+count: 1989
+bySource: {'Greenhouse': 917, 'Ashby': 691, 'Recruitee': 66, 'Lever': 315}
+pctEligibilityUnclear: 18.1
 pctRemoteUnclear: 0.0
 pctWorldwide: 0.6
-pctEarlyCareer: 13.4
-pctSeniorPlus: 36.9
+pctEarlyCareer: 13.2
+pctSeniorPlus: 37.2
 ```
