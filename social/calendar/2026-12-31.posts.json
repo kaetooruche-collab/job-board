@@ -157,8 +157,8 @@
    "pillar": "service",
    "format": "carousel",
    "series": "service",
-   "title": "Country card post (Poland) ending on the free CV check",
-   "hook": "Remote jobs open in Poland",
+   "title": "Country card post (Canada) ending on the free CV check",
+   "hook": "{country_count} remote jobs open in Canada",
    "variable": "Country-first board proof ending on the free-check offer vs the generic offer posts; judged on free-check visits by utm_source.",
    "visuals": "Navy carousel: cover with the live count, three live cards for Poland, call to action. Cover and cards carry the render-day date ('From our live board, <date>'); re-pick, re-render and re-open on 4 Jan. Prefer a junior/entry-level card if the feed has one then (21 Dec pool had 'Junior Finance Manager', Clera, j67da4cc025).",
    "platforms": [
@@ -171,7 +171,23 @@
    "measured_on": "2027-01-02",
    "number_dated_on_screen": true,
    "numbers_source": "free-check page (https://yirehcareers.vercel.app/free-check), re-read 21 Dec 2026: three things we'd fix first; free, one per person; about 10 a week, reply within 2 working days, if full we'll say so; CV by email not WhatsApp; deleted within 30 days if no order; role field optional; we never ask you to pay to apply",
-   "featured_jobs": [],
+   "featured_jobs": [
+    {
+     "id": "j0c6308d837",
+     "checked_open_on": "2027-01-02",
+     "note": "pinned 2 Jan 2027: non-senior titles, verify_source ok; re-open on 4 Jan"
+    },
+    {
+     "id": "j7b59b6992e",
+     "checked_open_on": "2027-01-02",
+     "note": "pinned 2 Jan 2027: non-senior titles, verify_source ok; re-open on 4 Jan"
+    },
+    {
+     "id": "ja1bfbf0891",
+     "checked_open_on": "2027-01-02",
+     "note": "2 Jan: third card is the weakest: Snowflake's locations mix office cities (Toronto, NY, Chicago) with remote ones; Monday's run must check the Canada label is remote, else swap in another non-senior verified role."
+    }
+   ],
    "render": {
     "theme": "navy",
     "foot": "",
@@ -179,12 +195,20 @@
      {
       "t": "cover",
       "kicker": "From the board",
-      "title": "Remote jobs open in Poland",
-      "sub": "{country_count} open to applicants there. Swipe for three."
+      "title": "{country_count} remote jobs open in Canada. Here are 3.",
+      "sub": "Each one opened today."
      },
      {
-      "t": "jobs",
-      "count": 3
+      "t": "job",
+      "id": "j0c6308d837"
+     },
+     {
+      "t": "job",
+      "id": "j7b59b6992e"
+     },
+     {
+      "t": "job",
+      "id": "ja1bfbf0891"
      },
      {
       "t": "cta",
@@ -195,9 +219,9 @@
      }
     ]
    },
-   "caption": "Remote jobs open in Poland.\n\nThree recent roles, each with where it hires from, the posted date and the pay if the posting states it. We opened each posting to check it's still live.\n\nBefore you apply, want us to look at your CV? Free CV check: link in bio. One per person, CV by email.\n\nCheck each employer's rules before you apply.\n\n#remotejobs #remotework #jobsearch #hiring",
+   "caption": "Remote jobs open in Canada: three from the live board.\n\nThree recent roles, each with where it hires from, the posted date and the pay if the posting states it. We opened each posting to check it's still live.\n\nBefore you apply, want us to look at your CV? Free CV check: link in bio. One per person, CV by email.\n\nCheck each employer's rules before you apply.\n\n#remotejobs #remotework #jobsearch #hiring",
    "captions": {
-    "tiktok": "Remote jobs open to applicants in Poland, from the board. Free CV check: link in bio. #remotejobs #polandjobs #jobsearch"
+    "tiktok": "Remote jobs open to applicants in Canada, from the board. Free CV check: link in bio. #remotejobs #polandjobs #jobsearch"
    },
    "copy_edits": [
     {
@@ -207,9 +231,17 @@
     {
      "on": "2026-12-21",
      "what": "QA: switched India to Poland (India used 10 Dec; Zapier card date conflict); 'recent' not 'newest'; dated line comes from the renderer on the post day."
+    },
+    {
+     "on": "2027-01-02",
+     "what": "Country changed from Poland to Canada at KT's yes (2 Jan 2027): Poland had only 3 verified roles, all senior/staff. Wording otherwise unchanged."
+    },
+    {
+     "on": "2027-01-02",
+     "what": "Cover reworded to number-plus-payoff ('N remote jobs open in Canada. Here are 3.') because the old hook was 81% like the 15 Dec Canada post and failed the repeat-hook rule; same style KT approved on 29 Dec for the 7 Jan week. Three non-senior roles pinned by hand (auto-pick gave two senior cards)."
     }
    ],
-   "country": "Poland",
+   "country": "Canada",
    "live_fact": true
   },
   {

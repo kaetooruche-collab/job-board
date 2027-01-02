@@ -38,3 +38,5 @@ Effect on the board: the "Worldwide" count is 35, but only 27 survive the check.
 - 16 Dec 2026: Lean TECHniques "Front End Engineer - React" (j7fb8050340) also carries a "Worldwide" badge on the board; the Ashby location is just "Remote" (as for the Java Engineer II role). Same question: does the posting say anywhere that applicants may live anywhere? It appears briefly in the 17 Dec video footage.
 - 17 Dec 2026: Tether 'Applied Protocol Cryptographer (100% remote)' (j97ec017dfe): card says Apply from United Kingdom, employer locations are 'United Kingdom, London United Kingdom' (places, not a remote-from-country statement); verify_source failed.
 - Zapier India role (Ashby): card posted date 18 Dec but posting body says Job Posted December 2, 2026 (21 Dec 2026 QA).
+
+- 2 Jan 2027: Found "Compliance Analyst - BSA/AML" (j349b79a1b1) shows "Apply from: United States, Canada", but the employer's location text says "Remote (USA only)". Excluded from posts.
