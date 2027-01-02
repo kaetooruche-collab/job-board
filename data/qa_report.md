@@ -1,8 +1,8 @@
-# Quality report, 2027-01-01T19:46+00:00
+# Quality report, 2027-01-02T05:58+00:00
 
 - Published: **1990**
 - Held back by a quality rule (not published): **10**
-- Warnings (published, but look): **61**
+- Warnings (published, but look): **59**
 
 ## Held back
 
@@ -35,14 +35,14 @@
 - Senior Networking Systems Engineer- Scanning at Censys: 145,000 USD - $175,000
 - Security Researcher - Rapid Response at Censys: 125,000 USD - $150,000
 
-### eligibility-label-wider-than-job-locations (24)
+### eligibility-label-wider-than-job-locations (23)
 - Head of Demand Generation at n8n: label='Europe, Germany, Netherlands, Portugal +5 more' but the job's locations are ['Germany', 'Netherlands', 'Portugal', 'Poland'] (only ['Denmark', 'Germany', 'Netherlands', 'Poland', 'Portugal', 'Spain', 'United Kingdom', 'United States'])
 - Senior Customer Success Manager - French speaking (Remote) at n8n: label='Germany, Norway, Estonia +23 more' but the job's locations are ['Germany', 'Bosnia', 'Norway', 'Estonia'] (only ['Albania', 'Austria', 'Belgium', 'Bulgaria', 'Croatia', 'Czech Republic', 'Denmark', 'Estonia', 'Finland', 'Germany', 'Greece', 'Hungary', 'Ireland', 'Kosovo', 'Latvia', 'Lithuania', 'Netherlands', 'Norway', 'Poland', 'Portugal', 'Serbia', 'Slovakia', 'Slovenia', 'Spain', 'United Kingdom'])
 - Analyst - Sales Support at Veeva: label='European Union, Spain, Barcelona' but the job's locations are ['Spain - Barcelona'] (only ['Spain'])
 - Analyst - Sales Support at Veeva: label='European Union, Hungary, Budapest' but the job's locations are ['Hungary - Budapest'] (only ['Hungary'])
 - Analyst - Sales Support at Veeva: label='European Union, United Kingdom, London' but the job's locations are ['United Kingdom - London'] (only ['United Kingdom'])
 
-### region-label-wider-than-location (6)
+### region-label-wider-than-location (5)
 - AI Strategist at Valtech: label='Europe, Canada, Ontario' but location='Canada - Remote'
 - Benefits Manager, North America  at Valtech: label='Europe, Canada, Ontario' but location='Canada - Remote'
 - Recruiter, GTM at Rescale: label='EMEA, United States, Japan' but location='Remote (United States)'
@@ -57,10 +57,10 @@
 
 ```
 count: 1990
-bySource: {'Ashby': 704, 'Greenhouse': 908, 'Recruitee': 66, 'Lever': 312}
-pctEligibilityUnclear: 19.0
+bySource: {'Greenhouse': 913, 'Ashby': 696, 'Recruitee': 66, 'Lever': 315}
+pctEligibilityUnclear: 18.5
 pctRemoteUnclear: 0.0
-pctWorldwide: 0.7
-pctEarlyCareer: 13.7
-pctSeniorPlus: 36.6
+pctWorldwide: 0.6
+pctEarlyCareer: 13.4
+pctSeniorPlus: 36.9
 ```
